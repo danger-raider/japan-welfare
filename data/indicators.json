@@ -1,0 +1,66 @@
+[
+  {
+    "code": "cpi-food",
+    "name_ja": "食料価格指数",
+    "name_en": "Food CPI",
+    "unit": "index",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "cpi-fuel-light-water",
+    "name_ja": "光熱・水道",
+    "name_en": "Fuel, Light & Water CPI",
+    "unit": "index",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "cpi-housing",
+    "name_ja": "住居",
+    "name_en": "Housing CPI",
+    "unit": "index",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "cpi-total",
+    "name_ja": "消費者物価指数",
+    "name_en": "Consumer Price Index",
+    "unit": "index",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "cpi-transport-communication",
+    "name_ja": "交通・通信",
+    "name_en": "Transportation & Communication CPI",
+    "unit": "index",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "gasoline-price",
+    "name_ja": "ガソリン価格",
+    "name_en": "Gasoline Price",
+    "unit": "JPY/L",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "reimbursement-reference-index",
+    "name_ja": "障害福祉報酬参照指数",
+    "name_en": "Reference Reimbursement Index",
+    "unit": "index",
+    "frequency": "revision",
+    "service_specific": true
+  },
+  {
+    "code": "welfare-wage",
+    "name_ja": "福祉職員賃金",
+    "name_en": "Welfare Worker Wage",
+    "unit": "JPY/month",
+    "frequency": "annual",
+    "service_specific": true
+  }
+]

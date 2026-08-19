@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research detail · The Heart of Robot Aoi</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body class="details-page">
+  <header class="detail-header">
+    <div class="shell">
+      <a class="back-link" href="./">← <span id="backText">ダッシュボードへ戻る</span></a>
+      <div class="detail-title-row">
+        <div>
+          <p class="eyebrow">RAH::AOI · RESEARCH DETAIL</p>
+          <h1 id="detailTitle">データ詳細</h1>
+          <p id="detailSubtitle" class="lede"></p>
+        </div>
+        <select id="detailLanguage" class="language-select">
+          <option value="ja">日本語</option>
+          <option value="en">English</option>
+          <option value="uk">Українська</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="section chart-card">
+      <div class="chart-wrap detail-chart-wrap">
+        <canvas id="detailChart"></canvas>
+      </div>
+    </section>
+
+    <section class="section table-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OBSERVATIONS</p>
+          <h2 id="tableTitle">月次データ</h2>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th id="thPeriod">期間</th>
+              <th id="thValue">指数</th>
+              <th id="thSource">出典</th>
+            </tr>
+          </thead>
+          <tbody id="detailRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section info-card">
+      <p class="eyebrow">PROVENANCE</p>
+      <div id="detailSourceMeta" class="source-meta"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="./assets/details.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+*.dump
+*.sql
+*.zip
+*.bak
+__pycache__/
+runtime/
+backups/
+data/raw/
+data/staging/
+node_modules/
+.DS_Store
+Thumbs.db

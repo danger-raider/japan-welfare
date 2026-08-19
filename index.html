@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="日本の障害福祉サービスにおける報酬とコストの変化を公開データで可視化する独立研究プロジェクト。">
+  <title>Japan Welfare Research · RAH::AOI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f8bd8'/%3E%3Cpath d='M32 50S10 38 10 22c0-8 10-12 16-5l6 7 6-7c6-7 16-3 16 5 0 16-22 28-22 28z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="RAH AOI">
+        <strong>RAH::<span>AOI</span></strong>
+        <small>INDEPENDENT OPEN-DATA RESEARCH</small>
+      </a>
+
+      <div class="header-actions">
+        <div class="font-controls" aria-label="Text size">
+          <button id="fontDecrease" class="font-button" type="button" title="Smaller text">A−</button>
+          <button id="fontReset" class="font-button active" type="button" title="Default text size">A</button>
+          <button id="fontIncrease" class="font-button" type="button" title="Larger text">A＋</button>
+        </div>
+        <nav class="header-nav">
+        <button class="lang-pill active" data-lang="ja" type="button">日本語</button>
+        <button class="lang-pill" data-lang="en" type="button">English</button>
+        <button class="lang-pill" data-lang="uk" type="button">Українська</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="section-kicker">障害福祉 × OPEN DATA</p>
+        <h1 data-i18n="title">日本の障害福祉サービスにおける<br>報酬とコストの変化</h1>
+        <p class="hero-lede" data-i18n="subtitle">
+          公開された政府統計と制度資料を、出典を追跡できる形で比較・可視化します。
+        </p>
+      </div>
+
+      <aside class="aoi-message">
+        <div class="aoi-copy">
+          <p data-i18n="aoiLine1">小さな改善の積み重ねが、</p>
+          <p data-i18n="aoiLine2">未来をやさしく変えていく。</p>
+          <strong>KAIZEN <span data-i18n="kaizen">毎日、より良く。</span></strong>
+        </div>
+        <div class="aoi-mascot-slot" id="aoiMascotSlot" aria-label="Aoi Professional mascot">
+          <div class="aoi-placeholder">
+            <div class="heart">♥</div>
+            <span>AOI</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <div id="dataAlert" class="data-alert" hidden></div>
+
+    <section class="kpi-grid" id="kpiGrid" aria-live="polite"></section>
+
+    <section class="workspace-grid">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <div class="title-line">
+              <h2 data-i18n="chartTitle">全国CPIの推移</h2>
+              <span class="badge">2020=100</span>
+            </div>
+            <div class="legend" id="legend"></div>
+          </div>
+          <div class="chart-controls">
+            <label>
+              <span data-i18n="fromYear">開始</span>
+              <select id="fromYearSelect" aria-label="Start year"></select>
+            </label>
+            <label>
+              <span data-i18n="toYear">終了</span>
+              <select id="toYearSelect" aria-label="End year"></select>
+            </label>
+            <label>
+              <span data-i18n="display">表示</span>
+              <select id="indicatorSelect">
+                <option value="all">すべての指標</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div id="rangeSummary" class="range-summary"></div>
+        <div class="chart-wrap">
+          <canvas id="mainChart"></canvas>
+        </div>
+
+        <div class="chart-note">
+          <span class="info-icon">i</span>
+          <span data-i18n="cpiCaveat">
+            CPIは事業所の実際のコストそのものではありません。外部の価格圧力を示す指標として使用しています。
+          </span>
+        </div>
+      </article>
+
+      <article class="card map-card">
+        <div class="card-head">
+          <div>
+            <h2 data-i18n="mapTitle">地域からデータを見る</h2>
+            <p class="subtle" data-i18n="mapSubtitle">
+              日本全国または都道府県を選択して、データの対象範囲と公開状況を確認できます。
+            </p>
+          </div>
+          <button id="selectJapan" class="scope-button active" type="button">
+            <span data-i18n="allJapan">全国</span>
+          </button>
+        </div>
+
+        <div class="map-stage leaflet-stage">
+          <div id="japanMap" class="japan-map leaflet-map" aria-label="Map of Japan"></div>
+
+          <aside class="prefecture-panel" id="prefecturePanel">
+            <div class="panel-status" id="panelStatus">データ公開中</div>
+            <h3 id="panelTitle">全国</h3>
+            <p id="panelDescription"></p>
+
+            <div class="scope-details">
+              <div><span data-i18n="scopeLabel">データ範囲</span><strong id="panelScope">全国</strong></div>
+              <div><span data-i18n="periodLabel">期間</span><strong id="panelPeriod">—</strong></div>
+              <div><span data-i18n="sourceLabel">出典</span><strong id="panelSource">—</strong></div>
+            </div>
+
+            <div id="panelMetric" class="panel-metric"></div>
+
+            <button id="panelDetails" class="primary-button" type="button">
+              <span data-i18n="details">詳細を表示</span>
+            </button>
+          </aside>
+        </div>
+
+        <div class="status-legend">
+          <span><i class="dot available"></i><span data-i18n="available">データ公開中</span></span>
+          <span><i class="dot preparing"></i><span data-i18n="preparing">データ準備中</span></span>
+          <span><i class="dot planned"></i><span data-i18n="planned">近日公開予定</span></span>
+        </div>
+      </article>
+    </section>
+
+    <section class="info-grid">
+      <article class="card info-card methodology-card">
+        <div class="info-card-title">
+          <span class="icon-chip blue">i</span>
+          <h3 data-i18n="methodology">この数字は何を意味するのか</h3>
+        </div>
+        <p data-i18n="methodologyText">
+          この段階では2020年平均を100とする全国CPIを表示しています。福祉事業所の実支出や報酬改定との差は、今後のデータ層で別々に検証します。
+        </p>
+        <div class="concept-flow">
+          <div><span>🧺</span><b data-i18n="costPressure">物価</b><small data-i18n="costPressureSub">コスト圧力</small></div>
+          <span>→</span>
+          <div><span>🤲</span><b data-i18n="reimbursement">報酬</b><small data-i18n="reimbursementSub">制度の対応</small></div>
+          <span>=</span>
+          <div><span>⚖</span><b data-i18n="gap">ギャップ</b><small data-i18n="gapSub">検証対象</small></div>
+        </div>
+      </article>
+
+      <article class="card info-card provenance-card">
+        <div class="info-card-title">
+          <span class="icon-chip sky">▣</span>
+          <h3 data-i18n="provenance">出典を追跡できます</h3>
+        </div>
+        <div id="provenanceBody" class="provenance-body"></div>
+        <button class="secondary-button" id="openDetail" type="button" data-i18n="sourceDetail">
+          詳細な出典情報を見る
+        </button>
+      </article>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <div class="mini-aoi">♥</div>
+        <div>
+          <strong>The Heart of Robot Aoi</strong>
+          <p>心と技術で、より良い未来を。<br>ロボットから人へ。人からロボットへ。</p>
+        </div>
+      </div>
+
+      <nav class="footer-links">
+        <span>▣ <span data-i18n="footerData">データについて</span></span>
+        <span>⚗ <span data-i18n="footerMethod">方法論</span></span>
+        <span>▤ <span data-i18n="footerTerms">用語集</span></span>
+        <span>↻ <span data-i18n="footerHistory">更新履歴</span></span>
+      </nav>
+
+      <div class="footer-legal">
+        <strong>Independent research project.</strong>
+        <span data-i18n="notOfficial">厚生労働省、e-Stat、日本政府の公式サイトではありません。</span>
+        <span>Developed by Dmytro Haponiuk · The Heart of Robot Aoi.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

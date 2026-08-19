@@ -1,0 +1,425 @@
+[
+  {
+    "code": "01",
+    "name_ja": "北海道",
+    "name_en": "Hokkaido",
+    "name_uk": "Хоккайдо",
+    "lat": 43.06,
+    "lon": 141.35,
+    "status": "planned"
+  },
+  {
+    "code": "02",
+    "name_ja": "青森県",
+    "name_en": "Aomori",
+    "name_uk": "Аоморі",
+    "lat": 40.82,
+    "lon": 140.74,
+    "status": "planned"
+  },
+  {
+    "code": "03",
+    "name_ja": "岩手県",
+    "name_en": "Iwate",
+    "name_uk": "Івате",
+    "lat": 39.7,
+    "lon": 141.15,
+    "status": "planned"
+  },
+  {
+    "code": "04",
+    "name_ja": "宮城県",
+    "name_en": "Miyagi",
+    "name_uk": "Міяґі",
+    "lat": 38.27,
+    "lon": 140.87,
+    "status": "planned"
+  },
+  {
+    "code": "05",
+    "name_ja": "秋田県",
+    "name_en": "Akita",
+    "name_uk": "Акіта",
+    "lat": 39.72,
+    "lon": 140.1,
+    "status": "planned"
+  },
+  {
+    "code": "06",
+    "name_ja": "山形県",
+    "name_en": "Yamagata",
+    "name_uk": "Ямаґата",
+    "lat": 38.24,
+    "lon": 140.36,
+    "status": "planned"
+  },
+  {
+    "code": "07",
+    "name_ja": "福島県",
+    "name_en": "Fukushima",
+    "name_uk": "Фукусіма",
+    "lat": 37.75,
+    "lon": 140.47,
+    "status": "planned"
+  },
+  {
+    "code": "08",
+    "name_ja": "茨城県",
+    "name_en": "Ibaraki",
+    "name_uk": "Ібаракі",
+    "lat": 36.34,
+    "lon": 140.45,
+    "status": "planned"
+  },
+  {
+    "code": "09",
+    "name_ja": "栃木県",
+    "name_en": "Tochigi",
+    "name_uk": "Тотіґі",
+    "lat": 36.57,
+    "lon": 139.88,
+    "status": "planned"
+  },
+  {
+    "code": "10",
+    "name_ja": "群馬県",
+    "name_en": "Gunma",
+    "name_uk": "Ґумма",
+    "lat": 36.39,
+    "lon": 139.06,
+    "status": "planned"
+  },
+  {
+    "code": "11",
+    "name_ja": "埼玉県",
+    "name_en": "Saitama",
+    "name_uk": "Сайтама",
+    "lat": 35.86,
+    "lon": 139.65,
+    "status": "planned"
+  },
+  {
+    "code": "12",
+    "name_ja": "千葉県",
+    "name_en": "Chiba",
+    "name_uk": "Тіба",
+    "lat": 35.61,
+    "lon": 140.12,
+    "status": "planned"
+  },
+  {
+    "code": "13",
+    "name_ja": "東京都",
+    "name_en": "Tokyo",
+    "name_uk": "Токіо",
+    "lat": 35.68,
+    "lon": 139.69,
+    "status": "planned"
+  },
+  {
+    "code": "14",
+    "name_ja": "神奈川県",
+    "name_en": "Kanagawa",
+    "name_uk": "Канаґава",
+    "lat": 35.45,
+    "lon": 139.64,
+    "status": "planned"
+  },
+  {
+    "code": "15",
+    "name_ja": "新潟県",
+    "name_en": "Niigata",
+    "name_uk": "Ніїґата",
+    "lat": 37.9,
+    "lon": 139.02,
+    "status": "planned"
+  },
+  {
+    "code": "16",
+    "name_ja": "富山県",
+    "name_en": "Toyama",
+    "name_uk": "Тояма",
+    "lat": 36.7,
+    "lon": 137.21,
+    "status": "planned"
+  },
+  {
+    "code": "17",
+    "name_ja": "石川県",
+    "name_en": "Ishikawa",
+    "name_uk": "Ісікава",
+    "lat": 36.59,
+    "lon": 136.63,
+    "status": "planned"
+  },
+  {
+    "code": "18",
+    "name_ja": "福井県",
+    "name_en": "Fukui",
+    "name_uk": "Фукуї",
+    "lat": 36.07,
+    "lon": 136.22,
+    "status": "planned"
+  },
+  {
+    "code": "19",
+    "name_ja": "山梨県",
+    "name_en": "Yamanashi",
+    "name_uk": "Яманасі",
+    "lat": 35.66,
+    "lon": 138.57,
+    "status": "planned"
+  },
+  {
+    "code": "20",
+    "name_ja": "長野県",
+    "name_en": "Nagano",
+    "name_uk": "Наґано",
+    "lat": 36.65,
+    "lon": 138.18,
+    "status": "planned"
+  },
+  {
+    "code": "21",
+    "name_ja": "岐阜県",
+    "name_en": "Gifu",
+    "name_uk": "Ґіфу",
+    "lat": 35.39,
+    "lon": 136.72,
+    "status": "planned"
+  },
+  {
+    "code": "22",
+    "name_ja": "静岡県",
+    "name_en": "Shizuoka",
+    "name_uk": "Сідзуока",
+    "lat": 34.98,
+    "lon": 138.38,
+    "status": "planned"
+  },
+  {
+    "code": "23",
+    "name_ja": "愛知県",
+    "name_en": "Aichi",
+    "name_uk": "Айті",
+    "lat": 35.18,
+    "lon": 136.91,
+    "status": "planned"
+  },
+  {
+    "code": "24",
+    "name_ja": "三重県",
+    "name_en": "Mie",
+    "name_uk": "Міє",
+    "lat": 34.73,
+    "lon": 136.51,
+    "status": "planned"
+  },
+  {
+    "code": "25",
+    "name_ja": "滋賀県",
+    "name_en": "Shiga",
+    "name_uk": "Сіґа",
+    "lat": 35.0,
+    "lon": 135.87,
+    "status": "planned"
+  },
+  {
+    "code": "26",
+    "name_ja": "京都府",
+    "name_en": "Kyoto",
+    "name_uk": "Кіото",
+    "lat": 35.02,
+    "lon": 135.76,
+    "status": "planned"
+  },
+  {
+    "code": "27",
+    "name_ja": "大阪府",
+    "name_en": "Osaka",
+    "name_uk": "Осака",
+    "lat": 34.69,
+    "lon": 135.5,
+    "status": "planned"
+  },
+  {
+    "code": "28",
+    "name_ja": "兵庫県",
+    "name_en": "Hyogo",
+    "name_uk": "Хьоґо",
+    "lat": 34.69,
+    "lon": 135.18,
+    "status": "planned"
+  },
+  {
+    "code": "29",
+    "name_ja": "奈良県",
+    "name_en": "Nara",
+    "name_uk": "Нара",
+    "lat": 34.69,
+    "lon": 135.83,
+    "status": "planned"
+  },
+  {
+    "code": "30",
+    "name_ja": "和歌山県",
+    "name_en": "Wakayama",
+    "name_uk": "Вакаяма",
+    "lat": 34.23,
+    "lon": 135.17,
+    "status": "planned"
+  },
+  {
+    "code": "31",
+    "name_ja": "鳥取県",
+    "name_en": "Tottori",
+    "name_uk": "Тотторі",
+    "lat": 35.5,
+    "lon": 134.24,
+    "status": "planned"
+  },
+  {
+    "code": "32",
+    "name_ja": "島根県",
+    "name_en": "Shimane",
+    "name_uk": "Сімане",
+    "lat": 35.47,
+    "lon": 133.05,
+    "status": "planned"
+  },
+  {
+    "code": "33",
+    "name_ja": "岡山県",
+    "name_en": "Okayama",
+    "name_uk": "Окаяма",
+    "lat": 34.66,
+    "lon": 133.93,
+    "status": "planned"
+  },
+  {
+    "code": "34",
+    "name_ja": "広島県",
+    "name_en": "Hiroshima",
+    "name_uk": "Хіросіма",
+    "lat": 34.4,
+    "lon": 132.46,
+    "status": "planned"
+  },
+  {
+    "code": "35",
+    "name_ja": "山口県",
+    "name_en": "Yamaguchi",
+    "name_uk": "Ямаґуті",
+    "lat": 34.19,
+    "lon": 131.47,
+    "status": "planned"
+  },
+  {
+    "code": "36",
+    "name_ja": "徳島県",
+    "name_en": "Tokushima",
+    "name_uk": "Токусіма",
+    "lat": 34.07,
+    "lon": 134.56,
+    "status": "planned"
+  },
+  {
+    "code": "37",
+    "name_ja": "香川県",
+    "name_en": "Kagawa",
+    "name_uk": "Каґава",
+    "lat": 34.34,
+    "lon": 134.04,
+    "status": "planned"
+  },
+  {
+    "code": "38",
+    "name_ja": "愛媛県",
+    "name_en": "Ehime",
+    "name_uk": "Ехіме",
+    "lat": 33.84,
+    "lon": 132.77,
+    "status": "planned"
+  },
+  {
+    "code": "39",
+    "name_ja": "高知県",
+    "name_en": "Kochi",
+    "name_uk": "Коті",
+    "lat": 33.56,
+    "lon": 133.53,
+    "status": "planned"
+  },
+  {
+    "code": "40",
+    "name_ja": "福岡県",
+    "name_en": "Fukuoka",
+    "name_uk": "Фукуока",
+    "lat": 33.61,
+    "lon": 130.42,
+    "status": "planned"
+  },
+  {
+    "code": "41",
+    "name_ja": "佐賀県",
+    "name_en": "Saga",
+    "name_uk": "Саґа",
+    "lat": 33.25,
+    "lon": 130.3,
+    "status": "planned"
+  },
+  {
+    "code": "42",
+    "name_ja": "長崎県",
+    "name_en": "Nagasaki",
+    "name_uk": "Наґасакі",
+    "lat": 32.75,
+    "lon": 129.87,
+    "status": "planned"
+  },
+  {
+    "code": "43",
+    "name_ja": "熊本県",
+    "name_en": "Kumamoto",
+    "name_uk": "Кумамото",
+    "lat": 32.79,
+    "lon": 130.74,
+    "status": "planned"
+  },
+  {
+    "code": "44",
+    "name_ja": "大分県",
+    "name_en": "Oita",
+    "name_uk": "Оїта",
+    "lat": 33.24,
+    "lon": 131.61,
+    "status": "planned"
+  },
+  {
+    "code": "45",
+    "name_ja": "宮崎県",
+    "name_en": "Miyazaki",
+    "name_uk": "Міядзакі",
+    "lat": 31.91,
+    "lon": 131.42,
+    "status": "planned"
+  },
+  {
+    "code": "46",
+    "name_ja": "鹿児島県",
+    "name_en": "Kagoshima",
+    "name_uk": "Каґосіма",
+    "lat": 31.56,
+    "lon": 130.56,
+    "status": "planned"
+  },
+  {
+    "code": "47",
+    "name_ja": "沖縄県",
+    "name_en": "Okinawa",
+    "name_uk": "Окінава",
+    "lat": 26.21,
+    "lon": 127.68,
+    "status": "planned"
+  }
+]

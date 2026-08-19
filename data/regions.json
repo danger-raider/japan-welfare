@@ -1,0 +1,16 @@
+[
+  {
+    "code": "JP",
+    "name_ja": "全国",
+    "name_en": "Japan",
+    "level": "country",
+    "parent_code": null
+  },
+  {
+    "code": "JP-01",
+    "name_ja": "北海道",
+    "name_en": "Hokkaido",
+    "level": "prefecture",
+    "parent_code": "JP"
+  }
+]
