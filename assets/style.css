@@ -908,3 +908,123 @@ h1 {
 @media(max-width: 1180px) {
   .leaflet-stage { height: 500px; }
 }
+
+
+/* v1.15 public documents, version marker and regional scope controls */
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #287bb7;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color .15s ease, border-color .15s ease;
+}
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: #155f99;
+  border-bottom-color: #78b9e5;
+}
+.product-version {
+  margin-top: 4px;
+  color: #74869d;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: calc(9px * var(--font-scale));
+}
+.regional-scope-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 10px;
+}
+.regional-scope-choice {
+  border: 1px solid #cfe1ee;
+  border-radius: 9px;
+  background: #f7fbff;
+  color: #49637e;
+  padding: 6px 9px;
+  font-size: calc(9px * var(--font-scale));
+  font-weight: 700;
+  cursor: pointer;
+}
+.regional-scope-choice.active {
+  border-color: #6ab2e3;
+  background: #e8f5ff;
+  color: #247fbd;
+}
+.scope-base-note {
+  margin-top: 5px;
+  color: #8190a5;
+  font-size: calc(9px * var(--font-scale));
+}
+.pref-marker.available { background:#3ea67a; }
+.pref-marker.preparing { background:#e0ae3c; }
+.pref-marker.planned { background:#91a4bb; }
+
+/* v1.15 dataset × region public navigation */
+.scope-select-label {
+  min-width: 220px;
+}
+.scope-select-label select {
+  min-width: 220px;
+}
+
+.pref-marker.checked-no-match {
+  background: #c98673;
+}
+
+.city-marker {
+  position: relative;
+  width: 18px;
+  height: 22px;
+  border-radius: 10px 10px 10px 2px;
+  border: 2px solid #fff;
+  background: #91a4bb;
+  box-shadow: 0 3px 8px rgba(30,73,105,.32);
+  transform: rotate(-8deg);
+}
+.city-marker span {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #fff;
+}
+.city-marker.available { background: #3ea67a; }
+.city-marker.preparing { background: #e0ae3c; }
+.city-marker.checked-no-match { background: #c98673; }
+.city-marker.planned { background: #91a4bb; }
+.city-marker.selected {
+  outline: 3px solid rgba(47,139,216,.26);
+  transform: rotate(-8deg) scale(1.12);
+}
+
+.regional-scope-label {
+  flex-basis: 100%;
+  color: #788aa1;
+  font-size: calc(9px * var(--font-scale));
+  font-weight: 700;
+}
+
+.map-error {
+  padding: 20px;
+  color: #8a4b43;
+}
+
+@media(max-width: 980px) {
+  .scope-select-label,
+  .scope-select-label select {
+    min-width: 170px;
+  }
+}
+
+/* v1.15 source-details view */
+.details-shell{max-width:1180px;margin:0 auto}.details-header{display:flex;align-items:center;justify-content:space-between}.details-main{padding:28px 0 48px}.details-back{display:inline-block;margin-bottom:20px;color:#2f76b5;text-decoration:none;font-weight:600}.details-heading{align-items:flex-start;margin-bottom:22px}.details-heading h1{margin:.25rem 0 .4rem}.details-heading p{margin:0;color:#6f8093}.details-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}.details-summary-card,.details-source-card,.details-note-card,.details-series-card{padding:22px}.details-summary-card h2,.details-source-card h2,.details-note-card h2,.details-series-card h2{margin-top:0}.details-status{display:inline-flex;padding:6px 10px;border-radius:999px;background:#eef3f7;color:#607083;margin-bottom:14px;font-weight:700}.details-status.available{background:#e7f7ef;color:#267653}.details-status.preparing{background:#fff5dc;color:#9a6a16}.details-status.checked-no-match{background:#f4effb;color:#7152a6}.details-list{margin:0}.details-list>div{display:grid;grid-template-columns:minmax(150px,.75fr) 1.25fr;gap:14px;padding:10px 0;border-bottom:1px solid #e8eef3}.details-list>div:last-child{border-bottom:0}.details-list dt{color:#6f8093}.details-list dd{margin:0;overflow-wrap:anywhere}.details-note-card{margin-bottom:18px}.details-note-card p:last-child{margin-bottom:0}.details-section-title{display:flex;justify-content:space-between;align-items:center;gap:12px}.details-table-wrap{overflow-x:auto}.details-table{width:100%;border-collapse:collapse}.details-table th,.details-table td{text-align:left;padding:10px 8px;border-bottom:1px solid #e8eef3;vertical-align:top}.details-table th{color:#65768a;font-size:.9rem}.details-footer{margin-top:0}@media(max-width:760px){.details-main{padding-left:14px;padding-right:14px}.details-grid{grid-template-columns:1fr}.details-list>div{grid-template-columns:1fr}.details-header{padding-left:14px;padding-right:14px}}
+
+/* v1.15.2: keep native form controls visually stable across browser themes. */
+.chart-controls select {
+  color-scheme: light;
+  background-color: #fff;
+}

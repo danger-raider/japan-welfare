@@ -12,5 +12,19 @@
     "name_en": "Hokkaido",
     "level": "prefecture",
     "parent_code": "JP"
+  },
+  {
+    "code": "JP-01-01100",
+    "name_ja": "札幌市",
+    "name_en": "Sapporo City",
+    "level": "city",
+    "parent_code": "JP-01"
+  },
+  {
+    "code": "JP-02-02201",
+    "name_ja": "青森市",
+    "name_en": "Aomori City",
+    "level": "city",
+    "parent_code": "JP-02"
   }
 ]

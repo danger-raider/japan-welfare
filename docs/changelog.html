@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Update history · Japan Welfare Research</title>
+  <link rel="stylesheet" href="../assets/docs.css?v=1.15.3">
+</head>
+<body>
+  <main class="docs-shell">
+    <header class="docs-header">
+      <a class="docs-brand" href="../">RAH::<span>AOI</span> · Japan Welfare Research</a>
+      <nav class="docs-nav">
+        <a href="../">Dashboard</a>
+        <button class="lang-btn active" data-lang="ja" type="button">日本語</button>
+        <button class="lang-btn" data-lang="en" type="button">English</button>
+        <button class="lang-btn" data-lang="uk" type="button">Українська</button>
+      </nav>
+    </header>
+    <section class="docs-hero">
+      <div class="doc-lang" data-lang="ja"><h1>更新履歴</h1><p>Japan Welfare Research 公開ドキュメント</p></div>
+      <div class="doc-lang" data-lang="en" hidden><h1>Update history</h1><p>Japan Welfare Research public documentation</p></div>
+      <div class="doc-lang" data-lang="uk" hidden><h1>Історія оновлень</h1><p>Публічна документація Japan Welfare Research</p></div>
+    </section>
+    <section class="docs-card">
+      <div class="doc-lang" data-lang="ja"><h2>公開変更履歴</h2><h3>v1.15.3 · 2026-08-20</h3><ul><li>Windows PowerShell 5.1 でインストーラーが解析失敗する原因となった二重 UTF-8 BOM を修正。</li><li>配布 ZIP をフラット構成に変更し、追加のトップレベルフォルダーを廃止。</li><li>リリースファイル名をバージョン番号だけで統一。</li><li>v1.15.2 の e-Stat インポート・preflight・キャッシュ対策をそのまま収録。</li></ul><h3>v1.15.2 · 2026-08-19</h3><ul><li>e-Stat 取得時の count-only フラグを修正し、実データセルを取得するよう変更。</li><li>CPI では表章項目を「指数」に限定し、前年比・ウエイト等の混入を防止。</li><li>Dataset × Region 更新前の安全チェックを追加。</li><li>公開 UI の静的アセットにバージョンを付与し、古い JavaScript/CSS キャッシュの混在を防止。</li><li>検証済みソースの基準年選択を設定順どおりに決定するよう修正。</li></ul><h3>v1.15.1 · 2026-08-19</h3><ul><li>Windows PowerShell 5.1 で JSON 配列件数を誤判定する Publication Gate の不具合を修正。</li><li>公開データやデータベース内容への変更はありません。</li></ul><h3>v1.15.0 · 2026-08-19</h3><ul><li>Dataset × Region モデルを導入し、旧 Region Enable 概念を廃止。</li><li>管理画面を日本語・英語・ウクライナ語に対応。</li><li>管理画面に人間向けの実行結果パネルを追加。</li><li>検証済み e-Stat ソース向けの汎用インポーターを追加。</li><li>公開サイトに地域セレクター、都市マーカー、製品バージョンを追加。</li><li>公開ドキュメントと Publication Gate を拡張。</li></ul><h3>v1.14.0</h3><p>Dataset-aware e-Stat discovery を導入。</p><h3>v1.13.x</h3><p>全国 94 地域レジストリ、Data Control Plane、e-Stat API 設定、PowerShell 5.1 UI 修正。</p></div>
+      <div class="doc-lang" data-lang="en" hidden><h2>Public change history</h2><h3>v1.15.3 · 2026-08-20</h3><ul><li>Fixed the double UTF-8 BOM that caused the installer to fail parsing under Windows PowerShell 5.1.</li><li>Release ZIPs now use a flat root without an extra top-level folder.</li><li>Release archive names now end with the version only.</li><li>Includes the e-Stat import, preflight and cache fixes prepared in v1.15.2.</li></ul><h3>v1.15.2 · 2026-08-19</h3><ul><li>Fixed e-Stat data retrieval so update jobs request real VALUE cells instead of count-only responses.</li><li>CPI imports now explicitly select the Index measure, preventing rates and weights from entering index series.</li><li>Added a guarded preflight before Dataset × Region updates.</li><li>Versioned public static assets to prevent stale JavaScript/CSS cache mixing.</li><li>Fixed verified-source base-year selection to follow configured preference order.</li></ul><h3>v1.15.1 · 2026-08-19</h3><ul><li>Fixed a Publication Gate bug that miscounted top-level JSON arrays under Windows PowerShell 5.1.</li><li>No validated data or database content was changed by this hotfix.</li></ul><h3>v1.15.0 · 2026-08-19</h3><ul><li>Introduced Dataset × Region state and retired generic Region Enable.</li><li>Added Ukrainian, English and Japanese Admin UI.</li><li>Added a human-readable operation-result panel.</li><li>Added the first generic importer for verified e-Stat index series.</li><li>Added a public data-scope selector, city markers and product version.</li><li>Added public documentation and strengthened the publication gate.</li></ul><h3>v1.14.0</h3><p>Introduced dataset-aware e-Stat source discovery.</p><h3>v1.13.x</h3><p>Added the nationwide 94-region registry, Data Control Plane, e-Stat API configuration and PowerShell 5.1 UI fixes.</p></div>
+      <div class="doc-lang" data-lang="uk" hidden><h2>Публічна історія змін</h2><h3>v1.15.3 · 2026-08-20</h3><ul><li>Виправлено подвійний UTF-8 BOM, через який інсталятор не парсився у Windows PowerShell 5.1.</li><li>ZIP релізу тепер має плоский корінь без додаткової верхньої папки.</li><li>Назва архіву тепер закінчується тільки номером версії.</li><li>До релізу включено виправлення імпорту e-Stat, preflight та кешування, підготовлені у v1.15.2.</li></ul><h3>v1.15.2 · 2026-08-19</h3><ul><li>Виправлено отримання даних e-Stat: update тепер завантажує реальні VALUE-комірки замість режиму count-only.</li><li>Для CPI імпорт явно обмежено показником «Індекс», щоб не змішувати індекс із темпами та вагами.</li><li>Додано захисну перевірку перед оновленням Dataset × Region.</li><li>Статичним ресурсам публічного UI додано версію, щоб браузер не змішував старі JavaScript/CSS із новим HTML.</li><li>Виправлено вибір базового року серед підтверджених джерел відповідно до налаштованого пріоритету.</li></ul><h3>v1.15.1 · 2026-08-19</h3><ul><li>Виправлено помилку Publication Gate, через яку Windows PowerShell 5.1 неправильно рахував елементи JSON-масивів.</li><li>Хотфікс не змінює валідовані дані або вміст бази даних.</li></ul><h3>v1.15.0 · 2026-08-19</h3><ul><li>Запроваджено модель Dataset × Region і прибрано загальний Region Enable.</li><li>Адмінку перекладено українською, англійською та японською.</li><li>Додано окрему панель зрозумілого результату операцій.</li><li>Додано перший універсальний імпортер для перевірених індексних серій e-Stat.</li><li>На публічний сайт додано вибір обсягу даних, маркери міст і версію продукту.</li><li>Додано публічні документи та посилено Publication Gate.</li></ul><h3>v1.14.0</h3><p>Додано dataset-aware пошук джерел e-Stat.</p><h3>v1.13.x</h3><p>Додано загальнояпонський реєстр із 94 регіонів, Data Control Plane, налаштування e-Stat API та виправлення UI для PowerShell 5.1.</p></div>
+    </section>
+    <footer class="docs-footer">
+      <span>Independent open-data research · Developed by Dmytro Haponiuk · The Heart of Robot Aoi</span>
+      <span data-version>JWR</span>
+    </footer>
+  </main>
+  <script src="../assets/docs.js?v=1.15.3"></script>
+</body>
+</html>

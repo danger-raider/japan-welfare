@@ -2,64 +2,83 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research detail · The Heart of Robot Aoi</title>
-  <link rel="stylesheet" href="./assets/style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Detailed source and provenance information for Japan Welfare Research.">
+  <title>Source details · Japan Welfare Research</title>
+  <link rel="stylesheet" href="./assets/style.css?v=1.15.3">
 </head>
-<body class="details-page">
-  <header class="detail-header">
-    <div class="shell">
-      <a class="back-link" href="./">← <span id="backText">ダッシュボードへ戻る</span></a>
-      <div class="detail-title-row">
+<body>
+  <div class="page-shell details-shell">
+    <header class="site-header details-header">
+      <a class="brand" href="./" aria-label="Japan Welfare Research home">
+        <strong>RAH::<span>AOI</span></strong>
+      </a>
+      <div class="language-switch" aria-label="Language">
+        <button class="lang-pill" type="button" data-lang="ja">日本語</button>
+        <button class="lang-pill" type="button" data-lang="en">EN</button>
+        <button class="lang-pill" type="button" data-lang="uk">UA</button>
+      </div>
+    </header>
+
+    <main class="details-main">
+      <a class="details-back" href="./" data-i18n="back">← ダッシュボードに戻る</a>
+      <div class="section-heading details-heading">
         <div>
-          <p class="eyebrow">RAH::AOI · RESEARCH DETAIL</p>
-          <h1 id="detailTitle">データ詳細</h1>
-          <p id="detailSubtitle" class="lede"></p>
+          <div class="eyebrow">Japan Welfare Research</div>
+          <h1 data-i18n="title">出典とデータ範囲の詳細</h1>
+          <p data-i18n="subtitle">公開されている値について、地域、基準年、出典、取得時点を確認できます。</p>
         </div>
-        <select id="detailLanguage" class="language-select">
-          <option value="ja">日本語</option>
-          <option value="en">English</option>
-          <option value="uk">Українська</option>
-        </select>
+        <span id="detailsVersion" class="product-version">JWR v—</span>
       </div>
-    </div>
-  </header>
 
-  <main class="shell">
-    <section class="section chart-card">
-      <div class="chart-wrap detail-chart-wrap">
-        <canvas id="detailChart"></canvas>
-      </div>
-    </section>
+      <section class="details-grid">
+        <article class="card details-summary-card">
+          <h2 id="scopeTitle">—</h2>
+          <div id="scopeStatus" class="details-status">—</div>
+          <dl class="details-list">
+            <div><dt data-i18n="dataset">データセット</dt><dd id="datasetValue">—</dd></div>
+            <div><dt data-i18n="scope">データ範囲</dt><dd id="scopeValue">—</dd></div>
+            <div><dt data-i18n="period">期間</dt><dd id="periodValue">—</dd></div>
+            <div><dt data-i18n="base">基準年</dt><dd id="baseValue">—</dd></div>
+            <div><dt data-i18n="count">検証済み観測値</dt><dd id="countValue">—</dd></div>
+          </dl>
+        </article>
 
-    <section class="section table-card">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">OBSERVATIONS</p>
-          <h2 id="tableTitle">月次データ</h2>
+        <article class="card details-source-card">
+          <h2 data-i18n="sourceTitle">公式ソース</h2>
+          <dl class="details-list">
+            <div><dt data-i18n="officialArea">公式地域表記</dt><dd id="officialAreaValue">—</dd></div>
+            <div><dt>e-Stat statsDataId</dt><dd id="statsIdValue">—</dd></div>
+            <div><dt data-i18n="publisher">発行機関</dt><dd id="publisherValue">—</dd></div>
+            <div><dt data-i18n="retrieved">取得時点</dt><dd id="retrievedValue">—</dd></div>
+            <div><dt>SHA-256</dt><dd><code id="shaValue">—</code></dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="card details-note-card">
+        <h2 data-i18n="interpretation">解釈上の注意</h2>
+        <p data-i18n="caveat">CPIは福祉事業所の実際の運営費そのものではなく、外部の価格圧力を示す公式統計です。全国値を地域値の代わりに使用しません。</p>
+        <p id="availabilityNote"></p>
+      </section>
+
+      <section class="card details-series-card">
+        <div class="details-section-title">
+          <h2 data-i18n="series">公開系列</h2>
+          <span id="seriesCount">0</span>
         </div>
-      </div>
-      <div class="table-scroll">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th id="thPeriod">期間</th>
-              <th id="thValue">指数</th>
-              <th id="thSource">出典</th>
-            </tr>
-          </thead>
-          <tbody id="detailRows"></tbody>
-        </table>
-      </div>
-    </section>
+        <div id="seriesTable" class="details-table-wrap"></div>
+      </section>
+    </main>
 
-    <section class="section info-card">
-      <p class="eyebrow">PROVENANCE</p>
-      <div id="detailSourceMeta" class="source-meta"></div>
-    </section>
-  </main>
-
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
-  <script src="./assets/details.js"></script>
+    <footer class="site-footer details-footer">
+      <div class="footer-legal">
+        <strong>Independent research project.</strong>
+        <span data-i18n="notOfficial">厚生労働省、e-Stat、日本政府の公式サイトではありません。</span>
+        <span>Developed by Dmytro Haponiuk · The Heart of Robot Aoi.</span>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/details.js?v=1.15.3"></script>
 </body>
 </html>

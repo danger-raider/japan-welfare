@@ -7,7 +7,7 @@
   <title>Japan Welfare Research · RAH::AOI</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f8bd8'/%3E%3Cpath d='M32 50S10 38 10 22c0-8 10-12 16-5l6 7 6-7c6-7 16-3 16 5 0 16-22 28-22 28z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/style.css?v=1.15.3">
 </head>
 <body>
   <div class="page-shell">
@@ -65,12 +65,16 @@
         <div class="card-head">
           <div>
             <div class="title-line">
-              <h2 data-i18n="chartTitle">全国CPIの推移</h2>
-              <span class="badge">2020=100</span>
+              <h2 id="chartTitle" data-i18n="chartTitle">全国CPIの推移</h2>
+              <span id="baseBadge" class="badge">選択開始=100</span>
             </div>
             <div class="legend" id="legend"></div>
           </div>
           <div class="chart-controls">
+            <label class="scope-select-label">
+              <span data-i18n="scopeSelector">データ範囲</span>
+              <select id="scopeSelect" aria-label="Data scope"></select>
+            </label>
             <label>
               <span data-i18n="fromYear">開始</span>
               <select id="fromYearSelect" aria-label="Start year"></select>
@@ -128,6 +132,8 @@
               <div><span data-i18n="sourceLabel">出典</span><strong id="panelSource">—</strong></div>
             </div>
 
+            <div id="regionalScopeChoices" class="regional-scope-choices" hidden></div>
+
             <div id="panelMetric" class="panel-metric"></div>
 
             <button id="panelDetails" class="primary-button" type="button">
@@ -183,23 +189,24 @@
         </div>
       </div>
 
-      <nav class="footer-links">
-        <span>▣ <span data-i18n="footerData">データについて</span></span>
-        <span>⚗ <span data-i18n="footerMethod">方法論</span></span>
-        <span>▤ <span data-i18n="footerTerms">用語集</span></span>
-        <span>↻ <span data-i18n="footerHistory">更新履歴</span></span>
+      <nav class="footer-links" aria-label="Research documents">
+        <a id="footerDataLink" href="./docs/data.html">▣ <span data-i18n="footerData">データについて</span></a>
+        <a id="footerMethodLink" href="./docs/methodology.html">⚗ <span data-i18n="footerMethod">方法論</span></a>
+        <a id="footerTermsLink" href="./docs/glossary.html">▤ <span data-i18n="footerTerms">用語集</span></a>
+        <a id="footerHistoryLink" href="./docs/changelog.html">↻ <span data-i18n="footerHistory">更新履歴</span></a>
       </nav>
 
       <div class="footer-legal">
         <strong>Independent research project.</strong>
         <span data-i18n="notOfficial">厚生労働省、e-Stat、日本政府の公式サイトではありません。</span>
         <span>Developed by Dmytro Haponiuk · The Heart of Robot Aoi.</span>
+        <span id="productVersion" class="product-version">JWR v—</span>
       </div>
     </footer>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="./assets/app.js"></script>
+  <script src="./assets/app.js?v=1.15.3"></script>
 </body>
 </html>
