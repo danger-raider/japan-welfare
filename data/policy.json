@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "status": "available",
+  "scope": "JP",
+  "publisher": "Ministry of Health, Labour and Welfare",
+  "methodology": {
+    "reference_index_baseline": "2009-03-01",
+    "reference_index_baseline_value": 100.0,
+    "description_en": "A cumulative reference index built from MHLW's published headline system-wide disability-welfare reimbursement revision rates. It is not a provider tariff, accounting revenue, or a service-specific payable rate.",
+    "description_uk": "Кумулятивний довідковий індекс, побудований з опублікованих MHLW загальносистемних ставок перегляду компенсацій disability welfare. Це не тариф конкретного закладу, не бухгалтерський дохід і не конкретна ставка оплати послуги.",
+    "description_ja": "厚生労働省が公表する障害福祉サービス等報酬の全体改定率を累積した参照指数です。個別事業所の実収入、個別サービスの支払単価、会計上の収益を示すものではありません。"
+  },
+  "sources": {
+    "revision_history": {
+      "url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "title_ja": "障害福祉サービス等報酬改定の経緯",
+      "title_en": "History of disability welfare service reimbursement revisions"
+    },
+    "current_2026": {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000202214_00013.html",
+      "title_ja": "令和８年度障害福祉サービス等報酬改定について",
+      "title_en": "FY2026 disability welfare service reimbursement revision"
+    },
+    "current_structure": {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000174644_00022.html",
+      "title_ja": "報酬算定構造・サービスコード表等",
+      "title_en": "Reimbursement calculation structure and service code tables"
+    },
+    "b_type_2026_reference": {
+      "url": "https://www.mhlw.go.jp/content/12201000/001694960.pdf",
+      "title_ja": "令和８年度障害福祉サービス等報酬改定について（就労継続支援B型）",
+      "title_en": "FY2026 reimbursement revision material (Employment Continuation Support Type B)"
+    },
+    "b_type_regulation": {
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8477&dataType=0&pageNo=6",
+      "title_ja": "指定障害福祉サービス等に要する費用の額の算定に関する基準",
+      "title_en": "Official calculation standard for designated disability welfare services"
+    }
+  },
+  "revision_reference": [
+    {
+      "effective_date": "2009-04-01",
+      "label_ja": "平成21年度改定",
+      "label_en": "FY2009 revision",
+      "rate_percent": 5.1
+    },
+    {
+      "effective_date": "2012-04-01",
+      "label_ja": "平成24年度改定",
+      "label_en": "FY2012 revision",
+      "rate_percent": 2.0
+    },
+    {
+      "effective_date": "2014-04-01",
+      "label_ja": "平成26年度改定",
+      "label_en": "FY2014 revision",
+      "rate_percent": 0.69
+    },
+    {
+      "effective_date": "2015-04-01",
+      "label_ja": "平成27年度改定",
+      "label_en": "FY2015 revision",
+      "rate_percent": 0.0
+    },
+    {
+      "effective_date": "2017-04-01",
+      "label_ja": "平成29年度改定",
+      "label_en": "FY2017 revision",
+      "rate_percent": 1.09
+    },
+    {
+      "effective_date": "2018-04-01",
+      "label_ja": "平成30年度改定",
+      "label_en": "FY2018 revision",
+      "rate_percent": 0.47
+    },
+    {
+      "effective_date": "2019-10-01",
+      "label_ja": "令和元年10月改定",
+      "label_en": "October 2019 revision",
+      "rate_percent": 2.0,
+      "note_en": "Published headline rate: treatment improvement 1.56% + consumption-tax response 0.44%."
+    },
+    {
+      "effective_date": "2021-04-01",
+      "label_ja": "令和3年度改定",
+      "label_en": "FY2021 revision",
+      "rate_percent": 0.56,
+      "note_en": "Published headline rate includes a temporary +0.05% COVID-related evaluation through September 2021; therefore the cumulative reference index is an analytical reference, not a payable tariff series."
+    },
+    {
+      "effective_date": "2022-10-01",
+      "label_ja": "令和4年10月改定",
+      "label_en": "October 2022 revision",
+      "rate_percent": 1.72
+    },
+    {
+      "effective_date": "2024-04-01",
+      "label_ja": "令和6年度改定",
+      "label_en": "FY2024 revision",
+      "rate_percent": 1.12
+    },
+    {
+      "effective_date": "2026-06-01",
+      "label_ja": "令和8年度改定",
+      "label_en": "FY2026 revision",
+      "rate_percent": 1.84
+    }
+  ],
+  "revisions": [
+    {
+      "effective_date": "2009-04-01",
+      "revision_name": "平成21年度改定",
+      "notes": "{\"headline_rate_percent\": 5.1, \"label_en\": \"FY2009 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2012-04-01",
+      "revision_name": "平成24年度改定",
+      "notes": "{\"headline_rate_percent\": 2.0, \"label_en\": \"FY2012 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2014-04-01",
+      "revision_name": "平成26年度改定",
+      "notes": "{\"headline_rate_percent\": 0.69, \"label_en\": \"FY2014 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2015-04-01",
+      "revision_name": "平成27年度改定",
+      "notes": "{\"headline_rate_percent\": 0.0, \"label_en\": \"FY2015 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2017-04-01",
+      "revision_name": "平成29年度改定",
+      "notes": "{\"headline_rate_percent\": 1.09, \"label_en\": \"FY2017 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2018-04-01",
+      "revision_name": "平成30年度改定",
+      "notes": "{\"headline_rate_percent\": 0.47, \"label_en\": \"FY2018 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2019-10-01",
+      "revision_name": "令和元年10月改定",
+      "notes": "{\"headline_rate_percent\": 2.0, \"label_en\": \"October 2019 revision\", \"note_en\": \"Published headline rate: treatment improvement 1.56% + consumption-tax response 0.44%.\"}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2021-04-01",
+      "revision_name": "令和3年度改定",
+      "notes": "{\"headline_rate_percent\": 0.56, \"label_en\": \"FY2021 revision\", \"note_en\": \"Published headline rate includes a temporary +0.05% COVID-related evaluation through September 2021; therefore the cumulative reference index is an analytical reference, not a payable tariff series.\"}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2022-10-01",
+      "revision_name": "令和4年10月改定",
+      "notes": "{\"headline_rate_percent\": 1.72, \"label_en\": \"October 2022 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2024-04-01",
+      "revision_name": "令和6年度改定",
+      "notes": "{\"headline_rate_percent\": 1.12, \"label_en\": \"FY2024 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    },
+    {
+      "effective_date": "2026-06-01",
+      "revision_name": "令和8年度改定",
+      "notes": "{\"headline_rate_percent\": 1.84, \"label_en\": \"FY2026 revision\", \"note_en\": null}",
+      "source_title": "障害福祉サービス等報酬改定の経緯",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "source_url": "https://www.mhlw.go.jp/content/12401000/001696192.pdf",
+      "sha256": "c1830d53a661630e22c9633fff7e608a5d634fc22169f8bceca4050ee033c3c5",
+      "retrieved_at": "2026-08-22 21:42:09.436762+09"
+    }
+  ],
+  "reference_rates": [
+    {
+      "service_code": "employment-support-b",
+      "service_name_ja": "就労継続支援B型",
+      "service_name_en": "Employment Continuation Support Type B",
+      "effective_date": "2026-06-01",
+      "revision_name": "JWR reference rate: employment-support-b",
+      "rule_key": {
+        "capacity_max": 20,
+        "fee_category": "I",
+        "staffing_ratio": "6:1",
+        "average_monthly_wage_min_jpy": 48000
+      },
+      "units": 837.0,
+      "source_reference": "Type B fee (I), staffing 6:1, capacity up to 20, average monthly wage at least JPY 48,000",
+      "source_url": "https://www.mhlw.go.jp/content/12201000/001694960.pdf",
+      "sha256": "d8682d11a6f04704b7ea85d6b997317b38877bf41ec185602941012d1520d3a0"
+    }
+  ],
+  "rules": [
+    {
+      "code": "b-type-2026-threshold",
+      "service_code": "employment-support-b",
+      "effective_date": "2026-06-01",
+      "kind": "basic-fee-band",
+      "title_ja": "B型基本報酬区分の工賃基準見直し",
+      "title_en": "Type B basic-fee wage-band revision",
+      "title_uk": "Перегляд порогів базової компенсації Type B",
+      "summary_en": "For staffing 6:1 and capacity up to 20, the top displayed Type B fee band uses an average monthly wage threshold of JPY 48,000 and a reference value of 837 units.",
+      "summary_uk": "Для закладів Type B зі staffing 6:1 і місткістю до 20 осіб верхня показана категорія базової компенсації з 2026 року має поріг середнього місячного 工賃 ¥48 000 і довідкове значення 837 одиниць.",
+      "summary_ja": "人員配置6:1・定員20人以下の就労継続支援B型では、令和8年度改定後の最上位表示区分は平均工賃月額48,000円以上、837単位です。",
+      "source_key": "b_type_2026_reference"
+    },
+    {
+      "code": "b-type-new-provider-reduction-2026",
+      "service_code": "employment-support-b",
+      "effective_date": "2026-06-01",
+      "kind": "reduction",
+      "title_ja": "新規指定B型事業所の応急的報酬単価",
+      "title_en": "Emergency reduced rate for certain newly designated Type B providers",
+      "title_uk": "Тимчасове зниження ставки для частини нових закладів Type B",
+      "summary_en": "Certain Type B providers newly designated on or after 1 June 2026 are calculated at 98.4% of the specified units, subject to official geographic/necessity exceptions.",
+      "summary_uk": "Для частини закладів Type B, уперше ліцензованих з 1 червня 2026 року, застосовується 98,4% визначених одиниць, із офіційними винятками для окремих територій та обґрунтовано необхідних закладів.",
+      "summary_ja": "令和8年6月1日以降に新規指定を受けた一部の就労継続支援B型事業所は、地域・必要性に関する公式の例外を除き、所定単位数の98.4%相当で算定されます。",
+      "source_key": "b_type_regulation"
+    }
+  ],
+  "services": [
+    {
+      "code": "employment-transition",
+      "name_ja": "就労移行支援",
+      "name_en": "Employment Transition Support",
+      "name_uk": "Підтримка переходу до працевлаштування"
+    },
+    {
+      "code": "employment-support-a",
+      "name_ja": "就労継続支援A型",
+      "name_en": "Employment Continuation Support Type A",
+      "name_uk": "Підтримка зайнятості Type A"
+    },
+    {
+      "code": "employment-support-b",
+      "name_ja": "就労継続支援B型",
+      "name_en": "Employment Continuation Support Type B",
+      "name_uk": "Підтримка зайнятості Type B"
+    },
+    {
+      "code": "employment-retention",
+      "name_ja": "就労定着支援",
+      "name_en": "Employment Retention Support",
+      "name_uk": "Підтримка утримання працевлаштування"
+    }
+  ]
+}

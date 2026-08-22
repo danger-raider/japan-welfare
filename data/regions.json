@@ -21,10 +21,640 @@
     "parent_code": "JP-01"
   },
   {
+    "code": "JP-02",
+    "name_ja": "青森県",
+    "name_en": "Aomori",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
     "code": "JP-02-02201",
     "name_ja": "青森市",
     "name_en": "Aomori City",
     "level": "city",
     "parent_code": "JP-02"
+  },
+  {
+    "code": "JP-03",
+    "name_ja": "岩手県",
+    "name_en": "Iwate",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-03-03201",
+    "name_ja": "盛岡市",
+    "name_en": "Morioka",
+    "level": "city",
+    "parent_code": "JP-03"
+  },
+  {
+    "code": "JP-04",
+    "name_ja": "宮城県",
+    "name_en": "Miyagi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-04-04100",
+    "name_ja": "仙台市",
+    "name_en": "Sendai",
+    "level": "city",
+    "parent_code": "JP-04"
+  },
+  {
+    "code": "JP-05",
+    "name_ja": "秋田県",
+    "name_en": "Akita",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-05-05201",
+    "name_ja": "秋田市",
+    "name_en": "Akita City",
+    "level": "city",
+    "parent_code": "JP-05"
+  },
+  {
+    "code": "JP-06",
+    "name_ja": "山形県",
+    "name_en": "Yamagata",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-06-06201",
+    "name_ja": "山形市",
+    "name_en": "Yamagata City",
+    "level": "city",
+    "parent_code": "JP-06"
+  },
+  {
+    "code": "JP-07",
+    "name_ja": "福島県",
+    "name_en": "Fukushima",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-07-07201",
+    "name_ja": "福島市",
+    "name_en": "Fukushima City",
+    "level": "city",
+    "parent_code": "JP-07"
+  },
+  {
+    "code": "JP-08",
+    "name_ja": "茨城県",
+    "name_en": "Ibaraki",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-08-08201",
+    "name_ja": "水戸市",
+    "name_en": "Mito",
+    "level": "city",
+    "parent_code": "JP-08"
+  },
+  {
+    "code": "JP-09",
+    "name_ja": "栃木県",
+    "name_en": "Tochigi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-09-09201",
+    "name_ja": "宇都宮市",
+    "name_en": "Utsunomiya",
+    "level": "city",
+    "parent_code": "JP-09"
+  },
+  {
+    "code": "JP-10",
+    "name_ja": "群馬県",
+    "name_en": "Gunma",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-10-10201",
+    "name_ja": "前橋市",
+    "name_en": "Maebashi",
+    "level": "city",
+    "parent_code": "JP-10"
+  },
+  {
+    "code": "JP-11",
+    "name_ja": "埼玉県",
+    "name_en": "Saitama",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-11-11100",
+    "name_ja": "さいたま市",
+    "name_en": "Saitama City",
+    "level": "city",
+    "parent_code": "JP-11"
+  },
+  {
+    "code": "JP-12",
+    "name_ja": "千葉県",
+    "name_en": "Chiba",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-12-12100",
+    "name_ja": "千葉市",
+    "name_en": "Chiba City",
+    "level": "city",
+    "parent_code": "JP-12"
+  },
+  {
+    "code": "JP-13",
+    "name_ja": "東京都",
+    "name_en": "Tokyo",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-13-13100",
+    "name_ja": "特別区部",
+    "name_en": "Tokyo 23 Wards",
+    "level": "city",
+    "parent_code": "JP-13"
+  },
+  {
+    "code": "JP-14",
+    "name_ja": "神奈川県",
+    "name_en": "Kanagawa",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-14-14100",
+    "name_ja": "横浜市",
+    "name_en": "Yokohama",
+    "level": "city",
+    "parent_code": "JP-14"
+  },
+  {
+    "code": "JP-15",
+    "name_ja": "新潟県",
+    "name_en": "Niigata",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-15-15100",
+    "name_ja": "新潟市",
+    "name_en": "Niigata City",
+    "level": "city",
+    "parent_code": "JP-15"
+  },
+  {
+    "code": "JP-16",
+    "name_ja": "富山県",
+    "name_en": "Toyama",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-16-16201",
+    "name_ja": "富山市",
+    "name_en": "Toyama City",
+    "level": "city",
+    "parent_code": "JP-16"
+  },
+  {
+    "code": "JP-17",
+    "name_ja": "石川県",
+    "name_en": "Ishikawa",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-17-17201",
+    "name_ja": "金沢市",
+    "name_en": "Kanazawa",
+    "level": "city",
+    "parent_code": "JP-17"
+  },
+  {
+    "code": "JP-18",
+    "name_ja": "福井県",
+    "name_en": "Fukui",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-18-18201",
+    "name_ja": "福井市",
+    "name_en": "Fukui City",
+    "level": "city",
+    "parent_code": "JP-18"
+  },
+  {
+    "code": "JP-19",
+    "name_ja": "山梨県",
+    "name_en": "Yamanashi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-19-19201",
+    "name_ja": "甲府市",
+    "name_en": "Kofu",
+    "level": "city",
+    "parent_code": "JP-19"
+  },
+  {
+    "code": "JP-20",
+    "name_ja": "長野県",
+    "name_en": "Nagano",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-20-20201",
+    "name_ja": "長野市",
+    "name_en": "Nagano City",
+    "level": "city",
+    "parent_code": "JP-20"
+  },
+  {
+    "code": "JP-21",
+    "name_ja": "岐阜県",
+    "name_en": "Gifu",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-21-21201",
+    "name_ja": "岐阜市",
+    "name_en": "Gifu City",
+    "level": "city",
+    "parent_code": "JP-21"
+  },
+  {
+    "code": "JP-22",
+    "name_ja": "静岡県",
+    "name_en": "Shizuoka",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-22-22100",
+    "name_ja": "静岡市",
+    "name_en": "Shizuoka City",
+    "level": "city",
+    "parent_code": "JP-22"
+  },
+  {
+    "code": "JP-23",
+    "name_ja": "愛知県",
+    "name_en": "Aichi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-23-23100",
+    "name_ja": "名古屋市",
+    "name_en": "Nagoya",
+    "level": "city",
+    "parent_code": "JP-23"
+  },
+  {
+    "code": "JP-24",
+    "name_ja": "三重県",
+    "name_en": "Mie",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-24-24201",
+    "name_ja": "津市",
+    "name_en": "Tsu",
+    "level": "city",
+    "parent_code": "JP-24"
+  },
+  {
+    "code": "JP-25",
+    "name_ja": "滋賀県",
+    "name_en": "Shiga",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-25-25201",
+    "name_ja": "大津市",
+    "name_en": "Otsu",
+    "level": "city",
+    "parent_code": "JP-25"
+  },
+  {
+    "code": "JP-26-26100",
+    "name_ja": "京都市",
+    "name_en": "Kyoto City",
+    "level": "city",
+    "parent_code": "JP-26"
+  },
+  {
+    "code": "JP-27",
+    "name_ja": "大阪府",
+    "name_en": "Osaka",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-27-27100",
+    "name_ja": "大阪市",
+    "name_en": "Osaka City",
+    "level": "city",
+    "parent_code": "JP-27"
+  },
+  {
+    "code": "JP-28",
+    "name_ja": "兵庫県",
+    "name_en": "Hyogo",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-28-28100",
+    "name_ja": "神戸市",
+    "name_en": "Kobe",
+    "level": "city",
+    "parent_code": "JP-28"
+  },
+  {
+    "code": "JP-29",
+    "name_ja": "奈良県",
+    "name_en": "Nara",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-29-29201",
+    "name_ja": "奈良市",
+    "name_en": "Nara City",
+    "level": "city",
+    "parent_code": "JP-29"
+  },
+  {
+    "code": "JP-30",
+    "name_ja": "和歌山県",
+    "name_en": "Wakayama",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-30-30201",
+    "name_ja": "和歌山市",
+    "name_en": "Wakayama City",
+    "level": "city",
+    "parent_code": "JP-30"
+  },
+  {
+    "code": "JP-31",
+    "name_ja": "鳥取県",
+    "name_en": "Tottori",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-31-31201",
+    "name_ja": "鳥取市",
+    "name_en": "Tottori City",
+    "level": "city",
+    "parent_code": "JP-31"
+  },
+  {
+    "code": "JP-32",
+    "name_ja": "島根県",
+    "name_en": "Shimane",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-32-32201",
+    "name_ja": "松江市",
+    "name_en": "Matsue",
+    "level": "city",
+    "parent_code": "JP-32"
+  },
+  {
+    "code": "JP-33",
+    "name_ja": "岡山県",
+    "name_en": "Okayama",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-33-33100",
+    "name_ja": "岡山市",
+    "name_en": "Okayama City",
+    "level": "city",
+    "parent_code": "JP-33"
+  },
+  {
+    "code": "JP-34",
+    "name_ja": "広島県",
+    "name_en": "Hiroshima",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-34-34100",
+    "name_ja": "広島市",
+    "name_en": "Hiroshima City",
+    "level": "city",
+    "parent_code": "JP-34"
+  },
+  {
+    "code": "JP-35",
+    "name_ja": "山口県",
+    "name_en": "Yamaguchi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-35-35203",
+    "name_ja": "山口市",
+    "name_en": "Yamaguchi City",
+    "level": "city",
+    "parent_code": "JP-35"
+  },
+  {
+    "code": "JP-36",
+    "name_ja": "徳島県",
+    "name_en": "Tokushima",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-36-36201",
+    "name_ja": "徳島市",
+    "name_en": "Tokushima City",
+    "level": "city",
+    "parent_code": "JP-36"
+  },
+  {
+    "code": "JP-37",
+    "name_ja": "香川県",
+    "name_en": "Kagawa",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-37-37201",
+    "name_ja": "高松市",
+    "name_en": "Takamatsu",
+    "level": "city",
+    "parent_code": "JP-37"
+  },
+  {
+    "code": "JP-38",
+    "name_ja": "愛媛県",
+    "name_en": "Ehime",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-38-38201",
+    "name_ja": "松山市",
+    "name_en": "Matsuyama",
+    "level": "city",
+    "parent_code": "JP-38"
+  },
+  {
+    "code": "JP-39",
+    "name_ja": "高知県",
+    "name_en": "Kochi",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-39-39201",
+    "name_ja": "高知市",
+    "name_en": "Kochi City",
+    "level": "city",
+    "parent_code": "JP-39"
+  },
+  {
+    "code": "JP-40",
+    "name_ja": "福岡県",
+    "name_en": "Fukuoka",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-40-40130",
+    "name_ja": "福岡市",
+    "name_en": "Fukuoka City",
+    "level": "city",
+    "parent_code": "JP-40"
+  },
+  {
+    "code": "JP-41",
+    "name_ja": "佐賀県",
+    "name_en": "Saga",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-41-41201",
+    "name_ja": "佐賀市",
+    "name_en": "Saga City",
+    "level": "city",
+    "parent_code": "JP-41"
+  },
+  {
+    "code": "JP-42",
+    "name_ja": "長崎県",
+    "name_en": "Nagasaki",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-42-42201",
+    "name_ja": "長崎市",
+    "name_en": "Nagasaki City",
+    "level": "city",
+    "parent_code": "JP-42"
+  },
+  {
+    "code": "JP-43",
+    "name_ja": "熊本県",
+    "name_en": "Kumamoto",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-43-43100",
+    "name_ja": "熊本市",
+    "name_en": "Kumamoto City",
+    "level": "city",
+    "parent_code": "JP-43"
+  },
+  {
+    "code": "JP-44",
+    "name_ja": "大分県",
+    "name_en": "Oita",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-44-44201",
+    "name_ja": "大分市",
+    "name_en": "Oita City",
+    "level": "city",
+    "parent_code": "JP-44"
+  },
+  {
+    "code": "JP-45",
+    "name_ja": "宮崎県",
+    "name_en": "Miyazaki",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-45-45201",
+    "name_ja": "宮崎市",
+    "name_en": "Miyazaki City",
+    "level": "city",
+    "parent_code": "JP-45"
+  },
+  {
+    "code": "JP-46",
+    "name_ja": "鹿児島県",
+    "name_en": "Kagoshima",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-46-46201",
+    "name_ja": "鹿児島市",
+    "name_en": "Kagoshima City",
+    "level": "city",
+    "parent_code": "JP-46"
+  },
+  {
+    "code": "JP-47",
+    "name_ja": "沖縄県",
+    "name_en": "Okinawa",
+    "level": "prefecture",
+    "parent_code": "JP"
+  },
+  {
+    "code": "JP-47-47201",
+    "name_ja": "那覇市",
+    "name_en": "Naha",
+    "level": "city",
+    "parent_code": "JP-47"
   }
 ]

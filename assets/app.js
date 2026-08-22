@@ -1,18 +1,18 @@
 /*
- * Japan Welfare Research public UI v1.15.3.
+ * Japan Welfare Research public UI v2.0.0.
  *
- * Data rules:
- * - never substitute national values for a regional scope;
- * - a scope is selectable only when public coverage metadata says it is
- *   available or preparing;
- * - map discovery state and validated observations are separate;
- * - raw research/API material never reaches the public bundle.
+ * Publication rules:
+ * - observations are loaded lazily from Dataset x Region shards;
+ * - national values are never substituted for a regional scope;
+ * - no-match scopes remain visible so absence of exact coverage is explicit;
+ * - every visible series comes from validated public data and traceable source metadata.
  *
  * RAH::AOI
  * Developed by Dmytro Haponiuk / The Heart of Robot Aoi.
  */
 
 const DATASET = "cpi";
+const BUILD_VERSION = "2.0.0";
 
 const COLORS = {
   "cpi-total": "#2f8bd8",
@@ -51,71 +51,114 @@ const I18N = {
     subtitle:"公開された政府統計と制度資料を、出典を追跡できる形で比較・可視化します。",
     aoiLine1:"小さな改善の積み重ねが、", aoiLine2:"未来をやさしく変えていく。", kaizen:"毎日、より良く。",
     chartTitle:"CPIの推移", display:"表示", fromYear:"開始", toYear:"終了", all:"すべての指標", scopeSelector:"データ範囲",
+    scopeSearch:"地域・都市・コードを検索…", noScopeResults:"一致する地域がありません", country:"全国", prefecture:"都道府県", city:"都市",
     cpiCaveat:"CPIは事業所の実際のコストそのものではありません。外部の価格圧力を示す指標として使用しています。",
     mapTitle:"地域からデータを見る", mapSubtitle:"都道府県・都市を選択し、データの対象範囲と公開状況を確認できます。", allJapan:"全国",
     scopeLabel:"データ範囲", periodLabel:"期間", sourceLabel:"出典", baseLabel:"基準年",
-    available:"データ公開中", preparing:"データ準備中", planned:"近日公開予定", checkedNoMatch:"正確な地域データ未確認",
+    available:"データ公開中", preparing:"出典確認済み・未インポート", planned:"近日公開予定", checkedNoMatch:"正確なCPIソースなし", selectedRegion:"選択中",
     methodology:"この数字は何を意味するのか",
     methodologyText:"CPIは福祉事業所の実支出ではなく、外部の価格圧力を示すための公式統計です。地域・基準年は出典ごとに明示し、全国値で地域値を代用しません。",
     costPressure:"物価", costPressureSub:"コスト圧力", reimbursement:"報酬", reimbursementSub:"制度の対応", gap:"ギャップ", gapSub:"検証対象",
     provenance:"出典を追跡できます", sourceDetail:"詳細な出典情報を見る",
     footerData:"データについて", footerMethod:"方法論", footerTerms:"用語集", footerHistory:"更新履歴",
     notOfficial:"厚生労働省、e-Stat、日本政府の公式サイトではありません。", details:"詳細を表示",
-    noData:"この範囲には公開済みの検証済みデータがありません。", preparingText:"公式データソースは確認済みですが、公開用データはまだ準備中です。",
-    noExactText:"このカテゴリでは、この地域に一致する公式データソースをまだ確認できていません。",
-    childScopes:"利用可能な地域範囲", observations:"検証済み観測値", version:"バージョン"
+    noData:"この範囲には公開済みの検証済みデータがありません。", preparingText:"公式データソースは確認済みですが、この地域の検証済み観測値はまだインポートされていません。",
+    noExactText:"このデータセットでは、この地理レベルに完全一致する公式CPI系列が確認されていません。都市または広域系列が存在する場合がありますが、ここでは代用しません。",
+    childScopes:"関連する地域範囲", observations:"検証済み観測値", version:"バージョン",
+    periodSummary:"選択期間の要約", startValue:"開始", endValue:"終了", change:"変化", minimum:"最小", maximum:"最大", observationsShort:"観測数", indexPoints:"指数ポイント",
+    loading:"データを読み込み中…", dataSnapshot:"データスナップショット",
+    costEvidenceTitle:"選択指標のコンテキスト", costEvidenceSubtitle:"選択したCPI分類に関連する公式小売価格と最低賃金を、同じ選択期間で比較します。短い系列は部分カバレッジとして明示します。",
+    minimumWage:"地域別最低賃金", ricePrice:"コシヒカリ 5kg", rentPrice:"民営家賃 3.3㎡", electricityPrice:"電気代 402kWh/月", gasolinePrice:"ガソリン 1L", evidenceScope:"適用範囲",
+    capitalCityEvidence:"都道府県庁所在市の価格", parentPrefectureEvidence:"都道府県最低賃金", noCostEvidence:"この選択期間で利用できる追加指標はありません。", relatedScope:"直接関連する範囲",
+    partialCoverage:"部分的な期間", selectedPeriod:"選択期間", availablePeriod:"利用可能期間",
+    minimumWageExplain:"法定の地域別最低賃金（時間額）です。平均賃金でも福祉職員の賃金でもありません。", weightedWageExplain:"都道府県別最低賃金の全国加重平均です。全国一律の最低賃金ではありません。", fiscalYear:"年度", linkedTo:"対応するCPI分類", labourContext:"労働コストの参考", noExactPrefWithCity:"都道府県CPIなし · 県庁所在地の都市データあり", electricityComparable:"3511「電気代」は2025年1月に調査仕様が変わったため、比較可能性を守るため2025年以降のみ表示します（現行仕様: 月402kWh）。", indicatorInfo:"この指標について", dataCoverageTitle:"データカバレッジ", retailPrices:"小売価格", welfareReimbursement:"福祉報酬", welfareRules:"制度・加算ルール", exactSeries:"完全一致の系列", parentPrefCoverage:"親都道府県の値", capitalCityCoverage:"県庁所在地の価格コンテキスト", cityCoverage:"都市価格", notConnectedYet:"未接続", noCoverage:"この範囲ではデータなし", contextFor:"コンテキスト"
   },
   en: {
     title:"Japan disability welfare:<br>reimbursement and cost pressure",
     subtitle:"We compare published government statistics and policy materials with traceable provenance.",
     aoiLine1:"Small improvements, accumulated,", aoiLine2:"can gently change the future.", kaizen:"better, every day.",
     chartTitle:"CPI trend", display:"Display", fromYear:"From", toYear:"To", all:"All indicators", scopeSelector:"Data scope",
+    scopeSearch:"Search region, city or code…", noScopeResults:"No matching region", country:"Country", prefecture:"Prefecture", city:"City",
     cpiCaveat:"CPI is not a provider's actual operating cost. It is used here as an indicator of external price pressure.",
     mapTitle:"Explore by region", mapSubtitle:"Choose a prefecture or city to inspect the exact data scope and publication status.", allJapan:"All Japan",
     scopeLabel:"Data scope", periodLabel:"Period", sourceLabel:"Source", baseLabel:"Base year",
-    available:"Data available", preparing:"Preparing", planned:"Coming soon", checkedNoMatch:"No exact regional source verified",
+    available:"Data available", preparing:"Source verified · data not imported", planned:"Coming soon", checkedNoMatch:"No exact CPI source", selectedRegion:"Selected region",
     methodology:"What do these numbers mean?",
     methodologyText:"CPI is an official indicator of external price pressure, not a welfare provider's actual expenses. Geographic scope and base year are shown explicitly; national values are never substituted for regional values.",
     costPressure:"Prices", costPressureSub:"cost pressure", reimbursement:"Reimbursement", reimbursementSub:"policy response", gap:"Gap", gapSub:"research target",
     provenance:"Traceable provenance", sourceDetail:"View detailed source information",
     footerData:"About the data", footerMethod:"Methodology", footerTerms:"Glossary", footerHistory:"Update history",
     notOfficial:"Not affiliated with MHLW, e-Stat or the Government of Japan.", details:"Open details",
-    noData:"No validated public observations exist for this scope.", preparingText:"An official source is verified, but the public data layer is still being prepared.",
-    noExactText:"No official source matching this exact geographic scope has been verified for this dataset yet.",
-    childScopes:"Available regional scopes", observations:"validated observations", version:"Version"
+    noData:"No validated public observations exist for this scope.", preparingText:"An official source is verified, but validated observations for this scope have not been imported yet.",
+    noExactText:"No official CPI series matching this exact geographic level has been verified. A city or broader-area series may exist, but it is not substituted here.",
+    childScopes:"Related regional scopes", observations:"validated observations", version:"Version",
+    periodSummary:"Selected-period summary", startValue:"Start", endValue:"End", change:"Change", minimum:"Minimum", maximum:"Maximum", observationsShort:"Observations", indexPoints:"index points",
+    loading:"Loading data…", dataSnapshot:"Data snapshot",
+    costEvidenceTitle:"Context for the selected indicator", costEvidenceSubtitle:"Related official retail prices and the regional minimum wage are compared over the same selected period. Shorter source histories are marked as partial coverage.",
+    minimumWage:"Regional minimum wage", ricePrice:"Koshihikari rice, 5 kg", rentPrice:"Private rent, 3.3 m²", electricityPrice:"Electricity, 402 kWh/month", gasolinePrice:"Gasoline, 1 L", evidenceScope:"Applies to",
+    capitalCityEvidence:"Prefectural-capital city price", parentPrefectureEvidence:"Prefectural minimum wage", noCostEvidence:"No additional indicators are available inside this selected period.", relatedScope:"Directly related scope",
+    partialCoverage:"Partial period", selectedPeriod:"Selected period", availablePeriod:"Available period",
+    minimumWageExplain:"Statutory regional minimum hourly wage. It is neither the average wage nor the wage of welfare workers.", weightedWageExplain:"Population/worker-weighted national average of prefectural minimum wages. It is not one national statutory minimum wage.", fiscalYear:"FY", linkedTo:"Linked CPI category", labourContext:"Labour-cost context", noExactPrefWithCity:"No exact prefecture CPI · capital-city data available", electricityComparable:"The official 3511 electricity specification changed in January 2025, so JWR shows this evidence from 2025 onward only (current specification: 402 kWh/month).", indicatorInfo:"About this indicator", dataCoverageTitle:"Data coverage", retailPrices:"Retail prices", welfareReimbursement:"Welfare reimbursement", welfareRules:"Policy & add-on rules", exactSeries:"Exact series", parentPrefCoverage:"Parent-prefecture value", capitalCityCoverage:"Prefectural-capital price context", cityCoverage:"City prices", notConnectedYet:"Not connected yet", noCoverage:"No data for this scope", contextFor:"Context"
   },
   uk: {
     title:"Соціальні послуги Японії:<br>компенсації та тиск витрат",
     subtitle:"Порівнюємо державну статистику та нормативні матеріали зі збереженням походження кожного значення.",
     aoiLine1:"Малі покращення, накопичуючись,", aoiLine2:"можуть м'яко змінювати майбутнє.", kaizen:"щодня краще.",
     chartTitle:"Динаміка CPI", display:"Показувати", fromYear:"Від", toYear:"До", all:"Усі показники", scopeSelector:"Обсяг даних",
+    scopeSearch:"Пошук регіону, міста або коду…", noScopeResults:"Нічого не знайдено", country:"Країна", prefecture:"Префектура", city:"Місто",
     cpiCaveat:"CPI не є реальними витратами конкретного закладу. Тут це показник зовнішнього цінового тиску.",
     mapTitle:"Перегляд за регіоном", mapSubtitle:"Оберіть префектуру або місто, щоб побачити точний обсяг даних і статус публікації.", allJapan:"Вся Японія",
     scopeLabel:"Обсяг даних", periodLabel:"Період", sourceLabel:"Джерело", baseLabel:"Базовий рік",
-    available:"Дані доступні", preparing:"Готуються", planned:"Скоро", checkedNoMatch:"Точного регіонального джерела не підтверджено",
+    available:"Дані доступні", preparing:"Джерело підтверджено · дані не імпортовані", planned:"Скоро", checkedNoMatch:"Немає точного CPI", selectedRegion:"Вибраний регіон",
     methodology:"Що означають ці цифри",
     methodologyText:"CPI є офіційним індикатором зовнішнього цінового тиску, а не фактичними витратами соціального закладу. Географічний рівень і базовий рік показуються явно; національні значення ніколи не підставляються замість регіональних.",
     costPressure:"Ціни", costPressureSub:"тиск витрат", reimbursement:"Компенсації", reimbursementSub:"реакція системи", gap:"Розрив", gapSub:"предмет аналізу",
     provenance:"Походження даних", sourceDetail:"Детальна інформація про джерела",
     footerData:"Про дані", footerMethod:"Методологія", footerTerms:"Глосарій", footerHistory:"Історія оновлень",
     notOfficial:"Не є офіційним ресурсом MHLW, e-Stat або уряду Японії.", details:"Відкрити деталі",
-    noData:"Для цього обсягу ще немає опублікованих перевірених спостережень.", preparingText:"Офіційне джерело вже підтверджене, але публічний шар даних ще готується.",
-    noExactText:"Для цієї категорії ще не підтверджено офіційне джерело, що точно відповідає цьому географічному рівню.",
-    childScopes:"Доступні регіональні обсяги", observations:"перевірених спостережень", version:"Версія"
+    noData:"Для цього обсягу ще немає опублікованих перевірених спостережень.", preparingText:"Офіційне джерело підтверджене, але перевірені спостереження для цього регіону ще не імпортовані.",
+    noExactText:"Для цього географічного рівня не підтверджено офіційний CPI-ряд, що точно йому відповідає. Може існувати ряд для міста або ширшого регіону, але ми його тут не підставляємо.",
+    childScopes:"Пов'язані регіональні обсяги", observations:"перевірених спостережень", version:"Версія",
+    periodSummary:"Підсумок вибраного періоду", startValue:"Початок", endValue:"Кінець", change:"Зміна", minimum:"Мінімум", maximum:"Максимум", observationsShort:"Спостережень", indexPoints:"пунктів індексу",
+    loading:"Завантаження даних…", dataSnapshot:"Зріз даних",
+    costEvidenceTitle:"Контекст вибраного показника", costEvidenceSubtitle:"Пов’язані офіційні роздрібні ціни та регіональна мінімальна зарплата порівнюються в тому самому вибраному періоді. Коротші ряди позначаємо як часткове покриття.",
+    minimumWage:"Регіональна мінімальна зарплата", ricePrice:"Рис Koshihikari, 5 кг", rentPrice:"Приватна оренда, 3,3 м²", electricityPrice:"Електроенергія, 402 кВт·год/міс", gasolinePrice:"Бензин, 1 л", evidenceScope:"Обсяг застосування",
+    capitalCityEvidence:"Ціна у столиці префектури", parentPrefectureEvidence:"Мінімальна зарплата префектури", noCostEvidence:"У вибраному періоді немає додаткових імпортованих показників.", relatedScope:"Безпосередньо пов’язаний обсяг",
+    partialCoverage:"Частковий період", selectedPeriod:"Вибраний період", availablePeriod:"Доступний період",
+    minimumWageExplain:"Законодавчо встановлена регіональна мінімальна погодинна оплата. Це не середня зарплата і не зарплата працівників соціальної сфери.", weightedWageExplain:"Зважене середнє регіональних мінімальних ставок по Японії. Це не єдина загальнонаціональна мінімальна ставка.", fiscalYear:"FY", linkedTo:"Пов’язано з категорією CPI", labourContext:"Контекст вартості праці", noExactPrefWithCity:"Немає точного CPI префектури · є дані столиці префектури", electricityComparable:"Офіційна специфікація 3511 «Електроенергія» змінилася у січні 2025 року, тому для коректного порівняння JWR показує цей ряд лише з 2025 року (поточна специфікація: 402 кВт·год/міс).", indicatorInfo:"Про цей показник", dataCoverageTitle:"Покриття даними", retailPrices:"Роздрібні ціни", welfareReimbursement:"Компенсації welfare-сервісів", welfareRules:"Правила, add-ons і staffing", exactSeries:"Точний ряд", parentPrefCoverage:"Значення батьківської префектури", capitalCityCoverage:"Ціновий контекст столиці префектури", cityCoverage:"Міські ціни", notConnectedYet:"Ще не підключено", noCoverage:"Для цього scope даних немає", contextFor:"Контекст"
   }
 };
 
+Object.assign(I18N.ja,{
+  policyKicker:"MHLW POLICY × COST PRESSURE",policyTitle:"コスト圧力と公的報酬",policySubtitle:"選択したCPI系列と厚生労働省の全体改定率参照指数を、共通して利用できる期間だけで比較します。",nationalPolicy:"全国制度 · 日本全国に適用",cpiPressureMetric:"CPIの変化",reimbursementMetric:"報酬改定参照指数",gapProxyMetric:"Cost–Reimbursement Gap Proxy",revisionHistoryTitle:"全体改定率の履歴",serviceReferenceTitle:"現行制度の参照例",policyCaveat:"Gap Proxyは個別事業所の赤字額ではありません。実際の収入はサービス種別、人員配置、利用状況、加算・減算などに左右されます。",policyNoData:"報酬制度データはまだインポートされていません。",policyCommonPeriod:"共通比較期間",policyPriceFaster:"選択した価格指標の伸びが、全体報酬改定参照指数を上回っています。",policyReimbursementFaster:"全体報酬改定参照指数の伸びが、選択した価格指標を上回っています。",policyNear:"選択期間では両者の変化率は近い水準です。",referenceIndexNote:"厚労省公表の全体改定率を累積した分析用参照指数。個別単価ではありません。",currentReference:"2026年参照例",visitCount:"閲覧数"
+});
+Object.assign(I18N.en,{
+  policyKicker:"MHLW POLICY × COST PRESSURE",policyTitle:"Cost pressure and public reimbursement",policySubtitle:"Compare the selected CPI series with the MHLW system-wide reimbursement revision reference index over their common available period.",nationalPolicy:"National policy · applies across Japan",cpiPressureMetric:"CPI change",reimbursementMetric:"Reimbursement revision index",gapProxyMetric:"Cost–Reimbursement Gap Proxy",revisionHistoryTitle:"System-wide revision history",serviceReferenceTitle:"Current policy reference example",policyCaveat:"The Gap Proxy is not a provider deficit. Actual revenue depends on service type, staffing, utilization, add-ons, reductions and other rules.",policyNoData:"Reimbursement policy data have not been imported yet.",policyCommonPeriod:"Common comparison period",policyPriceFaster:"The selected price indicator rose faster than the system-wide reimbursement revision reference index.",policyReimbursementFaster:"The system-wide reimbursement revision reference index rose faster than the selected price indicator.",policyNear:"The two reference changes are close over the selected period.",referenceIndexNote:"Analytical reference index compounded from MHLW headline system-wide revision rates; not an individual payable tariff.",currentReference:"2026 reference example",visitCount:"Views"
+});
+Object.assign(I18N.uk,{
+  policyKicker:"MHLW POLICY × COST PRESSURE",policyTitle:"Вартісний тиск і державна компенсація",policySubtitle:"Порівнюємо вибраний CPI з довідковим індексом загальносистемних переглядів MHLW лише на спільному доступному проміжку.",nationalPolicy:"Національна політика · діє по всій Японії",cpiPressureMetric:"Зміна CPI",reimbursementMetric:"Індекс переглядів компенсації",gapProxyMetric:"Cost–Reimbursement Gap Proxy",revisionHistoryTitle:"Історія системних переглядів",serviceReferenceTitle:"Приклад чинної структури",policyCaveat:"Gap Proxy не є дефіцитом конкретного закладу. Реальний дохід залежить від виду послуги, staffing, utilization, add-ons, reductions та інших правил.",policyNoData:"Дані про державну компенсацію ще не імпортовано.",policyCommonPeriod:"Спільний період порівняння",policyPriceFaster:"Вибраний ціновий показник зростав швидше за довідковий індекс загальносистемних переглядів компенсації.",policyReimbursementFaster:"Довідковий індекс переглядів компенсації зростав швидше за вибраний ціновий показник.",policyNear:"На вибраному проміжку темпи зміни двох довідкових показників близькі.",referenceIndexNote:"Аналітичний індекс, складений з опублікованих MHLW загальносистемних ставок перегляду; це не індивідуальний тариф закладу.",currentReference:"Приклад структури 2026",visitCount:"Переглядів"
+});
+
 let language = localStorage.getItem("jwr-language") || "ja";
-let observations = [];
 let coverage = [];
+let catalog = [];
 let prefectures = [];
-let productVersion = "—";
-let selectedScope = "JP";
-let panelScope = "JP";
+let currentObservations = [];
+let productVersion = BUILD_VERSION;
+let snapshotId = "—";
+let policyData = {};
+let analyticsConfig = {enabled:false};
+const scopeCache = new Map();
+const datasetScopeCache = new Map();
+const rangeByScope = new Map();
+let selectedScope = localStorage.getItem("jwr-selected-scope") || "JP";
+let panelScope = selectedScope;
 let chart = null;
 let mapInstance = null;
 let prefectureMarkers = new Map();
 let cityMarkers = new Map();
+let scopeLoadSerial = 0;
+let evidenceRenderSerial = 0;
 
 function $(id) { return document.getElementById(id); }
 function tr(key) { return I18N[language]?.[key] || I18N.ja[key] || key; }
@@ -142,36 +185,56 @@ function normalizeObservation(x) {
   };
 }
 
-function coverageRows() {
-  return coverage.filter(row => row.dataset === DATASET);
-}
-
-function coverageFor(code) {
-  return coverageRows().find(row => row.region === code || row.code === code) || null;
-}
+function coverageRows() { return coverage.filter(row => row.dataset === DATASET); }
+function coverageFor(code) { return coverageRows().find(row => row.region === code || row.code === code) || null; }
+function catalogFor(code) { return catalog.find(row => row.dataset === DATASET && row.region === code) || null; }
+function catalogEntry(dataset, code) { return catalog.find(row => row.dataset === dataset && row.region === code) || null; }
 
 function publicScopes() {
   const rows = coverageRows().filter(row => ["available", "preparing", "checked-no-match"].includes(row.status));
   const byCode = new Map(rows.map(row => [row.region, row]));
-  if (!byCode.has("JP")) {
-    byCode.set("JP", {region:"JP", code:"JP", level:"country", name_ja:"全国", name_en:"Japan", name_uk:"Японія", status:"available"});
-  }
+  if (!byCode.has("JP")) byCode.set("JP", {region:"JP", code:"JP", level:"country", name_ja:"全国", name_en:"Japan", name_uk:"Японія", status:"available"});
   const order = {country:0, prefecture:1, city:2};
   return [...byCode.values()].sort((a,b) =>
-    (order[a.level] ?? 9) - (order[b.level] ?? 9) || String(a.region).localeCompare(String(b.region))
+    (order[a.level] ?? 9) - (order[b.level] ?? 9) ||
+    String(a.prefecture_code || "").localeCompare(String(b.prefecture_code || "")) ||
+    String(a.region).localeCompare(String(b.region))
   );
+}
+
+function localizedName(row) {
+  if (!row) return "—";
+  if (language === "ja") return row.name_ja || row.name_en || row.region || row.code;
+  if (language === "uk") return row.name_uk || row.name_en || row.name_ja || row.region || row.code;
+  return row.name_en || row.name_ja || row.region || row.code;
 }
 
 function scopeName(code) {
   let row = coverageFor(code) || publicScopes().find(item => item.region === code);
   if (!row && /^JP-\d{2}$/.test(code)) {
-    const pref = prefectures.find(item => item.code === code.slice(3));
+    const pref = prefectures.find(item => String(item.code).padStart(2,"0") === code.slice(3));
     if (pref) row = pref;
   }
-  if (!row) return code;
-  if (language === "ja") return row.name_ja || row.name_en || code;
-  if (language === "uk") return row.name_uk || row.name_en || row.name_ja || code;
-  return row.name_en || row.name_ja || code;
+  return row ? localizedName(row) : code;
+}
+
+function parentRow(row) {
+  if (!row || row.level !== "city") return null;
+  const parentCode = row.parent || (row.prefecture_code ? `JP-${String(row.prefecture_code).padStart(2,"0")}` : null);
+  return parentCode ? coverageFor(parentCode) : null;
+}
+
+function scopeDisplayName(code) {
+  const row = coverageFor(code);
+  if (!row || row.level !== "city") return scopeName(code);
+  const parent = parentRow(row);
+  return parent ? `${scopeName(code)}, ${localizedName(parent)}` : scopeName(code);
+}
+
+function scopeTypeLabel(row) {
+  if (row?.level === "city") return tr("city");
+  if (row?.level === "prefecture") return tr("prefecture");
+  return tr("country");
 }
 
 function statusLabel(status) {
@@ -181,32 +244,251 @@ function statusLabel(status) {
   return tr("planned");
 }
 
-function rowsForScope(code = selectedScope) {
-  return observations.filter(row => row.region === code && row.date && Number.isFinite(row.value));
+function scopeStatusDetail(row) {
+  if (row?.status === "checked-no-match" && row?.level === "prefecture") {
+    const city = coverageRows().find(item => item.level === "city" && item.status === "available" && (item.parent === row.region || `JP-${String(item.prefecture_code || "").padStart(2,"0")}` === row.region));
+    if (city) return tr("noExactPrefWithCity");
+  }
+  return statusLabel(row?.status);
 }
 
+function statusClass(status) {
+  return ["available","preparing","checked-no-match"].includes(status) ? status : "planned";
+}
+
+function searchableText(row) {
+  const parent = parentRow(row);
+  return [row.region,row.code,row.municipality_code,row.prefecture_code,row.name_ja,row.name_en,row.name_uk,parent?.name_ja,parent?.name_en,parent?.name_uk]
+    .filter(Boolean).join(" ").toLocaleLowerCase();
+}
+
+function makeScopeOption(row, depth = 0) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = `scope-option scope-depth-${depth} ${row.region === selectedScope ? "selected" : ""}`;
+  button.dataset.region = row.region;
+
+  const dot = document.createElement("i");
+  dot.className = `scope-status-dot ${statusClass(row.status)}`;
+  const copy = document.createElement("span");
+  copy.className = "scope-option-copy";
+  const name = document.createElement("strong");
+  name.textContent = localizedName(row);
+  const meta = document.createElement("small");
+  meta.textContent = `${scopeTypeLabel(row)} · ${scopeStatusDetail(row)}`;
+  copy.append(name, meta);
+  const code = document.createElement("code");
+  code.textContent = row.level === "city" && row.municipality_code ? row.municipality_code : row.region;
+  button.append(dot, copy, code);
+  button.addEventListener("click", () => { closeScopePicker(); void setSelectedScope(row.region, true); });
+  return button;
+}
+
+function buildScopePickerList(query = "") {
+  const host = $("scopeOptions");
+  if (!host) return;
+  host.innerHTML = "";
+  const q = query.trim().toLocaleLowerCase();
+  const scopes = publicScopes();
+  const japan = scopes.find(row => row.region === "JP");
+  const prefs = scopes.filter(row => row.level === "prefecture");
+  const cities = scopes.filter(row => row.level === "city");
+  let visible = 0;
+
+  if (japan && (!q || searchableText(japan).includes(q))) {
+    const countryGroup = document.createElement("div");
+    countryGroup.className = "scope-group scope-country-group";
+    countryGroup.append(makeScopeOption(japan));
+    host.append(countryGroup);
+    visible++;
+  }
+
+  const prefCodes = new Set([
+    ...prefs.map(row => row.region),
+    ...cities.map(row => row.parent || (row.prefecture_code ? `JP-${String(row.prefecture_code).padStart(2,"0")}` : null)).filter(Boolean)
+  ]);
+
+  [...prefCodes].sort().forEach(prefCode => {
+    const pref = prefs.find(row => row.region === prefCode) || coverageFor(prefCode);
+    const children = cities.filter(row => (row.parent || `JP-${String(row.prefecture_code || "").padStart(2,"0")}`) === prefCode);
+    const prefMatch = pref && (!q || searchableText(pref).includes(q));
+    const matchingChildren = children.filter(row => !q || searchableText(row).includes(q));
+    if (!prefMatch && !matchingChildren.length) return;
+
+    const group = document.createElement("section");
+    group.className = "scope-group";
+    const heading = document.createElement("div");
+    heading.className = "scope-group-heading";
+    const headingName = pref ? localizedName(pref) : prefCode;
+    heading.textContent = `${headingName} · ${prefCode}`;
+    group.append(heading);
+    if (pref && prefMatch) { group.append(makeScopeOption(pref, 0)); visible++; }
+    matchingChildren.forEach(city => { group.append(makeScopeOption(city, 1)); visible++; });
+    host.append(group);
+  });
+
+  if (!visible) {
+    const empty = document.createElement("div");
+    empty.className = "scope-empty";
+    empty.textContent = tr("noScopeResults");
+    host.append(empty);
+  }
+}
+
+function updateScopePickerButton() {
+  const row = coverageFor(selectedScope) || publicScopes().find(item => item.region === selectedScope);
+  if (!row || !$("scopePickerButton")) return;
+  $("scopePickerName").textContent = scopeDisplayName(selectedScope);
+  $("scopePickerStatus").textContent = `${scopeTypeLabel(row)} · ${scopeStatusDetail(row)}`;
+  $("scopePickerDot").className = `scope-status-dot ${statusClass(row.status)}`;
+}
+
+function openScopePicker() {
+  $("scopePickerMenu").hidden = false;
+  $("scopePickerButton").setAttribute("aria-expanded","true");
+  $("scopeSearch").value = "";
+  buildScopePickerList();
+  requestAnimationFrame(() => $("scopeSearch").focus());
+}
+function closeScopePicker() {
+  if (!$("scopePickerMenu")) return;
+  $("scopePickerMenu").hidden = true;
+  $("scopePickerButton").setAttribute("aria-expanded","false");
+}
+function toggleScopePicker() { $("scopePickerMenu").hidden ? openScopePicker() : closeScopePicker(); }
+
+async function loadScopeObservations(code) {
+  if (scopeCache.has(code)) return scopeCache.get(code);
+  const entry = catalogFor(code);
+  if (!entry || entry.status !== "available" || !entry.series_file) {
+    scopeCache.set(code, []);
+    return [];
+  }
+  const payload = await loadJson(`./data/${entry.series_file}`, {observations:[]});
+  const raw = Array.isArray(payload) ? payload : (payload.observations || []);
+  const rows = raw.map(normalizeObservation)
+    .filter(row => row.indicator && row.date && Number.isFinite(row.value) && (!row.quality_flag || ["official","validated"].includes(row.quality_flag)));
+  scopeCache.set(code, rows);
+  return rows;
+}
+
+async function loadDatasetObservations(dataset, code) {
+  const key=`${dataset}|${code}`;
+  if (datasetScopeCache.has(key)) return datasetScopeCache.get(key);
+  const entry=catalogEntry(dataset,code);
+  if(!entry || entry.status!=="available" || !entry.series_file){datasetScopeCache.set(key,[]);return [];}
+  const payload=await loadJson(`./data/${entry.series_file}`,{observations:[]});
+  const raw=Array.isArray(payload)?payload:(payload.observations||[]);
+  const rows=raw.map(normalizeObservation).filter(row=>row.indicator&&row.date&&Number.isFinite(row.value)&&(!row.quality_flag||["official","validated"].includes(row.quality_flag)));
+  datasetScopeCache.set(key,rows);return rows;
+}
+
+function costEvidenceTargets(){
+  const scope=coverageFor(selectedScope)||publicScopes().find(row=>row.region===selectedScope);
+  if(!scope)return {wage:null,retail:null,retailKind:null};
+  if(scope.level==="country")return {wage:"JP",retail:null,retailKind:null};
+  if(scope.level==="city"){
+    const pref=scope.parent||(scope.prefecture_code?`JP-${String(scope.prefecture_code).padStart(2,"0")}`:null);
+    return {wage:pref,retail:scope.region,retailKind:"city"};
+  }
+  const city=publicScopes().find(row=>row.level==="city"&&(row.parent===scope.region||`JP-${String(row.prefecture_code||"").padStart(2,"0")}`===scope.region));
+  return {wage:scope.region,retail:city?.region||null,retailKind:city?"capital":null};
+}
+
+function costEvidenceSlice(rows,indicator){
+  const from=$('fromYearSelect').value,to=$('toYearSelect').value;
+  const all=rows.filter(row=>row.indicator===indicator).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  if(!all.length)return {series:[],from,to,partial:false};
+  const series=all.filter(row=>{const year=String(row.date).slice(0,4);return (!from||year>=from)&&(!to||year<=to);});
+  if(!series.length)return {series:[],from,to,partial:false};
+  const actualFrom=String(series[0].date).slice(0,4),actualTo=String(series.at(-1).date).slice(0,4);
+  return {series,from,to,actualFrom,actualTo,partial:Boolean((from&&actualFrom>from)||(to&&actualTo<to))};
+}
+function formatYen(value,unit){
+  const rounded=Math.round(Number(value));
+  if(unit==="JPY/hour")return `¥${rounded.toLocaleString()} / h`;
+  if(unit==="JPY/5kg")return `¥${rounded.toLocaleString()} / 5kg`;
+  if(unit==="JPY/L")return `¥${rounded.toLocaleString()} / L`;
+  if(unit==="JPY/3.3m2-month")return `¥${rounded.toLocaleString()} / 3.3m²`;
+  if(unit==="JPY/month-402kWh")return `¥${rounded.toLocaleString()} / 402kWh`;
+  return `¥${rounded.toLocaleString()}`;
+}
+function evidencePeriodLabel(row,indicator){
+  const year=String(row.date).slice(0,4);
+  if(indicator.startsWith("minimum-wage"))return `${tr("fiscalYear")}${year}`;
+  return String(row.date).slice(0,7);
+}
+function evidenceConfigForSelection(selected){
+  const retail=[
+    {cpi:'cpi-food', indicator:'retail-rice-koshihikari', title:tr('ricePrice')},
+    {cpi:'cpi-housing', indicator:'retail-private-rent', title:tr('rentPrice')},
+    {cpi:'cpi-fuel-light-water', indicator:'retail-electricity', title:tr('electricityPrice'), explanation:tr('electricityComparable')},
+    {cpi:'cpi-transport-communication', indicator:'retail-gasoline', title:tr('gasolinePrice')}
+  ];
+  if(selected==='all'||selected==='cpi-total')return retail;
+  return retail.filter(item=>item.cpi===selected);
+}
+
+function evidenceCard(key,title,rows,indicator,scopeText,explanation="",linkedCategory=""){
+  const slice=costEvidenceSlice(rows,indicator);if(!slice.series.length)return null;
+  const first=slice.series[0],last=slice.series.at(-1),pct=first.value?((last.value/first.value)-1)*100:null;
+  const card=document.createElement('article');card.className='cost-evidence-card';card.dataset.evidenceKey=key;
+  const partial=slice.partial?`<span class="cost-evidence-coverage">${tr("partialCoverage")}</span>`:"";
+  const selected=slice.from&&slice.to?`${slice.from} → ${slice.to}`:"—";
+  const available=`${evidencePeriodLabel(first,indicator)} → ${evidencePeriodLabel(last,indicator)}`;
+  const partialLine=slice.partial?`<div class="cost-evidence-selected">${tr("selectedPeriod")}: ${selected}</div>`:"";
+  const info=explanation?`<details class="cost-evidence-info"><summary>ⓘ ${tr("indicatorInfo")}</summary><p>${explanation}</p></details>`:"";
+  card.innerHTML=`<div class="cost-evidence-top"><div><div class="cost-evidence-label">${title}</div>${linkedCategory?`<div class="cost-evidence-linked">${linkedCategory}</div>`:""}</div>${partial}</div><div class="cost-evidence-values"><strong>${formatYen(first.value,first.unit)}</strong><span>→</span><strong>${formatYen(last.value,last.unit)}</strong><span class="cost-evidence-change ${pct!=null&&pct>=0?'up':'down'}">${pct==null?'—':`${pct>=0?'+':''}${pct.toFixed(1)}%`}</span></div><div class="cost-evidence-meta"><strong>${scopeText}</strong><span>${available}</span></div>${partialLine}${info}`;
+  return card;
+}
+
+async function renderCostEvidence(){
+  const renderId=++evidenceRenderSerial;
+  const section=$('costEvidenceSection'),host=$('costEvidenceGrid'),empty=$('costEvidenceEmpty');if(!host||!empty)return;
+  host.replaceChildren();host.classList.remove('single');empty.hidden=true;if(section)section.hidden=false;
+  const targets=costEvidenceTargets();
+  const selected=$('indicatorSelect')?.value||'all';
+  const title=$('costEvidenceTitle');if(title)title.textContent=`${tr('costEvidenceTitle')} · ${selected==='all'?tr('all'):nameFor(selected)}`;
+  const cards=[];
+  const seen=new Set();
+  const addCard=(card)=>{if(!card)return;const key=card.dataset.evidenceKey||'';if(key&&seen.has(key))return;if(key)seen.add(key);cards.push(card);};
+
+  // Labour cost context is intentionally shown for every CPI category.
+  if(targets.wage){
+    const wageRows=await loadDatasetObservations('minimum-wage',targets.wage);if(renderId!==evidenceRenderSerial)return;
+    const wageIndicator=targets.wage==='JP'?'minimum-wage-weighted-average':'minimum-wage-hourly';
+    const wageScope=targets.wage==='JP'?scopeName('JP'):`${scopeName(targets.wage)} · ${tr('parentPrefectureEvidence')}`;
+    const explain=targets.wage==='JP'?tr('weightedWageExplain'):tr('minimumWageExplain');
+    addCard(evidenceCard(`minimum-wage|${wageIndicator}|${targets.wage}`,tr('minimumWage'),wageRows,wageIndicator,wageScope,explain,tr('labourContext')));
+  }
+
+  if(targets.retail){
+    const retailRows=await loadDatasetObservations('retail-prices',targets.retail);if(renderId!==evidenceRenderSerial)return;
+    const retailScope=`${scopeDisplayName(targets.retail)} · ${targets.retailKind==='capital'?tr('capitalCityEvidence'):tr('city')}`;
+    for(const cfg of evidenceConfigForSelection(selected)){
+      const linked=`${tr('linkedTo')}: ${nameFor(cfg.cpi)}`;
+      addCard(evidenceCard(`retail-prices|${cfg.indicator}|${targets.retail}`,cfg.title,retailRows,cfg.indicator,retailScope,cfg.explanation||"",linked));
+    }
+  }
+
+  if(renderId!==evidenceRenderSerial)return;
+  host.replaceChildren(...cards);
+  host.classList.toggle('single',cards.length===1);
+  if(!cards.length){empty.hidden=false;empty.textContent=tr('noCostEvidence');}
+}
+
+function rowsForScope(code = selectedScope) { return code === selectedScope ? currentObservations : (scopeCache.get(code) || []); }
 function validRowsFor(indicator, code = selectedScope) {
-  return rowsForScope(code)
-    .filter(row => row.indicator === indicator)
-    .sort((a,b) => String(a.date).localeCompare(String(b.date)));
+  return rowsForScope(code).filter(row => row.indicator === indicator).sort((a,b) => String(a.date).localeCompare(String(b.date)));
 }
-
 function availableYears(code = selectedScope) {
-  return [...new Set(rowsForScope(code)
-    .map(row => String(row.date).slice(0,4))
-    .filter(year => /^\d{4}$/.test(year))
-  )].sort();
+  return [...new Set(rowsForScope(code).map(row => String(row.date).slice(0,4)).filter(year => /^\d{4}$/.test(year)))].sort();
 }
-
 function activeRange() {
   const years = availableYears();
-  if (!years.length) return {from:null, to:null};
-  return {
-    from: $("fromYearSelect").value || years[0],
-    to: $("toYearSelect").value || years.at(-1)
-  };
+  if (!years.length) return {from:null,to:null};
+  return {from:$("fromYearSelect").value || years[0], to:$("toYearSelect").value || years.at(-1)};
 }
-
 function rowsInRange(indicator) {
   const {from,to} = activeRange();
   if (!from || !to) return [];
@@ -222,427 +504,340 @@ function buildIndicatorSelect() {
   select.innerHTML = `<option value="all">${tr("all")}</option>`;
   Object.keys(COLORS).forEach(code => {
     const option = document.createElement("option");
-    option.value = code;
-    option.textContent = nameFor(code);
-    select.appendChild(option);
+    option.value = code; option.textContent = nameFor(code); select.appendChild(option);
   });
   if ([...select.options].some(opt => opt.value === current)) select.value = current;
 }
 
-function buildScopeSelect() {
-  const select = $("scopeSelect");
-  const scopes = publicScopes();
-  select.innerHTML = "";
-  scopes.forEach(scope => {
-    const option = document.createElement("option");
-    option.value = scope.region;
-    const prefix = scope.level === "city" ? "↳ " : "";
-    option.textContent = `${prefix}${scopeName(scope.region)} · ${statusLabel(scope.status)}`;
-    select.appendChild(option);
-  });
-  if (!scopes.some(row => row.region === selectedScope)) selectedScope = "JP";
-  select.value = selectedScope;
+function saveCurrentRange(code = selectedScope) {
+  if (!code) return;
+  const from = $("fromYearSelect")?.value;
+  const to = $("toYearSelect")?.value;
+  if (from && to) rangeByScope.set(code,{from,to});
 }
 
 function buildRangeSelectors() {
   const years = availableYears();
-  const from = $("fromYearSelect");
-  const to = $("toYearSelect");
-  const previousFrom = from.value;
-  const previousTo = to.value;
-
-  from.innerHTML = "";
-  to.innerHTML = "";
-
+  const from = $("fromYearSelect"), to = $("toYearSelect");
+  const saved = rangeByScope.get(selectedScope);
+  from.innerHTML = ""; to.innerHTML = "";
   if (!years.length) {
-    [from,to].forEach(select => {
-      const option = document.createElement("option");
-      option.value = "";
-      option.textContent = "—";
-      select.appendChild(option);
-      select.disabled = true;
-    });
+    [from,to].forEach(select => { const option=document.createElement("option"); option.value=""; option.textContent="—"; select.appendChild(option); select.disabled=true; });
     return;
   }
-
-  [from,to].forEach(select => { select.disabled = false; });
+  [from,to].forEach(select => { select.disabled=false; });
   years.forEach(year => {
-    const a = document.createElement("option");
-    a.value = year; a.textContent = year; from.appendChild(a);
-    const b = document.createElement("option");
-    b.value = year; b.textContent = year; to.appendChild(b);
+    const a=document.createElement("option"); a.value=year; a.textContent=year; from.appendChild(a);
+    const b=document.createElement("option"); b.value=year; b.textContent=year; to.appendChild(b);
   });
-
-  from.value = years.includes(previousFrom) ? previousFrom : years[0];
-  to.value = years.includes(previousTo) ? previousTo : years.at(-1);
+  const fromValue=saved?.from && years.includes(saved.from) ? saved.from : years[0];
+  const toValue=saved?.to && years.includes(saved.to) ? saved.to : years.at(-1);
+  from.value=fromValue <= toValue ? fromValue : years[0];
+  to.value=toValue >= from.value ? toValue : years.at(-1);
+  rangeByScope.set(selectedScope,{from:from.value,to:to.value});
 }
 
 function updateDataAlert() {
-  const alert = $("dataAlert");
-  const scope = coverageFor(selectedScope);
-  const hasData = rowsForScope().length > 0;
-  if (hasData) {
-    alert.hidden = true;
-    return;
-  }
-
-  alert.hidden = false;
-  if (scope?.status === "preparing") alert.textContent = tr("preparingText");
-  else if (scope?.status === "checked-no-match") alert.textContent = tr("noExactText");
-  else alert.textContent = tr("noData");
+  const alert=$("dataAlert"), scope=coverageFor(selectedScope), hasData=currentObservations.length>0;
+  if (hasData) { alert.hidden=true; return; }
+  alert.hidden=false;
+  if (scope?.status === "preparing") alert.textContent=tr("preparingText");
+  else if (scope?.status === "checked-no-match") alert.textContent=tr("noExactText");
+  else alert.textContent=tr("noData");
 }
 
 function renderKPIs() {
-  const host = $("kpiGrid");
-  host.innerHTML = "";
-
+  const host=$("kpiGrid"); host.innerHTML="";
   for (const code of Object.keys(COLORS)) {
-    const rows = rowsInRange(code);
-    const icon = ICONS[code];
-    const card = document.createElement("article");
-    card.className = "card kpi-card";
-
+    const rows=rowsInRange(code), icon=ICONS[code], card=document.createElement("article"); card.className="card kpi-card";
     if (!rows.length) {
-      card.innerHTML = `
-        <div class="kpi-icon" style="background:${icon.soft};color:${COLORS[code]}">${icon.svg}</div>
-        <div class="kpi-label">${nameFor(code)}</div>
-        <div class="kpi-main"><div class="kpi-value">—</div></div>
-        <div class="kpi-meta">${scopeName(selectedScope)}</div>`;
-      host.appendChild(card);
-      continue;
+      card.innerHTML=`<div class="kpi-icon" style="background:${icon.soft};color:${COLORS[code]}">${icon.svg}</div><div class="kpi-label">${nameFor(code)}</div><div class="kpi-main"><div class="kpi-value">—</div></div><div class="kpi-meta">${scopeDisplayName(selectedScope)}</div>`;
+    } else {
+      const first=rows[0], latest=rows.at(-1), pct=first.value ? ((latest.value/first.value)-1)*100 : null;
+      card.innerHTML=`<div class="kpi-icon" style="background:${icon.soft};color:${COLORS[code]}">${icon.svg}</div><div class="kpi-label">${nameFor(code)}</div><div class="kpi-main"><div class="kpi-value">${latest.value.toFixed(1)}</div><span class="delta-chip" style="background:${icon.soft};color:${COLORS[code]}">${pct==null?"—":`${pct>=0?"+":""}${pct.toFixed(1)}%`}</span></div><div class="kpi-meta">${String(first.date).slice(0,7)} → ${String(latest.date).slice(0,7)} · ${scopeDisplayName(selectedScope)}</div>`;
     }
-
-    const first = rows[0];
-    const latest = rows.at(-1);
-    const pct = first.value ? ((latest.value / first.value) - 1) * 100 : null;
-    card.innerHTML = `
-      <div class="kpi-icon" style="background:${icon.soft};color:${COLORS[code]}">${icon.svg}</div>
-      <div class="kpi-label">${nameFor(code)}</div>
-      <div class="kpi-main">
-        <div class="kpi-value">${latest.value.toFixed(1)}</div>
-        <span class="delta-chip" style="background:${icon.soft};color:${COLORS[code]}">${pct == null ? "—" : `${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%`}</span>
-      </div>
-      <div class="kpi-meta">${String(first.date).slice(0,7)} → ${String(latest.date).slice(0,7)} · ${scopeName(selectedScope)}</div>`;
     host.appendChild(card);
   }
 }
 
+function summaryMetric(label,value,meta="") {
+  const item=document.createElement("div"); item.className="period-summary-item";
+  const l=document.createElement("span"); l.textContent=label;
+  const v=document.createElement("strong"); v.textContent=value;
+  const m=document.createElement("small"); m.textContent=meta;
+  item.append(l,v,m); return item;
+}
+
+function renderPeriodSummary() {
+  const host=$("periodSummary"), title=$("periodSummaryTitle");
+  const selected=$("indicatorSelect").value || "all";
+  const code=selected === "all" ? "cpi-total" : selected;
+  const rows=rowsInRange(code);
+  title.textContent=`${tr("periodSummary")} · ${nameFor(code)}`;
+  host.innerHTML="";
+  if (!rows.length) { host.hidden=true; return; }
+  host.hidden=false;
+  const first=rows[0], latest=rows.at(-1);
+  const min=rows.reduce((a,b)=>b.value<a.value?b:a,rows[0]);
+  const max=rows.reduce((a,b)=>b.value>a.value?b:a,rows[0]);
+  const pct=first.value ? ((latest.value/first.value)-1)*100 : null;
+  const points=latest.value-first.value;
+  host.append(
+    summaryMetric(tr("startValue"),first.value.toFixed(1),String(first.date).slice(0,7)),
+    summaryMetric(tr("endValue"),latest.value.toFixed(1),String(latest.date).slice(0,7)),
+    summaryMetric(tr("change"),pct==null?"—":`${pct>=0?"+":""}${pct.toFixed(1)}%`,`${points>=0?"+":""}${points.toFixed(1)} ${tr("indexPoints")}`),
+    summaryMetric(tr("minimum"),min.value.toFixed(1),String(min.date).slice(0,7)),
+    summaryMetric(tr("maximum"),max.value.toFixed(1),String(max.date).slice(0,7)),
+    summaryMetric(tr("observationsShort"),String(rows.length),`${String(first.date).slice(0,7)} → ${String(latest.date).slice(0,7)}`)
+  );
+}
+
 function renderLegend(codes) {
-  $("legend").innerHTML = codes.map(code =>
-    `<span class="legend-item"><i class="legend-dot-line" style="background:${COLORS[code]}"></i>${nameFor(code)}</span>`
-  ).join("");
+  $("legend").innerHTML=codes.map(code=>`<span class="legend-item"><i class="legend-dot-line" style="background:${COLORS[code]}"></i>${nameFor(code)}</span>`).join("");
 }
 
 function renderChart() {
-  $("chartTitle").textContent = `${scopeName(selectedScope)} · ${tr("chartTitle")}`;
-  const selected = $("indicatorSelect").value || "all";
-  const codes = selected === "all" ? Object.keys(COLORS) : [selected];
-  renderLegend(codes);
-
-  const {from,to} = activeRange();
-  const scope = coverageFor(selectedScope);
-  const baseYears = scope?.source_base_years?.length ? scope.source_base_years.join(", ") : (scope?.source_base_year || "—");
-  $("baseBadge").textContent = `${tr("baseLabel")}: ${baseYears}`;
-  $("rangeSummary").textContent = from && to ? `${from} → ${to} · ${scopeName(selectedScope)}` : scopeName(selectedScope);
+  $("chartTitle").textContent=`${scopeDisplayName(selectedScope)} · ${tr("chartTitle")}`;
+  const selected=$("indicatorSelect").value || "all";
+  const codes=selected === "all" ? Object.keys(COLORS) : [selected];
+  renderLegend(codes); renderPeriodSummary();
+  const {from,to}=activeRange(), scope=coverageFor(selectedScope);
+  const baseYears=scope?.source_base_years?.length ? scope.source_base_years.join(", ") : (scope?.source_base_year || "—");
+  $("baseBadge").textContent=`${tr("baseLabel")}: ${baseYears}`;
+  $("rangeSummary").textContent=from&&to?`${from} → ${to} · ${scopeDisplayName(selectedScope)} · ${scopeTypeLabel(scope)}`:`${scopeDisplayName(selectedScope)} · ${scopeTypeLabel(scope)}`;
 
   if (typeof Chart === "undefined") return;
-  const labels = [...new Set(codes.flatMap(code => rowsInRange(code).map(row => String(row.date).slice(0,7))))].sort();
-  const datasets = codes.map(code => {
-    const byMonth = new Map(rowsInRange(code).map(row => [String(row.date).slice(0,7), row.value]));
-    return {
-      label:nameFor(code),
-      data:labels.map(month => byMonth.has(month) ? byMonth.get(month) : null),
-      borderColor:COLORS[code], backgroundColor:COLORS[code], borderWidth:2.7,
-      pointRadius:labels.length <= 36 ? 2.2 : 1.1, pointHoverRadius:4, spanGaps:false, tension:.18
-    };
+  const labels=[...new Set(codes.flatMap(code=>rowsInRange(code).map(row=>String(row.date).slice(0,7))))].sort();
+  const datasets=codes.map(code=>{
+    const byMonth=new Map(rowsInRange(code).map(row=>[String(row.date).slice(0,7),row.value]));
+    return {label:nameFor(code),data:labels.map(month=>byMonth.has(month)?byMonth.get(month):null),borderColor:COLORS[code],backgroundColor:COLORS[code],borderWidth:2.7,pointRadius:labels.length<=36?2.2:1.1,pointHoverRadius:4,spanGaps:false,tension:.18};
   });
-
   if (chart) chart.destroy();
-  chart = new Chart($("mainChart"), {
-    type:"line", data:{labels,datasets},
-    options:{
-      responsive:true, maintainAspectRatio:false, interaction:{mode:"index",intersect:false},
-      plugins:{legend:{display:false}, tooltip:{backgroundColor:"rgba(16,32,59,.94)",padding:10}},
-      scales:{x:{grid:{display:false},ticks:{maxTicksLimit:10,color:"#708097"}}, y:{grid:{color:"#e7eef4"},ticks:{color:"#708097"}}}
-    }
-  });
+  chart=new Chart($("mainChart"),{type:"line",data:{labels,datasets},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:"rgba(16,32,59,.94)",padding:10}},scales:{x:{grid:{display:false},ticks:{maxTicksLimit:10,color:"#708097"}},y:{grid:{color:"#e7eef4"},ticks:{color:"#708097"}}}}});
 }
 
 function prefCodeFromRegion(row) {
   if (row?.prefecture_code) return String(row.prefecture_code).padStart(2,"0");
-  const match = String(row?.region || "").match(/^JP-(\d{2})/);
-  return match ? match[1] : null;
+  const match=String(row?.region||"").match(/^JP-(\d{2})/); return match?match[1]:null;
 }
-
 function prefectureStatus(prefCode) {
-  const direct = coverageRows().find(row => row.region === `JP-${prefCode}`);
-  const children = coverageRows().filter(row => prefCodeFromRegion(row) === prefCode && row.level === "city");
-  const rows = [direct, ...children].filter(Boolean);
-  if (rows.some(row => row.status === "available")) return "available";
-  if (rows.some(row => row.status === "preparing")) return "preparing";
-  if (rows.some(row => row.status === "checked-no-match")) return "checked-no-match";
-  return "planned";
+  const direct=coverageRows().find(row=>row.region===`JP-${prefCode}`);
+  const children=coverageRows().filter(row=>prefCodeFromRegion(row)===prefCode&&row.level==="city");
+  const rows=[direct,...children].filter(Boolean);
+  if(rows.some(row=>row.status==="available"))return"available";
+  if(rows.some(row=>row.status==="preparing"))return"preparing";
+  if(rows.some(row=>row.status==="checked-no-match"))return"checked-no-match";
+  return"planned";
 }
-
-function markerClassForStatus(status) {
-  if (status === "available") return "available";
-  if (status === "preparing") return "preparing";
-  if (status === "checked-no-match") return "checked-no-match";
-  return "planned";
+function markerClassForStatus(status){return statusClass(status);}
+function hasCoordinates(row){return !!row&&row.lat!==null&&row.lat!==undefined&&row.lat!==""&&row.lon!==null&&row.lon!==undefined&&row.lon!==""&&Number.isFinite(Number(row.lat))&&Number.isFinite(Number(row.lon));}
+function fitJapanMap(){if(mapInstance)mapInstance.fitBounds([[24.0,122.0],[46.2,146.0]],{padding:[10,10],maxZoom:5});}
+function focusMapForScope(code){
+  if(!mapInstance)return;if(code==="JP"){fitJapanMap();return;}
+  const row=coverageFor(code);if(hasCoordinates(row)){mapInstance.setView([Number(row.lat),Number(row.lon)],row.level==="city"?8:6);return;}
+  const prefCode=String(code||"").match(/^JP-(\d{2})$/)?.[1];const pref=prefCode?prefectures.find(item=>String(item.code).padStart(2,"0")===prefCode):null;if(pref&&hasCoordinates(pref))mapInstance.setView([Number(pref.lat),Number(pref.lon)],6);
 }
 
 async function renderJapanMap() {
-  if (typeof L === "undefined") throw new Error("Leaflet is not available.");
-  prefectures = await loadJson("./data/prefectures.json", []);
-
-  if (mapInstance) mapInstance.remove();
-  mapInstance = L.map("japanMap", {center:[37.2,137.0],zoom:5,minZoom:4,maxZoom:11,scrollWheelZoom:true});
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom:19,
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
-  }).addTo(mapInstance);
-
-  prefectureMarkers.clear();
-  cityMarkers.clear();
-
-  for (const pref of prefectures) {
-    const status = prefectureStatus(pref.code);
-    const icon = L.divIcon({
-      className:"",
-      html:`<div class="pref-marker ${markerClassForStatus(status)}" data-pref="${pref.code}"></div>`,
-      iconSize:[14,14], iconAnchor:[7,7]
-    });
-    const marker = L.marker([pref.lat,pref.lon],{icon}).addTo(mapInstance)
-      .bindTooltip(language === "ja" ? pref.name_ja : language === "uk" ? pref.name_uk : pref.name_en, {direction:"top",opacity:.95});
-    marker.on("click", () => selectMapRegion(`JP-${pref.code}`));
-    prefectureMarkers.set(pref.code,marker);
+  if(typeof L==="undefined")throw new Error("Leaflet is not available.");
+  if(mapInstance)mapInstance.remove();
+  mapInstance=L.map("japanMap",{center:[37.2,137.0],zoom:5,minZoom:4,maxZoom:11,scrollWheelZoom:true,attributionControl:false});
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:""}).addTo(mapInstance);
+  prefectureMarkers.clear();cityMarkers.clear();
+  for(const pref of prefectures){
+    const status=prefectureStatus(String(pref.code).padStart(2,"0"));
+    const icon=L.divIcon({className:"",html:`<div class="pref-marker ${markerClassForStatus(status)}" data-pref="${String(pref.code).padStart(2,"0")}"></div>`,iconSize:[14,14],iconAnchor:[7,7]});
+    const marker=L.marker([pref.lat,pref.lon],{icon}).addTo(mapInstance).bindTooltip(language==="ja"?pref.name_ja:language==="uk"?pref.name_uk:pref.name_en,{direction:"top",opacity:.95});
+    marker.on("click",()=>void setSelectedScope(`JP-${String(pref.code).padStart(2,"0")}`,true));prefectureMarkers.set(String(pref.code).padStart(2,"0"),marker);
   }
-
-  for (const row of coverageRows().filter(item => item.level === "city" && Number.isFinite(Number(item.lat)) && Number.isFinite(Number(item.lon)))) {
-    const icon = L.divIcon({
-      className:"",
-      html:`<div class="city-marker ${markerClassForStatus(row.status)}" data-city="${row.region}"><span></span></div>`,
-      iconSize:[22,26], iconAnchor:[2,24]
-    });
-    const marker = L.marker([Number(row.lat),Number(row.lon)],{icon,zIndexOffset:500}).addTo(mapInstance)
-      .bindTooltip(scopeName(row.region), {direction:"right",opacity:.97});
-    marker.on("click", () => {
-      if (["available","preparing"].includes(row.status)) {
-        setSelectedScope(row.region, true);
-      } else {
-        panelScope = row.region;
-        updatePrefecturePanel(row.region);
-        updateMarkerSelection();
-      }
-    });
-    cityMarkers.set(row.region,marker);
+  for(const row of coverageRows().filter(item=>item.level==="city"&&hasCoordinates(item))){
+    const icon=L.divIcon({className:"",html:`<div class="city-marker ${markerClassForStatus(row.status)}" data-city="${row.region}"><span></span></div>`,iconSize:[22,26],iconAnchor:[2,24]});
+    const marker=L.marker([Number(row.lat),Number(row.lon)],{icon,zIndexOffset:500}).addTo(mapInstance).bindTooltip(scopeDisplayName(row.region),{direction:"right",opacity:.97});
+    marker.on("click",()=>void setSelectedScope(row.region,true));cityMarkers.set(row.region,marker);
   }
-
-  updateMarkerSelection();
+  updateMarkerSelection();focusMapForScope(selectedScope);
 }
 
-function updateMarkerSelection() {
-  document.querySelectorAll(".pref-marker").forEach(node => node.classList.remove("selected"));
-  document.querySelectorAll(".city-marker").forEach(node => node.classList.remove("selected"));
-  const highlightCode = panelScope || selectedScope;
-  const row = coverageFor(highlightCode);
-  if (row?.level === "city") {
-    document.querySelector(`.city-marker[data-city="${CSS.escape(highlightCode)}"]`)?.classList.add("selected");
-  } else if (highlightCode.startsWith("JP-") && highlightCode.split("-").length === 2) {
-    document.querySelector(`.pref-marker[data-pref="${highlightCode.slice(3)}"]`)?.classList.add("selected");
+function updateMarkerSelection(){
+  document.querySelectorAll(".pref-marker").forEach(node=>node.classList.remove("selected"));document.querySelectorAll(".city-marker").forEach(node=>node.classList.remove("selected"));
+  const code=panelScope||selectedScope,row=coverageFor(code);
+  if(row?.level==="city")document.querySelector(`.city-marker[data-city="${CSS.escape(code)}"]`)?.classList.add("selected");
+  else if(code.startsWith("JP-")&&code.split("-").length===2)document.querySelector(`.pref-marker[data-pref="${code.slice(3)}"]`)?.classList.add("selected");
+}
+
+function datasetCoverageRow(label,status,scopeText,periodText=""){
+  const cls=status==='available'?'available':status==='planned'?'planned':'checked-no-match';
+  return `<div class="dataset-coverage-row"><i class="dataset-coverage-dot ${cls}"></i><div><strong>${label}</strong><span>${scopeText}</span>${periodText?`<small>${periodText}</small>`:""}</div></div>`;
+}
+
+function entryPeriod(entry){
+  return entry?.first_period&&entry?.last_period?`${String(entry.first_period).slice(0,7)} → ${String(entry.last_period).slice(0,7)}`:"";
+}
+
+function renderDataCoverage(code=selectedScope){
+  const host=$('datasetCoverageList');if(!host)return;
+  const scope=coverageFor(code)||publicScopes().find(row=>row.region===code);
+  const targets=costEvidenceTargets();
+  const rows=[];
+
+  const cpi=coverageFor(code);
+  if(cpi?.status==='available')rows.push(datasetCoverageRow('CPI','available',`${tr('exactSeries')} · ${scopeDisplayName(code)}`,`${cpi.first_period?String(cpi.first_period).slice(0,7):'—'} → ${cpi.last_period?String(cpi.last_period).slice(0,7):'—'}`));
+  else if(cpi)rows.push(datasetCoverageRow('CPI','missing',scopeStatusDetail(cpi)));
+  else rows.push(datasetCoverageRow('CPI','missing',tr('noCoverage')));
+
+  if(targets.wage){
+    const wage=catalogEntry('minimum-wage',targets.wage);
+    const mode=scope?.level==='city'?tr('parentPrefCoverage'):tr('exactSeries');
+    rows.push(datasetCoverageRow(tr('minimumWage'),wage?.status==='available'?'available':'missing',`${mode} · ${scopeName(targets.wage)}`,entryPeriod(wage)));
+  }else rows.push(datasetCoverageRow(tr('minimumWage'),'missing',tr('noCoverage')));
+
+  if(targets.retail){
+    const retail=catalogEntry('retail-prices',targets.retail);
+    const mode=targets.retailKind==='capital'?tr('capitalCityCoverage'):tr('cityCoverage');
+    rows.push(datasetCoverageRow(tr('retailPrices'),retail?.status==='available'?'available':'missing',`${mode} · ${scopeDisplayName(targets.retail)}`,entryPeriod(retail)));
+  }else rows.push(datasetCoverageRow(tr('retailPrices'),'missing',tr('noCoverage')));
+
+  rows.push(datasetCoverageRow(tr('welfareReimbursement'),'planned',tr('notConnectedYet')));
+  rows.push(datasetCoverageRow(tr('welfareRules'),'planned',tr('notConnectedYet')));
+  host.innerHTML=rows.join('');
+}
+
+function relatedScopesFor(regionCode){
+  if(regionCode==="JP")return [];
+  const row=coverageFor(regionCode);if(!row)return [];
+  if(row.level==="city"){
+    const parent=parentRow(row);return parent?[parent]:[];
   }
-}
-
-function selectMapRegion(regionCode) {
-  panelScope = regionCode;
-  const direct = coverageFor(regionCode);
-  if (direct && ["available","preparing"].includes(direct.status)) {
-    setSelectedScope(regionCode, false);
-  } else {
-    updatePrefecturePanel(regionCode);
-    updateMarkerSelection();
+  if(row.level==="prefecture"){
+    const children=coverageRows().filter(item=>item.level==="city"&&(item.parent===regionCode||`JP-${prefCodeFromRegion(item)}`===regionCode));
+    children.sort((a,b)=>(a.status==="available"?0:1)-(b.status==="available"?0:1)||String(a.region).localeCompare(String(b.region)));
+    return children.slice(0,1);
   }
+  return [];
+}
+function updatePrefecturePanel(code){
+  panelScope=code;const direct=coverageFor(code),related=relatedScopesFor(code);const row=direct||(code==="JP"?coverageFor("JP"):null);
+  $("panelTitle").textContent=scopeDisplayName(code);$("panelScope").textContent=`${scopeDisplayName(code)} · ${scopeTypeLabel(row)}`;$("regionalScopeChoices").hidden=related.length===0;$("regionalScopeChoices").innerHTML="";
+  if(related.length){const label=document.createElement("div");label.className="regional-scope-label";label.textContent=tr("relatedScope");$("regionalScopeChoices").appendChild(label);related.forEach(child=>{const button=document.createElement("button");button.type="button";button.className=`regional-scope-choice ${selectedScope===child.region?"active":""}`;button.textContent=`${localizedName(child)} · ${scopeTypeLabel(child)} · ${statusLabel(child.status)}`;button.addEventListener("click",()=>void setSelectedScope(child.region,true));$("regionalScopeChoices").appendChild(button);});}
+  if(!row){$("panelStatus").textContent=tr("planned");$("panelDescription").textContent=tr("noData");$("panelPeriod").textContent="—";$("panelSource").textContent="—";$("panelMetric").innerHTML="";$("panelDetails").disabled=true;return;}
+  $("panelStatus").textContent=statusLabel(row.status);$("panelStatus").className=`panel-status ${statusClass(row.status)}`;
+  if(row.status==="available")$("panelDescription").textContent=`${row.observation_count||0} ${tr("observations")}.`;else if(row.status==="preparing")$("panelDescription").textContent=tr("preparingText");else $("panelDescription").textContent=tr("noExactText");
+  $("panelPeriod").textContent=row.first_period&&row.last_period?`${String(row.first_period).slice(0,7)} → ${String(row.last_period).slice(0,7)}`:"—";$("panelSource").textContent=row.official_area||row.source_titles?.[0]||row.stats_data_id||"—";
+  const bases=row.source_base_years?.length?row.source_base_years.join(", "):(row.source_base_year||"—");$("panelMetric").innerHTML=`<strong>${tr("baseLabel")}: ${bases}</strong>${row.stats_data_id?`<br><span>e-Stat: ${row.stats_data_id}</span>`:""}`;$("panelDetails").disabled=false;
 }
 
-function setSelectedScope(code, focusMap = false) {
-  selectedScope = code;
-  panelScope = code;
-  $("scopeSelect").value = code;
-  $("selectJapan").classList.toggle("active", code === "JP");
-  buildRangeSelectors();
-  updateDataAlert();
-  renderKPIs();
-  renderChart();
-  renderProvenance();
-  updatePrefecturePanel(code);
-  updateMarkerSelection();
+function renderProvenance(){
+  const first=currentObservations.find(row=>row.source_title||row.publisher||row.sha256);if(!first){$("provenanceBody").textContent=tr("noData");return;}
+  const labels=language==="ja"?["出典","Dataset","取得日","SHA-256"]:language==="uk"?["Джерело","Набір даних","Отримано","SHA-256"]:["Publisher","Dataset","Retrieved","SHA-256"];
+  const values=[first.publisher||"—",first.source_title||"—",first.actual_as_of||first.retrieved_at||"—",first.sha256||"—"];
+  $("provenanceBody").innerHTML=labels.map((label,index)=>`<div class="provenance-row"><strong>${label}</strong><code>${values[index]}</code></div>`).join("");
+}
 
-  if (focusMap && mapInstance) {
-    const row = coverageFor(code);
-    if (row && Number.isFinite(Number(row.lat)) && Number.isFinite(Number(row.lon))) {
-      mapInstance.setView([Number(row.lat),Number(row.lon)], row.level === "city" ? 8 : 6);
-    } else if (code === "JP") {
-      mapInstance.setView([37.2,137.0],5);
-    }
+
+function _pct(start,end){return start&&Number.isFinite(start)&&Number.isFinite(end)?((end-start)/start)*100:null;}
+function _dateValue(row){return String(row?.date||row?.period_start||"").slice(0,10);}
+function _firstOnOrAfter(rows,date){return rows.find(row=>_dateValue(row)>=date)||null;}
+function _lastOnOrBefore(rows,date){return [...rows].reverse().find(row=>_dateValue(row)<=date)||null;}
+function _formatSigned(value,suffix="%"){
+  if(value===null||!Number.isFinite(value))return "—";
+  return `${value>=0?"+":""}${value.toFixed(1)}${suffix}`;
+}
+function _policyLabel(row){
+  if(language==='ja')return row.label_ja||row.revision_name||row.label_en||row.effective_date;
+  if(language==='uk')return row.label_uk||row.label_en||row.label_ja||row.effective_date;
+  return row.label_en||row.label_ja||row.revision_name||row.effective_date;
+}
+async function renderPolicyAnalysis(){
+  const section=$("policyAnalysisSection"); if(!section)return;
+  const reimbursementRows=(await loadDatasetObservations('welfare-reimbursement','JP')).filter(row=>row.indicator==='reimbursement-reference-index').sort((a,b)=>_dateValue(a).localeCompare(_dateValue(b)));
+  if(!reimbursementRows.length){
+    $("policyCpiChange").textContent="—";$("policyReimbursementChange").textContent="—";$("policyGapValue").textContent="—";
+    $("policyInterpretation").textContent=tr('policyNoData');$("policyRevisionTimeline").innerHTML="";$("policyServiceReference").innerHTML="";return;
   }
+  const selected=$("indicatorSelect")?.value||'all'; const indicator=selected==='all'?'cpi-total':selected;
+  const cpiRows=validRowsFor(indicator).sort((a,b)=>_dateValue(a).localeCompare(_dateValue(b)));
+  const range=activeRange(); if(!range.from||!range.to||!cpiRows.length)return;
+  const selectedStart=`${range.from}-01-01`, selectedEnd=`${range.to}-12-31`;
+  const commonStart=[selectedStart,_dateValue(cpiRows[0]),_dateValue(reimbursementRows[0])].sort().at(-1);
+  const commonEnd=[selectedEnd,_dateValue(cpiRows.at(-1)),_dateValue(reimbursementRows.at(-1))].sort()[0];
+  const cpiStart=_firstOnOrAfter(cpiRows,commonStart), cpiEnd=_lastOnOrBefore(cpiRows,commonEnd);
+  if(!cpiStart||!cpiEnd){return;}
+  const actualStart=_dateValue(cpiStart), actualEnd=_dateValue(cpiEnd);
+  const reimbStart=_lastOnOrBefore(reimbursementRows,actualStart)||reimbursementRows[0];
+  const reimbEnd=_lastOnOrBefore(reimbursementRows,actualEnd)||reimbStart;
+  const cpiChange=_pct(cpiStart.value,cpiEnd.value), reimbChange=_pct(reimbStart.value,reimbEnd.value);
+  const gap=(cpiChange===null||reimbChange===null)?null:cpiChange-reimbChange;
+  const period=`${actualStart.slice(0,7)} → ${actualEnd.slice(0,7)}`;
+  $("policyCpiChange").textContent=_formatSigned(cpiChange);$("policyCpiPeriod").textContent=`${nameFor(indicator)} · ${period}`;
+  $("policyReimbursementChange").textContent=_formatSigned(reimbChange);$("policyReimbursementPeriod").textContent=`${tr('policyCommonPeriod')} · ${period}`;
+  $("policyGapValue").textContent=_formatSigned(gap,' pp');$("policyGapPeriod").textContent=period;
+  $("policyInterpretation").innerHTML=`<strong>${gap===null?'—':gap>0.5?tr('policyPriceFaster'):gap<-0.5?tr('policyReimbursementFaster'):tr('policyNear')}</strong><span>${tr('referenceIndexNote')}</span>`;
+  const revisions=(policyData.revision_reference||[]).slice(-6);
+  $("policyRevisionTimeline").innerHTML=revisions.map(row=>`<div class="policy-revision-item"><time>${String(row.effective_date).slice(0,7)}</time><strong>${_policyLabel(row)}</strong><b>${Number(row.rate_percent)>=0?'+':''}${Number(row.rate_percent).toFixed(2)}%</b></div>`).join('');
+  const rate=(policyData.reference_rates||[]).find(row=>row.service_code==='employment-support-b') || (policyData.rules||[]).find(row=>row.code==='b-type-2026-threshold');
+  const reduction=(policyData.rules||[]).find(row=>row.code==='b-type-new-provider-reduction-2026');
+  if(rate&&Number.isFinite(Number(rate.units))){
+    const label=language==='ja'?(rate.service_name_ja||'就労継続支援B型'):language==='uk'?'Type B · staffing 6:1 · до 20 місць · 工賃 ≥ ¥48 000':'Type B · staffing 6:1 · capacity ≤20 · wage ≥ ¥48,000';
+    $("policyServiceReference").innerHTML=`<div class="policy-reference-value"><span>${tr('currentReference')}</span><strong>${label}</strong><b>${Number(rate.units).toLocaleString()} units</b></div>${reduction?`<p>${language==='ja'?reduction.summary_ja:language==='uk'?reduction.summary_uk:reduction.summary_en}</p>`:''}`;
+  }else if(rate){
+    $("policyServiceReference").innerHTML=`<p>${language==='ja'?rate.summary_ja:language==='uk'?rate.summary_uk:rate.summary_en}</p>`;
+  }else $("policyServiceReference").textContent=tr('policyNoData');
 }
 
-function childScopesFor(regionCode) {
-  return coverageRows().filter(row => row.parent === regionCode || (row.level === "city" && `JP-${prefCodeFromRegion(row)}` === regionCode));
+async function initAnalytics(){
+  const counter=$("visitCounter");
+  if(!analyticsConfig?.enabled||!analyticsConfig.endpoint){if(counter)counter.hidden=true;return;}
+  const endpoint=String(analyticsConfig.endpoint).replace(/\/$/,'');
+  try{
+    const response=await fetch(`${endpoint}/api/visit`,{method:'POST',headers:{'Content-Type':'application/json'}});
+    if(!response.ok)throw new Error(`analytics HTTP ${response.status}`);
+    const payload=await response.json();
+    if(counter&&Number.isFinite(Number(payload.total_views))){counter.textContent=`${tr('visitCount')}: ${Number(payload.total_views).toLocaleString()}`;counter.hidden=false;}
+  }catch(error){console.warn('[RAH::AOI] analytics unavailable',error);if(counter)counter.hidden=true;}
 }
 
-function updatePrefecturePanel(code) {
-  panelScope = code;
-  const direct = coverageFor(code);
-  const children = childScopesFor(code).filter(row => ["available","preparing","checked-no-match"].includes(row.status));
-  const row = direct || (code === "JP" ? coverageFor("JP") : null);
-
-  $("panelTitle").textContent = scopeName(code);
-  $("panelScope").textContent = scopeName(code);
-  $("regionalScopeChoices").hidden = children.length === 0;
-  $("regionalScopeChoices").innerHTML = "";
-
-  if (children.length) {
-    const label = document.createElement("div");
-    label.className = "regional-scope-label";
-    label.textContent = tr("childScopes");
-    $("regionalScopeChoices").appendChild(label);
-    children.forEach(child => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = `regional-scope-choice ${selectedScope === child.region ? "active" : ""}`;
-      button.textContent = `${scopeName(child.region)} · ${statusLabel(child.status)}`;
-      button.addEventListener("click", () => setSelectedScope(child.region, true));
-      $("regionalScopeChoices").appendChild(button);
-    });
-  }
-
-  if (!row) {
-    const status = children.some(item => item.status === "available") ? "available" : children.some(item => item.status === "preparing") ? "preparing" : "planned";
-    $("panelStatus").textContent = statusLabel(status);
-    $("panelDescription").textContent = children.length ? tr("childScopes") : tr("noData");
-    $("panelPeriod").textContent = "—";
-    $("panelSource").textContent = "—";
-    $("panelMetric").innerHTML = "";
-    $("panelDetails").disabled = true;
-    return;
-  }
-
-  $("panelStatus").textContent = statusLabel(row.status);
-  if (row.status === "available") $("panelDescription").textContent = `${row.observation_count || 0} ${tr("observations")}.`;
-  else if (row.status === "preparing") $("panelDescription").textContent = tr("preparingText");
-  else $("panelDescription").textContent = tr("noExactText");
-
-  $("panelPeriod").textContent = row.first_period && row.last_period ? `${String(row.first_period).slice(0,7)} → ${String(row.last_period).slice(0,7)}` : "—";
-  $("panelSource").textContent = row.official_area || row.source_titles?.[0] || row.stats_data_id || "—";
-  const bases = row.source_base_years?.length ? row.source_base_years.join(", ") : (row.source_base_year || "—");
-  $("panelMetric").innerHTML = `<strong>${tr("baseLabel")}: ${bases}</strong>${row.stats_data_id ? `<br><span>e-Stat: ${row.stats_data_id}</span>` : ""}`;
-  $("panelDetails").disabled = row.status !== "available";
+async function setSelectedScope(code,focusMap=false){
+  if(selectedScope&&selectedScope!==code)saveCurrentRange(selectedScope);
+  selectedScope=code;panelScope=code;localStorage.setItem("jwr-selected-scope",code);updateScopePickerButton();$("selectJapan").classList.toggle("active",code==="JP");
+  const serial=++scopeLoadSerial;$("rangeSummary").textContent=tr("loading");
+  const rows=await loadScopeObservations(code);if(serial!==scopeLoadSerial)return;currentObservations=rows;
+  buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(code);await renderCostEvidence();await renderPolicyAnalysis();updateMarkerSelection();buildScopePickerList($("scopeSearch")?.value||"");
+  if(focusMap)focusMapForScope(code);
 }
 
-function renderProvenance() {
-  const rows = rowsForScope();
-  const first = rows.find(row => row.source_title || row.publisher || row.sha256);
-  if (!first) {
-    $("provenanceBody").textContent = tr("noData");
-    return;
-  }
-  const labels = language === "ja"
-    ? ["出典","Dataset","取得日","SHA-256"]
-    : language === "uk" ? ["Джерело","Набір даних","Отримано","SHA-256"] : ["Publisher","Dataset","Retrieved","SHA-256"];
-  const values = [first.publisher || "—", first.source_title || "—", first.actual_as_of || first.retrieved_at || "—", first.sha256 || "—"];
-  $("provenanceBody").innerHTML = labels.map((label,index) => `<div class="provenance-row"><strong>${label}</strong><code>${values[index]}</code></div>`).join("");
+function setLanguage(lang){
+  language=lang;localStorage.setItem("jwr-language",language);document.documentElement.lang=lang;document.querySelectorAll(".lang-pill").forEach(btn=>btn.classList.toggle("active",btn.dataset.lang===lang));
+  document.querySelectorAll("[data-i18n]").forEach(node=>{const value=tr(node.dataset.i18n);if(value.includes("<br>"))node.innerHTML=value;else node.textContent=value;});
+  $("scopeSearch").placeholder=tr("scopeSearch");buildIndicatorSelect();buildScopePickerList($("scopeSearch").value);updateScopePickerButton();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();updateFooterVersion();
+  if(mapInstance)renderJapanMap().catch(console.error);
 }
 
-function setLanguage(lang) {
-  language = lang;
-  localStorage.setItem("jwr-language",language);
-  document.documentElement.lang = lang;
-  document.querySelectorAll(".lang-pill").forEach(btn => btn.classList.toggle("active", btn.dataset.lang === lang));
-  document.querySelectorAll("[data-i18n]").forEach(node => {
-    const value = tr(node.dataset.i18n);
-    if (value.includes("<br>")) node.innerHTML = value; else node.textContent = value;
-  });
-  buildIndicatorSelect();
-  buildScopeSelect();
-  renderKPIs();
-  renderChart();
-  renderProvenance();
-  updatePrefecturePanel(panelScope);
-  if ($("productVersion")) $("productVersion").textContent = `JWR v${productVersion}`;
-  if (mapInstance) {
-    // Leaflet tooltip text is easiest to refresh by rebuilding this lightweight layer.
-    renderJapanMap().catch(console.error);
-  }
+function updateFooterVersion(){
+  if($("productVersion"))$("productVersion").textContent=`JWR v${productVersion} · ${tr("dataSnapshot")}: ${snapshotId}`;
 }
 
-const FONT_SCALES = [0.90,1.00,1.125,1.25,1.40];
-let fontScaleIndex = Number(localStorage.getItem("jwr-font-scale-index") ?? 1);
-if (!Number.isInteger(fontScaleIndex) || fontScaleIndex < 0 || fontScaleIndex >= FONT_SCALES.length) fontScaleIndex = 1;
+const FONT_SCALES=[0.90,1.00,1.125,1.25,1.40];
+let fontScaleIndex=Number(localStorage.getItem("jwr-font-scale-index")??1);if(!Number.isInteger(fontScaleIndex)||fontScaleIndex<0||fontScaleIndex>=FONT_SCALES.length)fontScaleIndex=1;
+function applyFontScale(){document.documentElement.style.setProperty("--font-scale",FONT_SCALES[fontScaleIndex]);$("fontDecrease").disabled=fontScaleIndex===0;$("fontIncrease").disabled=fontScaleIndex===FONT_SCALES.length-1;$("fontReset").classList.toggle("active",fontScaleIndex===1);localStorage.setItem("jwr-font-scale-index",String(fontScaleIndex));}
 
-function applyFontScale() {
-  document.documentElement.style.setProperty("--font-scale", FONT_SCALES[fontScaleIndex]);
-  $("fontDecrease").disabled = fontScaleIndex === 0;
-  $("fontIncrease").disabled = fontScaleIndex === FONT_SCALES.length - 1;
-  $("fontReset").classList.toggle("active", fontScaleIndex === 1);
-  localStorage.setItem("jwr-font-scale-index",String(fontScaleIndex));
-}
+async function boot(){
+  $("fontDecrease").addEventListener("click",()=>{if(fontScaleIndex>0)fontScaleIndex--;applyFontScale();});$("fontIncrease").addEventListener("click",()=>{if(fontScaleIndex<FONT_SCALES.length-1)fontScaleIndex++;applyFontScale();});$("fontReset").addEventListener("click",()=>{fontScaleIndex=1;applyFontScale();});applyFontScale();
+  document.querySelectorAll(".lang-pill").forEach(btn=>btn.addEventListener("click",()=>setLanguage(btn.dataset.lang)));
+  $("indicatorSelect").addEventListener("change",()=>{renderChart();void renderCostEvidence();void renderPolicyAnalysis();});
+  $("scopePickerButton").addEventListener("click",toggleScopePicker);$("scopeSearch").addEventListener("input",()=>buildScopePickerList($("scopeSearch").value));
+  document.addEventListener("click",event=>{if(!$("scopePicker").contains(event.target))closeScopePicker();});document.addEventListener("keydown",event=>{if(event.key==="Escape")closeScopePicker();});
+  $("selectJapan").addEventListener("click",()=>void setSelectedScope("JP",true));$("panelDetails").addEventListener("click",()=>{window.location.href=`./details.html?region=${encodeURIComponent(panelScope||selectedScope)}`;});$("openDetail").addEventListener("click",()=>{window.location.href=`./details.html?region=${encodeURIComponent(selectedScope)}`;});
+  $("fromYearSelect").addEventListener("change",()=>{if(Number($("fromYearSelect").value)>Number($("toYearSelect").value))$("toYearSelect").value=$("fromYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();});
+  $("toYearSelect").addEventListener("change",()=>{if(Number($("toYearSelect").value)<Number($("fromYearSelect").value))$("fromYearSelect").value=$("toYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();});
 
-async function boot() {
-  $("fontDecrease").addEventListener("click", () => { if (fontScaleIndex > 0) fontScaleIndex--; applyFontScale(); });
-  $("fontIncrease").addEventListener("click", () => { if (fontScaleIndex < FONT_SCALES.length - 1) fontScaleIndex++; applyFontScale(); });
-  $("fontReset").addEventListener("click", () => { fontScaleIndex = 1; applyFontScale(); });
-  applyFontScale();
-
-  document.querySelectorAll(".lang-pill").forEach(btn => btn.addEventListener("click", () => setLanguage(btn.dataset.lang)));
-  $("indicatorSelect").addEventListener("change", renderChart);
-  $("scopeSelect").addEventListener("change", () => setSelectedScope($("scopeSelect").value, true));
-  $("selectJapan").addEventListener("click", () => setSelectedScope("JP", true));
-  $("panelDetails").addEventListener("click", () => { window.location.href = `./details.html?region=${encodeURIComponent(selectedScope)}`; });
-  $("openDetail").addEventListener("click", () => { window.location.href = `./details.html?region=${encodeURIComponent(selectedScope)}`; });
-
-  $("fromYearSelect").addEventListener("change", () => {
-    if (Number($("fromYearSelect").value) > Number($("toYearSelect").value)) $("toYearSelect").value = $("fromYearSelect").value;
-    renderKPIs(); renderChart(); updatePrefecturePanel(panelScope);
-  });
-  $("toYearSelect").addEventListener("change", () => {
-    if (Number($("toYearSelect").value) < Number($("fromYearSelect").value)) $("fromYearSelect").value = $("toYearSelect").value;
-    renderKPIs(); renderChart(); updatePrefecturePanel(panelScope);
-  });
-
-  const [rawObservations, rawCoverage, version] = await Promise.all([
-    loadJson("./data/observations.json", []),
-    loadJson("./data/coverage.json", []),
-    loadJson("./version.json", {version:"—"})
+  const [rawCoverage,rawCatalog,version,snapshot,rawPrefectures,rawPolicy,rawAnalytics]=await Promise.all([
+    loadJson("./data/coverage.json",[]),loadJson("./data/catalog.json",[]),loadJson("./version.json",{version:BUILD_VERSION}),loadJson("./data/snapshot.json",{}),loadJson("./data/prefectures.json",[]),loadJson("./data/policy.json",{}),loadJson("./data/analytics.json",{enabled:false})
   ]);
-
-  observations = (Array.isArray(rawObservations) ? rawObservations : rawObservations.observations || [])
-    .map(normalizeObservation)
-    .filter(row => row.indicator && row.date && Number.isFinite(row.value) && (!row.quality_flag || ["official","validated"].includes(row.quality_flag)));
-  coverage = Array.isArray(rawCoverage) ? rawCoverage : [];
-  productVersion = version.version || "—";
-
-  buildIndicatorSelect();
-  buildScopeSelect();
-  if (!publicScopes().some(row => row.region === selectedScope)) selectedScope = publicScopes()[0]?.region || "JP";
-  buildRangeSelectors();
-  setLanguage(language);
-  updateDataAlert();
-  renderKPIs();
-  renderChart();
-  renderProvenance();
-
-  try {
-    await renderJapanMap();
-    setSelectedScope(selectedScope, false);
-  } catch (error) {
-    console.error("[RAH::AOI] Map load error:", error);
-    $("japanMap").innerHTML = '<div class="map-error">Japan map could not be loaded. See browser console.</div>';
-  }
+  coverage=Array.isArray(rawCoverage)?rawCoverage:[];catalog=Array.isArray(rawCatalog)?rawCatalog:[];prefectures=Array.isArray(rawPrefectures)?rawPrefectures:[];policyData=rawPolicy||{};analyticsConfig=rawAnalytics||{enabled:false};productVersion=version.version&&version.version!=="unknown"?version.version:BUILD_VERSION;snapshotId=snapshot.snapshot_id||version.data_snapshot||"—";
+  if(!publicScopes().some(row=>row.region===selectedScope))selectedScope=publicScopes().find(row=>row.region==="JP")?.region||publicScopes()[0]?.region||"JP";panelScope=selectedScope;
+  buildIndicatorSelect();buildScopePickerList();updateScopePickerButton();setLanguage(language);updateFooterVersion();
+  currentObservations=await loadScopeObservations(selectedScope);buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(selectedScope);await renderCostEvidence();await renderPolicyAnalysis();await initAnalytics();
+  try{await renderJapanMap();focusMapForScope(selectedScope);}catch(error){console.error("[RAH::AOI] Map load error:",error);$("japanMap").innerHTML='<div class="map-error">Japan map could not be loaded. See browser console.</div>';}
 }
 
-boot().catch(error => {
-  console.error("[RAH::AOI] Boot error:", error);
-  $("dataAlert").hidden = false;
-  $("dataAlert").textContent = "Validated public data could not be loaded. No demonstration values are substituted.";
-});
+boot().catch(error=>{console.error("[RAH::AOI] Boot error:",error);$("dataAlert").hidden=false;$("dataAlert").textContent="Validated public data could not be loaded. No demonstration values are substituted.";});

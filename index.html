@@ -7,7 +7,7 @@
   <title>Japan Welfare Research · RAH::AOI</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f8bd8'/%3E%3Cpath d='M32 50S10 38 10 22c0-8 10-12 16-5l6 7 6-7c6-7 16-3 16 5 0 16-22 28-22 28z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="./assets/style.css?v=1.15.3">
+  <link rel="stylesheet" href="./assets/style.css?v=2.0.0">
 </head>
 <body>
   <div class="page-shell">
@@ -60,42 +60,70 @@
 
     <section class="kpi-grid" id="kpiGrid" aria-live="polite"></section>
 
-    <section class="workspace-grid">
-      <article class="card chart-card">
-        <div class="card-head">
-          <div>
-            <div class="title-line">
-              <h2 id="chartTitle" data-i18n="chartTitle">全国CPIの推移</h2>
-              <span id="baseBadge" class="badge">選択開始=100</span>
-            </div>
-            <div class="legend" id="legend"></div>
-          </div>
-          <div class="chart-controls">
-            <label class="scope-select-label">
-              <span data-i18n="scopeSelector">データ範囲</span>
-              <select id="scopeSelect" aria-label="Data scope"></select>
-            </label>
-            <label>
-              <span data-i18n="fromYear">開始</span>
-              <select id="fromYearSelect" aria-label="Start year"></select>
-            </label>
-            <label>
-              <span data-i18n="toYear">終了</span>
-              <select id="toYearSelect" aria-label="End year"></select>
-            </label>
-            <label>
-              <span data-i18n="display">表示</span>
-              <select id="indicatorSelect">
-                <option value="all">すべての指標</option>
-              </select>
-            </label>
+    <section class="card analysis-context-card">
+      <div class="analysis-context-head">
+        <div class="analysis-title-block">
+          <div class="title-line">
+            <h2 id="chartTitle" data-i18n="chartTitle">全国CPIの推移</h2>
+            <span id="baseBadge" class="badge">選択開始=100</span>
           </div>
         </div>
+        <div class="chart-controls">
+          <label class="scope-select-label">
+            <span data-i18n="scopeSelector">データ範囲</span>
+            <div id="scopePicker" class="scope-picker">
+              <button id="scopePickerButton" class="scope-picker-button" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <i id="scopePickerDot" class="scope-status-dot available"></i>
+                <span class="scope-picker-copy"><strong id="scopePickerName">全国</strong><small id="scopePickerStatus">国 · データ公開中</small></span>
+                <span class="scope-picker-chevron">⌄</span>
+              </button>
+              <div id="scopePickerMenu" class="scope-picker-menu" hidden>
+                <div class="scope-search-wrap">
+                  <input id="scopeSearch" class="scope-search" type="search" autocomplete="off" placeholder="地域・都市・コードを検索…">
+                </div>
+                <div id="scopeOptions" class="scope-options" role="listbox"></div>
+              </div>
+            </div>
+          </label>
+          <label>
+            <span data-i18n="fromYear">開始</span>
+            <select id="fromYearSelect" aria-label="Start year"></select>
+          </label>
+          <label>
+            <span data-i18n="toYear">終了</span>
+            <select id="toYearSelect" aria-label="End year"></select>
+          </label>
+          <label>
+            <span data-i18n="display">表示</span>
+            <select id="indicatorSelect">
+              <option value="all">すべての指標</option>
+            </select>
+          </label>
+        </div>
+      </div>
 
-        <div id="rangeSummary" class="range-summary"></div>
+      <div id="rangeSummary" class="range-summary"></div>
+
+      <section class="cost-evidence-inline" id="costEvidenceSection">
+        <div class="cost-evidence-head">
+          <h3 id="costEvidenceTitle" data-i18n="costEvidenceTitle">選択指標のコンテキスト</h3>
+          <p class="subtle" data-i18n="costEvidenceSubtitle">選択したCPI分類に関連する公式価格と最低賃金を同じ期間で確認します。</p>
+        </div>
+        <div id="costEvidenceGrid" class="cost-evidence-grid"></div>
+        <div id="costEvidenceEmpty" class="cost-evidence-empty" hidden></div>
+      </section>
+    </section>
+
+    <section class="workspace-grid">
+      <article class="card chart-card chart-visual-card">
+        <section class="period-summary-shell">
+          <div id="periodSummaryTitle" class="period-summary-title">選択期間の要約</div>
+          <div id="periodSummary" class="period-summary-grid" hidden></div>
+        </section>
         <div class="chart-wrap">
           <canvas id="mainChart"></canvas>
         </div>
+        <div class="legend chart-series-legend" id="legend" aria-label="CPI series legend"></div>
 
         <div class="chart-note">
           <span class="info-icon">i</span>
@@ -120,8 +148,17 @@
 
         <div class="map-stage leaflet-stage">
           <div id="japanMap" class="japan-map leaflet-map" aria-label="Map of Japan"></div>
+        </div>
+        <div class="map-attribution">Map © OpenStreetMap contributors</div>
 
-          <aside class="prefecture-panel" id="prefecturePanel">
+        <div class="status-legend map-status-legend" aria-label="Map status legend">
+          <span><i class="dot available"></i><span data-i18n="available">データ公開中</span></span>
+          <span><i class="dot preparing"></i><span data-i18n="preparing">出典確認済み・未インポート</span></span>
+          <span><i class="dot checked-no-match"></i><span data-i18n="checkedNoMatch">正確なCPIソースなし</span></span>
+          <span><i class="dot selected-region"></i><span data-i18n="selectedRegion">選択中</span></span>
+        </div>
+
+        <aside class="prefecture-panel" id="prefecturePanel">
             <div class="panel-status" id="panelStatus">データ公開中</div>
             <h3 id="panelTitle">全国</h3>
             <p id="panelDescription"></p>
@@ -139,15 +176,38 @@
             <button id="panelDetails" class="primary-button" type="button">
               <span data-i18n="details">詳細を表示</span>
             </button>
-          </aside>
-        </div>
+        </aside>
 
-        <div class="status-legend">
-          <span><i class="dot available"></i><span data-i18n="available">データ公開中</span></span>
-          <span><i class="dot preparing"></i><span data-i18n="preparing">データ準備中</span></span>
-          <span><i class="dot planned"></i><span data-i18n="planned">近日公開予定</span></span>
-        </div>
       </article>
+    </section>
+
+
+    <section class="card policy-analysis-card" id="policyAnalysisSection">
+      <div class="policy-analysis-head">
+        <div>
+          <p class="section-kicker" data-i18n="policyKicker">MHLW POLICY × COST PRESSURE</p>
+          <h2 data-i18n="policyTitle">Вартісний тиск і державна компенсація</h2>
+          <p class="subtle" data-i18n="policySubtitle">Порівнюємо CPI та загальносистемний індекс переглядів MHLW лише на спільному часовому проміжку.</p>
+        </div>
+        <span class="policy-national-badge" data-i18n="nationalPolicy">Національна політика · застосовується по всій Японії</span>
+      </div>
+      <div class="policy-metric-grid">
+        <article class="policy-metric"><span data-i18n="cpiPressureMetric">Зміна CPI</span><strong id="policyCpiChange">—</strong><small id="policyCpiPeriod">—</small></article>
+        <article class="policy-metric"><span data-i18n="reimbursementMetric">Індекс переглядів компенсації</span><strong id="policyReimbursementChange">—</strong><small id="policyReimbursementPeriod">—</small></article>
+        <article class="policy-metric policy-gap"><span data-i18n="gapProxyMetric">Cost–Reimbursement Gap Proxy</span><strong id="policyGapValue">—</strong><small id="policyGapPeriod">—</small></article>
+      </div>
+      <div id="policyInterpretation" class="policy-interpretation"></div>
+      <div class="policy-detail-grid">
+        <div>
+          <h3 data-i18n="revisionHistoryTitle">Історія системних переглядів</h3>
+          <div id="policyRevisionTimeline" class="policy-revision-timeline"></div>
+        </div>
+        <div>
+          <h3 data-i18n="serviceReferenceTitle">Приклад чинної структури</h3>
+          <div id="policyServiceReference" class="policy-service-reference"></div>
+        </div>
+      </div>
+      <div class="policy-caveat"><span class="info-icon">i</span><span data-i18n="policyCaveat">Gap Proxy не є дефіцитом конкретного закладу. Реальний дохід залежить від виду послуги, staffing, utilization, add-ons, reductions та інших правил.</span></div>
     </section>
 
     <section class="info-grid">
@@ -201,12 +261,13 @@
         <span data-i18n="notOfficial">厚生労働省、e-Stat、日本政府の公式サイトではありません。</span>
         <span>Developed by Dmytro Haponiuk · The Heart of Robot Aoi.</span>
         <span id="productVersion" class="product-version">JWR v—</span>
+        <span id="visitCounter" class="visit-counter" hidden></span>
       </div>
     </footer>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="./assets/app.js?v=1.15.3"></script>
+  <script src="./assets/app.js?v=2.0.0"></script>
 </body>
 </html>

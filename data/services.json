@@ -1,7 +1,22 @@
 [
   {
+    "code": "employment-retention",
+    "name_ja": "就労定着支援",
+    "name_en": "Employment Retention Support"
+  },
+  {
+    "code": "employment-support-a",
+    "name_ja": "就労継続支援A型",
+    "name_en": "Employment Continuation Support Type A"
+  },
+  {
     "code": "employment-support-b",
     "name_ja": "就労継続支援B型",
     "name_en": "Employment Continuation Support Type B"
+  },
+  {
+    "code": "employment-transition",
+    "name_ja": "就労移行支援",
+    "name_en": "Employment Transition Support"
   }
 ]

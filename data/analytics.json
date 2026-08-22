@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "endpoint": "",
+  "show_counter": true,
+  "privacy": "Aggregated page views by UTC day and country only. No cookies or IP addresses are stored by JWR analytics."
+}

@@ -48,12 +48,60 @@
     "service_specific": false
   },
   {
+    "code": "minimum-wage-hourly",
+    "name_ja": "地域別最低賃金（時間額）",
+    "name_en": "Regional minimum wage (hourly)",
+    "unit": "JPY/hour",
+    "frequency": "annual",
+    "service_specific": false
+  },
+  {
+    "code": "minimum-wage-weighted-average",
+    "name_ja": "地域別最低賃金（全国加重平均）",
+    "name_en": "Minimum wage (national weighted average)",
+    "unit": "JPY/hour",
+    "frequency": "annual",
+    "service_specific": false
+  },
+  {
     "code": "reimbursement-reference-index",
     "name_ja": "障害福祉報酬参照指数",
     "name_en": "Reference Reimbursement Index",
     "unit": "index",
     "frequency": "revision",
     "service_specific": true
+  },
+  {
+    "code": "retail-electricity",
+    "name_ja": "電気代",
+    "name_en": "Retail price: household electricity",
+    "unit": "JPY/month-402kWh",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "retail-gasoline",
+    "name_ja": "ガソリン小売価格",
+    "name_en": "Retail price: gasoline",
+    "unit": "JPY/L",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "retail-private-rent",
+    "name_ja": "民営家賃",
+    "name_en": "Retail price: private house rent",
+    "unit": "JPY/3.3m2-month",
+    "frequency": "monthly",
+    "service_specific": false
+  },
+  {
+    "code": "retail-rice-koshihikari",
+    "name_ja": "うるち米（コシヒカリ）小売価格",
+    "name_en": "Retail price: Koshihikari rice",
+    "unit": "JPY/5kg",
+    "frequency": "monthly",
+    "service_specific": false
   },
   {
     "code": "welfare-wage",
