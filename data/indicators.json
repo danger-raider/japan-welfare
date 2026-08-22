@@ -65,8 +65,8 @@
   },
   {
     "code": "reimbursement-reference-index",
-    "name_ja": "障害福祉報酬参照指数",
-    "name_en": "Reference Reimbursement Index",
+    "name_ja": "厚労省 障害福祉報酬 全体改定ベンチマーク",
+    "name_en": "MHLW System-wide Revision Benchmark",
     "unit": "index",
     "frequency": "revision",
     "service_specific": true

@@ -1745,3 +1745,109 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
   .policy-revision-timeline { grid-template-columns: 1fr; }
   .policy-revision-item { grid-template-columns: auto 1fr auto; }
 }
+
+/* JWR 2.0 final-functional policy UX: benchmark near selected indicators,
+   service-specific fee structure below the chart/map workspace. */
+.policy-comparison-inline {
+  margin-top: 16px;
+  padding-top: 15px;
+  border-top: 1px solid #e4edf4;
+}
+.policy-inline-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.policy-inline-head h3 { margin: 1px 0 4px; color: #244760; font-size: calc(17px * var(--font-scale)); }
+.policy-inline-head p { margin: 0; max-width: 900px; }
+.policy-metric { align-content: start; }
+.policy-metric em {
+  color: #7b8ea2;
+  font-size: calc(10px * var(--font-scale));
+  font-style: normal;
+}
+.policy-metric-note {
+  margin: 3px 0 0;
+  color: #70859a;
+  font-size: calc(10px * var(--font-scale));
+  line-height: 1.4;
+}
+.policy-metric-help {
+  margin-top: 4px;
+  color: #60758a;
+  font-size: calc(10px * var(--font-scale));
+}
+.policy-metric-help summary { cursor: pointer; color: #3977aa; font-weight: 800; }
+.policy-metric-help p { margin: 6px 0 0; line-height: 1.45; }
+.policy-browser-grid { grid-template-columns: minmax(280px,.72fr) minmax(0,1.28fr); }
+.policy-detail-intro { margin: -2px 0 10px; line-height: 1.45; }
+.policy-service-browser { min-width: 0; }
+.policy-browser-controls {
+  display: grid;
+  grid-template-columns: minmax(220px,1.4fr) minmax(150px,.8fr) minmax(130px,.7fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.policy-browser-controls label { display: grid; gap: 4px; color: #657b90; font-size: calc(10px * var(--font-scale)); font-weight: 750; }
+.policy-browser-controls select {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 9px;
+  border: 1px solid #d7e4ee;
+  border-radius: 9px;
+  background: #fff;
+  color: #2d4d68;
+  font: inherit;
+}
+.policy-service-meta {
+  margin-bottom: 9px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  background: #f6fafd;
+  color: #60758a;
+}
+.policy-service-meta strong { display: block; color: #2e506b; font-size: calc(12px * var(--font-scale)); }
+.policy-service-meta p { margin: 4px 0; font-size: calc(10px * var(--font-scale)); line-height: 1.45; }
+.policy-service-meta small { color: #8193a6; font-size: calc(9px * var(--font-scale)); }
+.policy-rate-table-wrap {
+  max-height: 410px;
+  overflow: auto;
+  border: 1px solid #e0e9f0;
+  border-radius: 10px;
+  background: #fff;
+}
+.policy-rate-table { width: 100%; border-collapse: collapse; font-size: calc(10px * var(--font-scale)); }
+.policy-rate-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 8px 9px;
+  background: #f3f8fc;
+  color: #536e84;
+  text-align: left;
+  font-weight: 850;
+}
+.policy-rate-table td { padding: 8px 9px; border-top: 1px solid #edf2f6; color: #587087; vertical-align: top; }
+.policy-rate-table td:nth-child(2) { white-space: nowrap; }
+.policy-rate-table td strong { color: #173552; font-size: calc(12px * var(--font-scale)); }
+.policy-rate-table td span { color: #8797a8; }
+.policy-rate-table a { color: #2f80bd; text-decoration: none; font-weight: 750; }
+.policy-rate-empty { padding: 14px; color: #7a8da2; }
+.policy-rules-head { display: grid; gap: 2px; margin: 11px 0 7px; color: #365772; }
+.policy-rules-head small { color: #8797a8; font-size: calc(9px * var(--font-scale)); font-weight: 500; }
+.policy-rules-list { display: grid; gap: 6px; }
+.policy-rule-item { padding: 8px 9px; border-radius: 9px; background: #f8fbfd; }
+.policy-rule-item > div { display: flex; justify-content: space-between; gap: 8px; }
+.policy-rule-item strong { color: #385873; font-size: calc(10px * var(--font-scale)); }
+.policy-rule-item span { color: #8294a5; font-size: calc(9px * var(--font-scale)); text-transform: uppercase; }
+.policy-rule-item p { margin: 4px 0 0; color: #667c91; font-size: calc(10px * var(--font-scale)); line-height: 1.4; }
+@media (max-width: 1050px) {
+  .policy-inline-head { flex-direction: column; }
+  .policy-browser-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .policy-browser-controls { grid-template-columns: 1fr; }
+  .policy-rate-table-wrap { max-height: 520px; }
+}

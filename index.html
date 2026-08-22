@@ -111,6 +111,42 @@
         </div>
         <div id="costEvidenceGrid" class="cost-evidence-grid"></div>
         <div id="costEvidenceEmpty" class="cost-evidence-empty" hidden></div>
+
+        <section class="policy-comparison-inline" id="policyComparisonInline">
+          <div class="policy-inline-head">
+            <div>
+              <p class="section-kicker" data-i18n="policyKicker">MHLW POLICY × COST PRESSURE</p>
+              <h3 data-i18n="policyComparisonTitle">Ціновий тиск і загальносистемні перегляди MHLW</h3>
+              <p class="subtle" data-i18n="policyComparisonSubtitle">Gap Proxy порівнює загальний CPI вибраного регіону з національним орієнтиром MHLW за тим самим доступним періодом.</p>
+            </div>
+            <span class="policy-national-badge" data-i18n="nationalPolicy">Національний benchmark · однаковий для всієї Японії</span>
+          </div>
+          <div class="policy-metric-grid">
+            <article class="policy-metric">
+              <span data-i18n="cpiPressureMetric">Зміна загального CPI</span>
+              <strong id="policyCpiChange">—</strong>
+              <small id="policyCpiPeriod">—</small>
+            </article>
+            <article class="policy-metric">
+              <span data-i18n="reimbursementMetric">Загальносистемний орієнтир MHLW</span>
+              <strong id="policyReimbursementChange">—</strong>
+              <small id="policyReimbursementPeriod">—</small>
+              <p class="policy-metric-note" data-i18n="nationalBenchmarkHelp">Один для всієї Японії: це headline-перегляди системи, а не тариф конкретного міста чи послуги.</p>
+            </article>
+            <article class="policy-metric policy-gap">
+              <span data-i18n="gapProxyMetric">Орієнтовний розрив цінового тиску</span>
+              <em>Cost–Reimbursement Gap Proxy</em>
+              <strong id="policyGapValue">—</strong>
+              <small id="policyGapPeriod">—</small>
+              <details class="policy-metric-help">
+                <summary data-i18n="aboutGapProxy">Про цей показник</summary>
+                <p data-i18n="gapProxyHelp">Зміна загального CPI вибраного регіону мінус зміна національного орієнтира MHLW за той самий період. Окремі категорії CPI у Gap Proxy не використовуються. Це не дефіцит або збиток закладу.</p>
+                <p data-i18n="percentagePointHelp">в.п. = відсоткові пункти. Наприклад, 3,9% − 1,8% = 2,1 в.п.</p>
+              </details>
+            </article>
+          </div>
+          <div id="policyInterpretation" class="policy-interpretation"></div>
+        </section>
       </section>
     </section>
 
@@ -185,29 +221,32 @@
     <section class="card policy-analysis-card" id="policyAnalysisSection">
       <div class="policy-analysis-head">
         <div>
-          <p class="section-kicker" data-i18n="policyKicker">MHLW POLICY × COST PRESSURE</p>
-          <h2 data-i18n="policyTitle">Вартісний тиск і державна компенсація</h2>
-          <p class="subtle" data-i18n="policySubtitle">Порівнюємо CPI та загальносистемний індекс переглядів MHLW лише на спільному часовому проміжку.</p>
+          <p class="section-kicker" data-i18n="policyDetailsKicker">MHLW REIMBURSEMENT STRUCTURE</p>
+          <h2 data-i18n="policyDetailsTitle">Як влаштовані welfare-тарифи MHLW</h2>
+          <p class="subtle" data-i18n="policyDetailsSubtitle">Окремо від національного benchmark показуємо реальні чинні базові таблиці для employment-support services, ключові надбавки та зниження.</p>
         </div>
-        <span class="policy-national-badge" data-i18n="nationalPolicy">Національна політика · застосовується по всій Японії</span>
+        <span class="policy-national-badge" data-i18n="currentPolicy2026">Чинна структура · FY2026</span>
       </div>
-      <div class="policy-metric-grid">
-        <article class="policy-metric"><span data-i18n="cpiPressureMetric">Зміна CPI</span><strong id="policyCpiChange">—</strong><small id="policyCpiPeriod">—</small></article>
-        <article class="policy-metric"><span data-i18n="reimbursementMetric">Індекс переглядів компенсації</span><strong id="policyReimbursementChange">—</strong><small id="policyReimbursementPeriod">—</small></article>
-        <article class="policy-metric policy-gap"><span data-i18n="gapProxyMetric">Cost–Reimbursement Gap Proxy</span><strong id="policyGapValue">—</strong><small id="policyGapPeriod">—</small></article>
-      </div>
-      <div id="policyInterpretation" class="policy-interpretation"></div>
-      <div class="policy-detail-grid">
+      <div class="policy-detail-grid policy-browser-grid">
         <div>
           <h3 data-i18n="revisionHistoryTitle">Історія системних переглядів</h3>
+          <p class="subtle policy-detail-intro" data-i18n="revisionHistoryExplain">Headline-відсотки показують зміну системи в цілому. Вони не є гарантованою зміною доходу кожного provider.</p>
           <div id="policyRevisionTimeline" class="policy-revision-timeline"></div>
         </div>
-        <div>
-          <h3 data-i18n="serviceReferenceTitle">Приклад чинної структури</h3>
-          <div id="policyServiceReference" class="policy-service-reference"></div>
+        <div class="policy-service-browser">
+          <h3 data-i18n="serviceReferenceTitle">Чинна структура тарифів за послугою</h3>
+          <div class="policy-browser-controls">
+            <label><span data-i18n="serviceLabel">Послуга</span><select id="policyServiceSelect"></select></label>
+            <label><span data-i18n="feeCategoryLabel">Категорія тарифу</span><select id="policyFeeCategorySelect"></select></label>
+            <label><span data-i18n="capacityLabel">Місткість</span><select id="policyCapacitySelect"></select></label>
+          </div>
+          <div id="policyServiceMeta" class="policy-service-meta"></div>
+          <div id="policyRateTable" class="policy-rate-table-wrap"></div>
+          <div class="policy-rules-head"><strong data-i18n="keyRulesTitle">Ключові надбавки / зниження</strong><small data-i18n="keyRulesCaveat">Не повний billing-code catalog. Показані правила, важливі для пояснення структури.</small></div>
+          <div id="policyRulesList" class="policy-rules-list"></div>
         </div>
       </div>
-      <div class="policy-caveat"><span class="info-icon">i</span><span data-i18n="policyCaveat">Gap Proxy не є дефіцитом конкретного закладу. Реальний дохід залежить від виду послуги, staffing, utilization, add-ons, reductions та інших правил.</span></div>
+      <div class="policy-caveat"><span class="info-icon">i</span><span data-i18n="unitsCaveat">MHLW «units» не є єнами. Грошова сума залежить від офіційної вартості одиниці, територіальної категорії, типу послуги, add-ons/reductions та фактичного обсягу наданих послуг. JWR не підставляє вигадану регіональну конверсію.</span></div>
     </section>
 
     <section class="info-grid">
