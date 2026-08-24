@@ -1620,7 +1620,7 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
   .map-status-legend > span { flex: 1 1 46%; }
 }
 
-/* JWR 2.0 research-preview: final chart legend, policy comparison and compact analytics. */
+/* JWR 2.2 research-preview: final chart legend, policy comparison and compact analytics. */
 .chart-series-legend {
   margin: 10px 2px 4px;
   justify-content: center;
@@ -1746,7 +1746,7 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
   .policy-revision-item { grid-template-columns: auto 1fr auto; }
 }
 
-/* JWR 2.0 final-functional policy UX: benchmark near selected indicators,
+/* JWR 2.2 final-functional policy UX: benchmark near selected indicators,
    service-specific fee structure below the chart/map workspace. */
 .policy-comparison-inline {
   margin-top: 16px;
@@ -1850,4 +1850,523 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
 @media (max-width: 760px) {
   .policy-browser-controls { grid-template-columns: 1fr; }
   .policy-rate-table-wrap { max-height: 520px; }
+}
+
+/* --------------------------------------------------------------------------
+   JWR 2.2 desktop analytical workspace
+   Keep every control-dependent result in one compact desktop viewport.
+   Mobile/tablet deliberately retain the readable vertical flow.
+   -------------------------------------------------------------------------- */
+.analysis-dashboard-shell { min-width: 0; }
+
+@media (min-width: 1180px) {
+  .analysis-dashboard-shell {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  /* Five CPI cards remain visible but no longer consume a quarter of a screen. */
+  .analysis-dashboard-shell > .kpi-grid {
+    gap: 8px;
+    margin: 0;
+  }
+  .analysis-dashboard-shell .kpi-card {
+    min-height: 68px;
+    padding: 9px 10px 8px 48px;
+    border-radius: 13px;
+  }
+  .analysis-dashboard-shell .kpi-icon {
+    top: 13px;
+    left: 12px;
+    width: 30px;
+    height: 30px;
+  }
+  .analysis-dashboard-shell .kpi-icon svg { width: 18px; height: 18px; }
+  .analysis-dashboard-shell .kpi-label { font-size: calc(10px * var(--font-scale)); }
+  .analysis-dashboard-shell .kpi-main { gap: 6px; margin-top: 2px; }
+  .analysis-dashboard-shell .kpi-value { font-size: calc(20px * var(--font-scale)); }
+  .analysis-dashboard-shell .delta-chip { padding: 1px 6px; font-size: calc(9px * var(--font-scale)); }
+  .analysis-dashboard-shell .kpi-meta { display: none; }
+
+  /* Selector bar stays close to the chart/map if a short scroll is still needed. */
+  .analysis-dashboard-shell .analysis-context-card {
+    margin: 0;
+    padding: 10px 12px 11px;
+    border-radius: 14px;
+  }
+  .analysis-dashboard-shell .analysis-context-head {
+    position: sticky;
+    top: 6px;
+    z-index: 30;
+    grid-template-columns: minmax(250px,.72fr) minmax(680px,1.7fr);
+    gap: 14px;
+    align-items: end;
+    margin: -2px -2px 0;
+    padding: 4px 2px 7px;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(8px);
+  }
+  .analysis-dashboard-shell .analysis-context-head h2 { font-size: calc(16px * var(--font-scale)); }
+  .analysis-dashboard-shell .analysis-context-card .chart-controls {
+    grid-template-columns: minmax(260px,1.5fr) 92px 92px minmax(150px,190px);
+    gap: 7px;
+  }
+  .analysis-dashboard-shell .analysis-context-card .chart-controls select,
+  .analysis-dashboard-shell .scope-picker-button { min-height: 38px; padding-top: 6px; padding-bottom: 6px; }
+  .analysis-dashboard-shell .analysis-context-card .range-summary { display: none; }
+
+  /* Evidence + policy remain directly under the selectors but are compressed. */
+  .analysis-dashboard-shell .analysis-context-card .cost-evidence-inline {
+    margin: 6px 0 0;
+    padding: 8px 9px;
+  }
+  .analysis-dashboard-shell .cost-evidence-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+  .analysis-dashboard-shell .cost-evidence-inline .cost-evidence-head h3 {
+    margin: 0;
+    font-size: calc(12px * var(--font-scale));
+  }
+  .analysis-dashboard-shell .cost-evidence-head .subtle { display: none; }
+  .analysis-dashboard-shell .cost-evidence-inline .cost-evidence-grid {
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 6px;
+  }
+  .analysis-dashboard-shell .cost-evidence-inline .cost-evidence-card {
+    padding: 8px 9px;
+    border-radius: 10px;
+  }
+  .analysis-dashboard-shell .cost-evidence-values { margin: 4px 0; gap: 5px; }
+  .analysis-dashboard-shell .cost-evidence-values strong { font-size: calc(14px * var(--font-scale)); }
+  .analysis-dashboard-shell .cost-evidence-label,
+  .analysis-dashboard-shell .cost-evidence-meta,
+  .analysis-dashboard-shell .cost-evidence-selected,
+  .analysis-dashboard-shell .cost-evidence-linked { font-size: calc(9px * var(--font-scale)); }
+  .analysis-dashboard-shell .cost-evidence-info { display: none; }
+
+  .analysis-dashboard-shell .policy-comparison-inline {
+    margin-top: 7px;
+    padding-top: 7px;
+  }
+  .analysis-dashboard-shell .policy-inline-head {
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  .analysis-dashboard-shell .policy-inline-head .section-kicker,
+  .analysis-dashboard-shell .policy-inline-head .subtle { display: none; }
+  .analysis-dashboard-shell .policy-inline-head h3 {
+    margin: 0;
+    font-size: calc(12px * var(--font-scale));
+  }
+  .analysis-dashboard-shell .policy-national-badge {
+    padding: 3px 7px;
+    font-size: calc(9px * var(--font-scale));
+  }
+  .analysis-dashboard-shell .policy-metric-grid { gap: 6px; }
+  .analysis-dashboard-shell .policy-metric {
+    min-height: 72px;
+    gap: 1px;
+    padding: 7px 9px;
+    border-radius: 10px;
+  }
+  .analysis-dashboard-shell .policy-metric span { font-size: calc(9px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric strong { font-size: calc(20px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric small,
+  .analysis-dashboard-shell .policy-metric em,
+  .analysis-dashboard-shell .policy-metric-note { font-size: calc(8.5px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric-note { margin: 1px 0 0; line-height: 1.2; }
+  .analysis-dashboard-shell .policy-metric-help { margin-top: 1px; font-size: calc(8.5px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric-help p { display: none; }
+  .analysis-dashboard-shell .policy-interpretation {
+    margin: 5px 0 0;
+    padding: 5px 8px;
+    gap: 3px 8px;
+    font-size: calc(9px * var(--font-scale));
+  }
+
+  /* Chart + map are the visual core and intentionally receive most of the viewport. */
+  .analysis-dashboard-shell .workspace-grid {
+    grid-template-columns: minmax(0,1.04fr) minmax(0,1fr);
+    gap: 10px;
+    align-items: stretch;
+  }
+  .analysis-dashboard-shell .chart-card,
+  .analysis-dashboard-shell .map-card {
+    padding: 10px 12px;
+    border-radius: 14px;
+  }
+
+  /* Six summary tiles become one compact data ribbon. */
+  .analysis-dashboard-shell .period-summary-shell { margin: 0 0 4px; }
+  .analysis-dashboard-shell .period-summary-title {
+    margin: 0 0 3px;
+    font-size: calc(9px * var(--font-scale));
+  }
+  .analysis-dashboard-shell .chart-visual-card .period-summary-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0;
+    overflow: hidden;
+    border: 1px solid #e0ebf3;
+    border-radius: 9px;
+    background: #f8fcff;
+  }
+  .analysis-dashboard-shell .chart-visual-card .period-summary-item {
+    flex: 1 1 0;
+    min-height: 0;
+    padding: 4px 7px;
+    border: 0;
+    border-right: 1px solid #e6eef4;
+    border-radius: 0;
+    background: transparent;
+    gap: 0;
+  }
+  .analysis-dashboard-shell .chart-visual-card .period-summary-item:last-child { border-right: 0; }
+  .analysis-dashboard-shell .period-summary-item span,
+  .analysis-dashboard-shell .period-summary-item small { font-size: calc(7.5px * var(--font-scale)); line-height: 1.15; }
+  .analysis-dashboard-shell .period-summary-item strong { font-size: calc(12px * var(--font-scale)); line-height: 1.15; }
+  .analysis-dashboard-shell .period-summary-item small {
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+  .analysis-dashboard-shell .chart-wrap { height: 300px; }
+  .analysis-dashboard-shell .chart-series-legend { margin: 5px 2px 0; min-height: 16px; gap: 5px 11px; font-size: calc(9px * var(--font-scale)); }
+  .analysis-dashboard-shell .chart-note { display: none; }
+
+  .analysis-dashboard-shell .map-card .card-head { margin-bottom: 6px; align-items: center; }
+  .analysis-dashboard-shell .map-card .card-head h2 { font-size: calc(15px * var(--font-scale)); }
+  .analysis-dashboard-shell .map-card .card-head .subtle { display: none; }
+  .analysis-dashboard-shell .map-stage,
+  .analysis-dashboard-shell .leaflet-stage { height: 300px; }
+  .analysis-dashboard-shell .map-status-legend { margin: 4px 0 5px; gap: 5px 10px; font-size: calc(8px * var(--font-scale)) !important; }
+
+  /* Keep region status visible but move long provenance/description behind Details. */
+  .analysis-dashboard-shell .map-card .prefecture-panel {
+    display: grid;
+    grid-template-columns: auto minmax(100px,.65fr) minmax(0,1.5fr) auto;
+    align-items: center;
+    gap: 5px 10px;
+    margin-top: 3px;
+    padding: 7px 9px;
+    border-radius: 10px;
+  }
+  .analysis-dashboard-shell .prefecture-panel .panel-status { grid-column: 1; grid-row: 1; }
+  .analysis-dashboard-shell .prefecture-panel h3 { grid-column: 2; grid-row: 1; margin: 0; font-size: calc(12px * var(--font-scale)); }
+  .analysis-dashboard-shell .prefecture-panel > p,
+  .analysis-dashboard-shell .prefecture-panel .panel-metric,
+  .analysis-dashboard-shell .prefecture-panel .regional-scope-choices { display: none !important; }
+  .analysis-dashboard-shell .prefecture-panel .scope-details {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex;
+    gap: 7px 14px;
+    margin: 0;
+    min-width: 0;
+  }
+  .analysis-dashboard-shell .prefecture-panel .scope-details > div { min-width: 0; }
+  .analysis-dashboard-shell .prefecture-panel .scope-details span,
+  .analysis-dashboard-shell .prefecture-panel .scope-details strong { font-size: calc(8px * var(--font-scale)); }
+  .analysis-dashboard-shell .prefecture-panel .scope-details strong {
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .analysis-dashboard-shell .prefecture-panel .primary-button {
+    grid-column: 4;
+    grid-row: 1;
+    width: auto;
+    min-width: 90px;
+    margin: 0;
+    padding: 6px 9px;
+    font-size: calc(9px * var(--font-scale));
+  }
+}
+
+/* Compact laptop mode: still two columns, slightly shorter visuals. */
+@media (min-width: 1180px) and (max-height: 820px) {
+  .analysis-dashboard-shell .kpi-card { min-height: 60px; padding-top: 6px; padding-bottom: 5px; }
+  .analysis-dashboard-shell .kpi-icon { top: 10px; }
+  .analysis-dashboard-shell .analysis-context-card { padding-top: 7px; padding-bottom: 7px; }
+  .analysis-dashboard-shell .cost-evidence-inline { padding-top: 6px; padding-bottom: 6px; }
+  .analysis-dashboard-shell .policy-metric { min-height: 64px; padding-top: 5px; padding-bottom: 5px; }
+  .analysis-dashboard-shell .policy-interpretation { display: none; }
+  .analysis-dashboard-shell .chart-wrap,
+  .analysis-dashboard-shell .map-stage,
+  .analysis-dashboard-shell .leaflet-stage { height: 260px; }
+}
+
+/* Short desktop screens: reclaim vertical space from the static hero so the
+   selector-controlled analytical workspace remains visible as one unit. */
+@media (min-width: 1180px) and (max-height: 920px) {
+  .site-header { height: 54px; }
+  .hero {
+    min-height: 128px;
+    padding: 10px 0 14px;
+    gap: 22px;
+  }
+  .hero .section-kicker { margin-bottom: 6px; }
+  .hero h1 { margin-bottom: 8px; font-size: clamp(23px,2vw,31px); }
+  .hero-lede { font-size: calc(13px * var(--font-scale)); }
+  .aoi-message { min-height: 100px; padding: 10px 14px 10px 18px; border-radius: 18px; }
+  .aoi-copy p { font-size: calc(11px * var(--font-scale)); }
+  .aoi-copy strong { margin-top: 7px; font-size: calc(12px * var(--font-scale)); }
+  .aoi-mascot-slot { width: 96px; height: 88px; }
+  .aoi-placeholder { width: 68px; height: 68px; }
+}
+
+/* Sticky controls must be a direct child of the whole analytical shell, not of
+   the short evidence card, otherwise CSS sticky stops before the chart/map. */
+@media (min-width: 1180px) {
+  .analysis-dashboard-shell .analysis-control-card {
+    position: sticky;
+    top: 4px;
+    z-index: 45;
+    margin: 0;
+    padding: 8px 10px 9px;
+    background: rgba(255,255,255,.975);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(48,91,130,.08);
+  }
+  .analysis-dashboard-shell .analysis-control-card .analysis-context-head {
+    position: static;
+    top: auto;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+  }
+  .analysis-dashboard-shell .analysis-evidence-card {
+    margin: 0;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   JWR v2.2.2 UI stabilization
+   Regression-only pass: readability, stacking, scalable wrapping and KPI icons.
+   No research/model/data behavior is changed here.
+   -------------------------------------------------------------------------- */
+
+/* Dynamic UI must never clip essential content when the user increases text. */
+.analysis-dashboard-shell .kpi-card,
+.analysis-dashboard-shell .cost-evidence-card,
+.analysis-dashboard-shell .policy-metric,
+.analysis-dashboard-shell .period-summary-item,
+.analysis-dashboard-shell .prefecture-panel,
+.analysis-dashboard-shell .scope-details,
+.analysis-dashboard-shell .scope-details > div {
+  min-width: 0;
+}
+
+.analysis-dashboard-shell .kpi-label,
+.analysis-dashboard-shell .cost-evidence-label,
+.analysis-dashboard-shell .cost-evidence-meta,
+.analysis-dashboard-shell .cost-evidence-selected,
+.analysis-dashboard-shell .cost-evidence-linked,
+.analysis-dashboard-shell .policy-metric span,
+.analysis-dashboard-shell .policy-metric small,
+.analysis-dashboard-shell .policy-metric em,
+.analysis-dashboard-shell .policy-metric-note,
+.analysis-dashboard-shell .period-summary-item span,
+.analysis-dashboard-shell .period-summary-item small,
+.analysis-dashboard-shell .period-summary-item strong,
+.analysis-dashboard-shell .scope-details span,
+.analysis-dashboard-shell .scope-details strong,
+.analysis-dashboard-shell .policy-national-badge {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.analysis-dashboard-shell .kpi-main,
+.analysis-dashboard-shell .cost-evidence-values {
+  flex-wrap: wrap;
+}
+
+/* Scope picker belongs to the global interaction layer, above Leaflet's panes. */
+@media (min-width: 1180px) {
+  .analysis-dashboard-shell .analysis-control-card {
+    z-index: 5000;
+    overflow: visible;
+  }
+  .analysis-dashboard-shell .analysis-context-head,
+  .analysis-dashboard-shell .chart-controls,
+  .analysis-dashboard-shell .scope-select-label,
+  .analysis-dashboard-shell .scope-picker {
+    position: relative;
+    z-index: 5001;
+    overflow: visible;
+  }
+  .analysis-dashboard-shell .scope-picker-menu {
+    z-index: 6000;
+  }
+  .analysis-dashboard-shell .analysis-evidence-card,
+  .analysis-dashboard-shell .workspace-grid {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* "About this indicator" must be visible and genuinely expandable. */
+.policy-metric-help {
+  min-width: 0;
+}
+.policy-metric-help summary {
+  width: fit-content;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  list-style: none;
+  padding: 3px 7px;
+  border: 1px solid #cfe2f1;
+  border-radius: 8px;
+  background: #f7fbff;
+  color: #2f73a9;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.policy-metric-help summary::-webkit-details-marker { display: none; }
+.policy-metric-help summary::before {
+  content: "ⓘ";
+  flex: 0 0 auto;
+  color: #2f8bd8;
+  font-weight: 800;
+}
+.policy-metric-help[open] {
+  margin-top: 5px;
+  padding-top: 4px;
+}
+.policy-metric-help p {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1180px) {
+  /* Restore a readable typography floor instead of solving layout by 8–9 px text. */
+  .analysis-dashboard-shell .kpi-card {
+    min-height: 76px;
+    padding: 10px 11px 9px 62px;
+    overflow: visible;
+  }
+  .analysis-dashboard-shell .kpi-icon {
+    top: 13px;
+    left: 13px;
+    width: 38px;
+    height: 38px;
+    border-radius: 13px;
+  }
+  .analysis-dashboard-shell .kpi-icon svg { width: 24px; height: 24px; }
+  .analysis-dashboard-shell .kpi-label { font-size: calc(12px * var(--font-scale)) !important; line-height: 1.25; }
+  .analysis-dashboard-shell .kpi-main { gap: 7px; margin-top: 3px; }
+  .analysis-dashboard-shell .kpi-value { font-size: calc(23px * var(--font-scale)); line-height: 1.05; }
+  .analysis-dashboard-shell .delta-chip { padding: 2px 7px; font-size: calc(10px * var(--font-scale)); line-height: 1.25; }
+
+  .analysis-dashboard-shell .analysis-context-head h2 { font-size: calc(17px * var(--font-scale)); }
+  .analysis-dashboard-shell .chart-controls label { font-size: calc(11px * var(--font-scale)) !important; }
+  .analysis-dashboard-shell .analysis-context-card .chart-controls select,
+  .analysis-dashboard-shell .scope-picker-button { min-height: 40px; }
+
+  .analysis-dashboard-shell .cost-evidence-inline .cost-evidence-head h3 { font-size: calc(13px * var(--font-scale)); }
+  .analysis-dashboard-shell .cost-evidence-values strong { font-size: calc(16px * var(--font-scale)); }
+  .analysis-dashboard-shell .cost-evidence-label,
+  .analysis-dashboard-shell .cost-evidence-meta,
+  .analysis-dashboard-shell .cost-evidence-selected,
+  .analysis-dashboard-shell .cost-evidence-linked { font-size: calc(10.5px * var(--font-scale)); line-height: 1.35; }
+
+  .analysis-dashboard-shell .policy-inline-head h3 { font-size: calc(13px * var(--font-scale)); line-height: 1.3; }
+  .analysis-dashboard-shell .policy-national-badge { font-size: calc(10px * var(--font-scale)); line-height: 1.3; }
+  .analysis-dashboard-shell .policy-metric { min-height: 82px; gap: 2px; padding: 8px 10px; }
+  .analysis-dashboard-shell .policy-metric span { font-size: calc(10.5px * var(--font-scale)); line-height: 1.3; }
+  .analysis-dashboard-shell .policy-metric strong { font-size: calc(22px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric small,
+  .analysis-dashboard-shell .policy-metric em,
+  .analysis-dashboard-shell .policy-metric-note { font-size: calc(10px * var(--font-scale)); line-height: 1.35; }
+  .analysis-dashboard-shell .policy-metric-help { margin-top: 3px; font-size: calc(10px * var(--font-scale)); }
+  .analysis-dashboard-shell .policy-metric-help p { display: block; font-size: calc(10px * var(--font-scale)); line-height: 1.45; }
+  .analysis-dashboard-shell .policy-interpretation { font-size: calc(10px * var(--font-scale)); line-height: 1.35; }
+
+  /* Preserve the compact ribbon, but never hide text. */
+  .analysis-dashboard-shell .chart-visual-card .period-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    overflow: visible;
+  }
+  .analysis-dashboard-shell .chart-visual-card .period-summary-item {
+    min-height: 58px;
+    padding: 5px 7px;
+    align-content: start;
+  }
+  .analysis-dashboard-shell .period-summary-title { font-size: calc(10px * var(--font-scale)) !important; line-height: 1.3; }
+  .analysis-dashboard-shell .period-summary-item span,
+  .analysis-dashboard-shell .period-summary-item small {
+    font-size: calc(9.5px * var(--font-scale)) !important;
+    line-height: 1.25;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: normal !important;
+  }
+  .analysis-dashboard-shell .period-summary-item strong {
+    font-size: calc(13.5px * var(--font-scale));
+    line-height: 1.2;
+    white-space: normal;
+  }
+  .analysis-dashboard-shell .chart-series-legend { font-size: calc(10px * var(--font-scale)); }
+
+  .analysis-dashboard-shell .map-card .card-head h2 { font-size: calc(16px * var(--font-scale)); }
+  .analysis-dashboard-shell .map-status-legend { font-size: calc(9.5px * var(--font-scale)) !important; line-height: 1.3; }
+  .analysis-dashboard-shell .prefecture-panel h3 { font-size: calc(13px * var(--font-scale)); }
+  .analysis-dashboard-shell .prefecture-panel .scope-details {
+    flex-wrap: wrap;
+    row-gap: 5px;
+  }
+  .analysis-dashboard-shell .prefecture-panel .scope-details span,
+  .analysis-dashboard-shell .prefecture-panel .scope-details strong { font-size: calc(9.5px * var(--font-scale)) !important; line-height: 1.3; }
+  .analysis-dashboard-shell .prefecture-panel .scope-details strong {
+    max-width: none;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+  }
+  .analysis-dashboard-shell .prefecture-panel .primary-button {
+    min-width: 96px;
+    font-size: calc(10px * var(--font-scale)) !important;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  /* Reclaim a little visual height instead of shrinking text. */
+  .analysis-dashboard-shell .chart-wrap,
+  .analysis-dashboard-shell .map-stage,
+  .analysis-dashboard-shell .leaflet-stage { height: 285px; }
+}
+
+/* On short desktops keep type readable; save height in artwork/margins instead. */
+@media (min-width: 1180px) and (max-height: 920px) {
+  .hero-lede { font-size: calc(14px * var(--font-scale)); }
+  .aoi-copy p { font-size: calc(12px * var(--font-scale)); }
+  .aoi-copy strong { font-size: calc(13px * var(--font-scale)); }
+}
+
+@media (min-width: 1180px) and (max-height: 820px) {
+  .analysis-dashboard-shell .kpi-card { min-height: 70px; }
+  .analysis-dashboard-shell .policy-metric { min-height: 76px; }
+  .analysis-dashboard-shell .chart-wrap,
+  .analysis-dashboard-shell .map-stage,
+  .analysis-dashboard-shell .leaflet-stage { height: 250px; }
+}
+
+/* At large accessibility scaling, allow summary cells to grow rather than clip. */
+@media (min-width: 1180px) {
+  html[data-font-scale="3"] .analysis-dashboard-shell .chart-visual-card .period-summary-grid,
+  html[data-font-scale="4"] .analysis-dashboard-shell .chart-visual-card .period-summary-grid {
+    grid-template-columns: repeat(3, minmax(0,1fr));
+  }
 }

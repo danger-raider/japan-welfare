@@ -1,5 +1,5 @@
 (() => {
-  const BUILD_VERSION = "2.0.0";
+  const BUILD_VERSION = "2.2.2";
   let lang = localStorage.getItem("jwr-language") || "ja";
   const apply = value => {
     lang = value;

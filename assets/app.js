@@ -1,5 +1,5 @@
 /*
- * Japan Welfare Research public UI v2.0.0.
+ * Japan Welfare Research public UI v2.2.2.
  *
  * Publication rules:
  * - observations are loaded lazily from Dataset x Region shards;
@@ -12,7 +12,7 @@
  */
 
 const DATASET = "cpi";
-const BUILD_VERSION = "2.0.0";
+const BUILD_VERSION = "2.2.2";
 
 const COLORS = {
   "cpi-total": "#2f8bd8",
@@ -131,15 +131,15 @@ const I18N = {
 
 Object.assign(I18N.ja,{
   policyKicker:"MHLW POLICY × COST PRESSURE",policyComparisonTitle:"価格圧力と厚労省の全体改定",policyComparisonSubtitle:"Gap Proxy は選択地域の総合CPIだけを、同じ利用可能期間の厚労省全国ベンチマークと比較します。個別CPI分類を報酬と直接対応させません。",nationalPolicy:"全国ベンチマーク · 地域によらず共通",cpiPressureMetric:"総合CPIの変化",reimbursementMetric:"厚労省 全体改定ベンチマーク",gapProxyMetric:"価格圧力ギャップ（参考）",aboutGapProxy:"この指標について",gapProxyHelp:"選択地域の総合CPIの変化率から、同期間の厚労省全国ベンチマークの変化率を差し引きます。個別の食料・住居などのCPI分類は Gap Proxy に使いません。プラスは総合的な価格圧力の伸びが速かったことを示します。事業所の赤字・損失ではありません。",percentagePointHelp:"pt = パーセントポイント。例: 3.9% − 1.8% = 2.1 pt。",nationalBenchmarkHelp:"日本全国で共通です。制度全体の公表改定率であり、都市別・サービス別の支払単価ではありません。",
-  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"障害福祉サービスの報酬構造",policyDetailsSubtitle:"全国ベンチマークとは別に、就労系4サービスの現行基本報酬表と主要な加算・減算を表示します。",currentPolicy2026:"現行構造 · FY2026",revisionHistoryTitle:"全体改定率の履歴",revisionHistoryExplain:"全体改定率は制度全体の変化を示す見出し値です。個別事業所の収入増減を保証するものではありません。",serviceReferenceTitle:"サービス別の現行基本報酬",serviceLabel:"サービス",feeCategoryLabel:"報酬区分",capacityLabel:"定員",keyRulesTitle:"主な加算・減算",keyRulesCaveat:"請求サービスコードの全件一覧ではなく、構造理解に重要な規則を掲載しています。",unitsCaveat:"厚労省の「単位」は円ではありません。実際の金額は地域区分・サービス別の1単位単価、加算・減算、実際の提供量などで決まります。JWRは未検証の地域換算を代入しません。",conditionLabel:"条件",unitsLabel:"単位数",sourceLabelShort:"公式出典",allFeeCategories:"すべて",policyNoData:"報酬制度データはまだインポートされていません。",policyCommonPeriod:"共通比較期間",policyPriceFaster:"選択した価格指標の伸びが、厚労省の全国ベンチマークを上回っています。",policyReimbursementFaster:"厚労省の全国ベンチマークの伸びが、選択した価格指標を上回っています。",policyNear:"選択期間では両者の変化率は近い水準です。",referenceIndexNote:"全国ベンチマークは厚労省公表の全体改定率を累積した分析用参照指数で、個別サービスの支払単価ではありません。",noServiceRates:"このサービスの現行参照表はインポートされていません。",visitCount:"閲覧数"
+  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"障害福祉サービスの報酬構造",policyDetailsSubtitle:"全国ベンチマークとは別に、就労系4サービスの現行基本報酬表と主要な加算・減算を表示します。",currentPolicy2026:"現行構造 · FY2026",revisionHistoryTitle:"全体改定率の履歴",revisionHistoryExplain:"全体改定率は制度全体の変化を示す見出し値です。個別事業所の収入増減を保証するものではありません。",serviceReferenceTitle:"サービス別の現行基本報酬",serviceLabel:"サービス",feeCategoryLabel:"報酬区分",capacityLabel:"定員",keyRulesTitle:"主な加算・減算",keyRulesCaveat:"請求サービスコードの全件一覧ではなく、構造理解に重要な規則を掲載しています。",unitsCaveat:"厚労省の「単位」は円ではありません。実際の金額は地域区分・サービス別の1単位単価、加算・減算、実際の提供量などで決まります。JWRは未検証の地域換算を代入しません。",conditionLabel:"条件",unitsLabel:"単位数",sourceLabelShort:"公式出典",allFeeCategories:"すべて",policyNoData:"報酬制度データはまだインポートされていません。",policyCommonPeriod:"共通比較期間",policyPriceFaster:"選択した価格指標の伸びが、厚労省の全国ベンチマークを上回っています。",policyReimbursementFaster:"厚労省の全国ベンチマークの伸びが、選択した価格指標を上回っています。",policyNear:"選択期間では両者の変化率は近い水準です。",referenceIndexNote:"全国ベンチマークは厚労省公表の全体改定率を累積した分析用参照指数で、個別サービスの支払単価ではありません。",noServiceRates:"このサービスの現行参照表はインポートされていません。",visitCount:"閲覧数",visitCount30d:"過去30日の訪問",analyticsSynced:"最終同期"
 });
 Object.assign(I18N.en,{
   policyKicker:"MHLW POLICY × COST PRESSURE",policyComparisonTitle:"Price pressure vs MHLW system-wide revisions",policyComparisonSubtitle:"The Gap Proxy compares only General CPI for the selected region with the national MHLW benchmark over the same available period. Individual CPI categories are not treated as reimbursement categories.",nationalPolicy:"National benchmark · same across Japan",cpiPressureMetric:"General CPI change",reimbursementMetric:"MHLW system-wide revision benchmark",gapProxyMetric:"Indicative price-pressure gap",aboutGapProxy:"About this indicator",gapProxyHelp:"General CPI percentage change for the selected region minus the national MHLW benchmark change over the same period. Food, housing and other CPI categories are not used in the Gap Proxy. A positive value means broad price pressure rose faster. It is not a provider deficit or loss.",percentagePointHelp:"pp = percentage points. Example: 3.9% − 1.8% = 2.1 pp.",nationalBenchmarkHelp:"The same across Japan: these are published system-wide headline revisions, not a city-specific or service-specific payable tariff.",
-  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"How MHLW welfare reimbursement is structured",policyDetailsSubtitle:"Separate from the national benchmark, JWR shows current base-fee tables for four employment-support services plus selected important add-ons and reductions.",currentPolicy2026:"Current structure · FY2026",revisionHistoryTitle:"System-wide revision history",revisionHistoryExplain:"Headline revision percentages describe the system as a whole. They do not guarantee the same revenue change for every provider.",serviceReferenceTitle:"Current base-fee structure by service",serviceLabel:"Service",feeCategoryLabel:"Fee category",capacityLabel:"Capacity",keyRulesTitle:"Key add-ons / reductions",keyRulesCaveat:"This is not the complete billing-code catalogue. It shows rules useful for understanding the structure.",unitsCaveat:"MHLW “units” are not yen. Actual payment depends on the official regional/service unit price, add-ons, reductions and actual service volume. JWR does not invent an unverified regional conversion.",conditionLabel:"Condition",unitsLabel:"Units",sourceLabelShort:"Official source",allFeeCategories:"All",policyNoData:"Reimbursement policy data have not been imported yet.",policyCommonPeriod:"Common comparison period",policyPriceFaster:"The selected price indicator rose faster than the national MHLW benchmark.",policyReimbursementFaster:"The national MHLW benchmark rose faster than the selected price indicator.",policyNear:"The two reference changes are close over the selected period.",referenceIndexNote:"The national benchmark is an analytical index compounded from MHLW headline system-wide revision rates, not a service-specific payable tariff.",noServiceRates:"No current reference table is imported for this service.",visitCount:"Views"
+  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"How MHLW welfare reimbursement is structured",policyDetailsSubtitle:"Separate from the national benchmark, JWR shows current base-fee tables for four employment-support services plus selected important add-ons and reductions.",currentPolicy2026:"Current structure · FY2026",revisionHistoryTitle:"System-wide revision history",revisionHistoryExplain:"Headline revision percentages describe the system as a whole. They do not guarantee the same revenue change for every provider.",serviceReferenceTitle:"Current base-fee structure by service",serviceLabel:"Service",feeCategoryLabel:"Fee category",capacityLabel:"Capacity",keyRulesTitle:"Key add-ons / reductions",keyRulesCaveat:"This is not the complete billing-code catalogue. It shows rules useful for understanding the structure.",unitsCaveat:"MHLW “units” are not yen. Actual payment depends on the official regional/service unit price, add-ons, reductions and actual service volume. JWR does not invent an unverified regional conversion.",conditionLabel:"Condition",unitsLabel:"Units",sourceLabelShort:"Official source",allFeeCategories:"All",policyNoData:"Reimbursement policy data have not been imported yet.",policyCommonPeriod:"Common comparison period",policyPriceFaster:"The selected price indicator rose faster than the national MHLW benchmark.",policyReimbursementFaster:"The national MHLW benchmark rose faster than the selected price indicator.",policyNear:"The two reference changes are close over the selected period.",referenceIndexNote:"The national benchmark is an analytical index compounded from MHLW headline system-wide revision rates, not a service-specific payable tariff.",noServiceRates:"No current reference table is imported for this service.",visitCount:"Views",visitCount30d:"Visits · 30 days",analyticsSynced:"Last synced"
 });
 Object.assign(I18N.uk,{
   policyKicker:"MHLW POLICY × COST PRESSURE",policyComparisonTitle:"Ціновий тиск і загальносистемні перегляди MHLW",policyComparisonSubtitle:"Gap Proxy порівнює лише загальний CPI вибраного регіону з національним орієнтиром MHLW на тому самому доступному проміжку. Окремі категорії CPI не трактуються як категорії reimbursement.",nationalPolicy:"Національний benchmark · однаковий для всієї Японії",cpiPressureMetric:"Зміна загального CPI",reimbursementMetric:"Загальносистемний орієнтир MHLW",gapProxyMetric:"Орієнтовний розрив цінового тиску",aboutGapProxy:"Про цей показник",gapProxyHelp:"Зміна загального CPI вибраного регіону мінус зміна національного орієнтира MHLW за той самий період. Food, Housing та інші окремі категорії CPI у Gap Proxy не використовуються. Додатне значення означає, що загальний ціновий тиск зростав швидше. Це не дефіцит або збиток закладу.",percentagePointHelp:"в.п. = відсоткові пункти. Наприклад, 3,9% − 1,8% = 2,1 в.п.",nationalBenchmarkHelp:"Один для всієї Японії: це опубліковані headline-перегляди системи, а не тариф конкретного міста чи конкретної послуги.",
-  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"Як влаштовані welfare-тарифи MHLW",policyDetailsSubtitle:"Окремо від національного benchmark показуємо чинні базові таблиці для чотирьох employment-support services, а також ключові надбавки та зниження.",currentPolicy2026:"Чинна структура · FY2026",revisionHistoryTitle:"Історія системних переглядів",revisionHistoryExplain:"Headline-відсотки описують зміну системи в цілому. Вони не гарантують однакову зміну доходу кожного provider.",serviceReferenceTitle:"Чинна структура тарифів за послугою",serviceLabel:"Послуга",feeCategoryLabel:"Категорія тарифу",capacityLabel:"Місткість",keyRulesTitle:"Ключові надбавки / зниження",keyRulesCaveat:"Це не повний billing-code catalog. Показані правила, важливі для розуміння структури.",unitsCaveat:"MHLW «units» не є єнами. Фактична сума залежить від офіційної регіональної/сервісної вартості одиниці, add-ons, reductions та реального обсягу послуг. JWR не підставляє неперевірену регіональну конверсію.",conditionLabel:"Умова",unitsLabel:"Одиниці",sourceLabelShort:"Офіційне джерело",allFeeCategories:"Усі",policyNoData:"Дані про reimbursement policy ще не імпортовано.",policyCommonPeriod:"Спільний період порівняння",policyPriceFaster:"Вибраний ціновий показник зростав швидше за національний орієнтир MHLW.",policyReimbursementFaster:"Національний орієнтир MHLW зростав швидше за вибраний ціновий показник.",policyNear:"На вибраному проміжку темпи зміни двох довідкових показників близькі.",referenceIndexNote:"Національний benchmark є аналітичним індексом, складеним з опублікованих MHLW загальносистемних ставок перегляду. Це не тариф конкретної послуги.",noServiceRates:"Для цієї послуги чинну довідкову таблицю не імпортовано.",visitCount:"Переглядів"
+  policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"Як влаштовані welfare-тарифи MHLW",policyDetailsSubtitle:"Окремо від національного benchmark показуємо чинні базові таблиці для чотирьох employment-support services, а також ключові надбавки та зниження.",currentPolicy2026:"Чинна структура · FY2026",revisionHistoryTitle:"Історія системних переглядів",revisionHistoryExplain:"Headline-відсотки описують зміну системи в цілому. Вони не гарантують однакову зміну доходу кожного provider.",serviceReferenceTitle:"Чинна структура тарифів за послугою",serviceLabel:"Послуга",feeCategoryLabel:"Категорія тарифу",capacityLabel:"Місткість",keyRulesTitle:"Ключові надбавки / зниження",keyRulesCaveat:"Це не повний billing-code catalog. Показані правила, важливі для розуміння структури.",unitsCaveat:"MHLW «units» не є єнами. Фактична сума залежить від офіційної регіональної/сервісної вартості одиниці, add-ons, reductions та реального обсягу послуг. JWR не підставляє неперевірену регіональну конверсію.",conditionLabel:"Умова",unitsLabel:"Одиниці",sourceLabelShort:"Офіційне джерело",allFeeCategories:"Усі",policyNoData:"Дані про reimbursement policy ще не імпортовано.",policyCommonPeriod:"Спільний період порівняння",policyPriceFaster:"Вибраний ціновий показник зростав швидше за національний орієнтир MHLW.",policyReimbursementFaster:"Національний орієнтир MHLW зростав швидше за вибраний ціновий показник.",policyNear:"На вибраному проміжку темпи зміни двох довідкових показників близькі.",referenceIndexNote:"Національний benchmark є аналітичним індексом, складеним з опублікованих MHLW загальносистемних ставок перегляду. Це не тариф конкретної послуги.",noServiceRates:"Для цієї послуги чинну довідкову таблицю не імпортовано.",visitCount:"Переглядів",visitCount30d:"Відвідування · 30 днів",analyticsSynced:"Остання синхронізація"
 });
 
 let language = localStorage.getItem("jwr-language") || "ja";
@@ -886,14 +886,34 @@ async function renderPolicyAnalysis(){
 
 async function initAnalytics(){
   const counter=$("visitCounter");
-  if(!analyticsConfig?.enabled||!analyticsConfig.endpoint){if(counter)counter.hidden=true;return;}
-  const endpoint=String(analyticsConfig.endpoint).replace(/\/$/,'');
-  try{
-    const response=await fetch(`${endpoint}/api/visit`,{method:'POST',headers:{'Content-Type':'application/json'}});
-    if(!response.ok)throw new Error(`analytics HTTP ${response.status}`);
-    const payload=await response.json();
-    if(counter&&Number.isFinite(Number(payload.total_views))){counter.textContent=`${tr('visitCount')}: ${Number(payload.total_views).toLocaleString()}`;counter.hidden=false;}
-  }catch(error){console.warn('[RAH::AOI] analytics unavailable',error);if(counter)counter.hidden=true;}
+  if(!counter){return;}
+  if(!analyticsConfig?.enabled){counter.hidden=true;return;}
+
+  const provider=String(analyticsConfig.provider||'jwr-worker');
+  // Cloudflare GraphQL mode is intentionally server-side only. The local Admin
+  // writes a non-secret cached aggregate into public/data/analytics.json after sync.
+  // The browser never receives the Cloudflare API token and sends no tracking event.
+  if(provider==='cloudflare-graphql'){
+    const cached=analyticsConfig.cached_summary||null;
+    const visits=Number(cached?.visits_30d);
+    if(Number.isFinite(visits)){
+      counter.textContent=`${tr('visitCount30d')}: ${visits.toLocaleString()}`;
+      if(cached?.synced_at)counter.title=`${tr('analyticsSynced')}: ${String(cached.synced_at)}`;
+      counter.hidden=false;
+    }else{counter.hidden=true;}
+    return;
+  }
+
+  if(provider==='jwr-worker'&&analyticsConfig.endpoint){
+    const endpoint=String(analyticsConfig.endpoint).replace(/\/$/,'');
+    try{
+      const response=await fetch(`${endpoint}/api/visit`,{method:'POST',headers:{'Content-Type':'application/json'}});
+      if(!response.ok)throw new Error(`analytics HTTP ${response.status}`);
+      const payload=await response.json();
+      if(Number.isFinite(Number(payload.total_views))){counter.textContent=`${tr('visitCount')}: ${Number(payload.total_views).toLocaleString()}`;counter.hidden=false;return;}
+    }catch(error){console.warn('[RAH::AOI] analytics unavailable',error);}
+  }
+  counter.hidden=true;
 }
 
 async function setSelectedScope(code,focusMap=false){
@@ -918,7 +938,7 @@ function updateFooterVersion(){
 
 const FONT_SCALES=[0.90,1.00,1.125,1.25,1.40];
 let fontScaleIndex=Number(localStorage.getItem("jwr-font-scale-index")??1);if(!Number.isInteger(fontScaleIndex)||fontScaleIndex<0||fontScaleIndex>=FONT_SCALES.length)fontScaleIndex=1;
-function applyFontScale(){document.documentElement.style.setProperty("--font-scale",FONT_SCALES[fontScaleIndex]);$("fontDecrease").disabled=fontScaleIndex===0;$("fontIncrease").disabled=fontScaleIndex===FONT_SCALES.length-1;$("fontReset").classList.toggle("active",fontScaleIndex===1);localStorage.setItem("jwr-font-scale-index",String(fontScaleIndex));}
+function applyFontScale(){const scale=FONT_SCALES[fontScaleIndex];document.documentElement.style.setProperty("--font-scale",scale);document.documentElement.dataset.fontScale=String(fontScaleIndex);$("fontDecrease").disabled=fontScaleIndex===0;$("fontIncrease").disabled=fontScaleIndex===FONT_SCALES.length-1;$("fontReset").classList.toggle("active",fontScaleIndex===1);localStorage.setItem("jwr-font-scale-index",String(fontScaleIndex));if(chart){const tickSize=Math.round(12*scale);chart.options.scales.x.ticks.font={size:tickSize};chart.options.scales.y.ticks.font={size:tickSize};chart.options.plugins.tooltip.bodyFont={size:Math.round(12*scale)};chart.options.plugins.tooltip.titleFont={size:Math.round(13*scale)};chart.update("none");}}
 
 async function boot(){
   $("fontDecrease").addEventListener("click",()=>{if(fontScaleIndex>0)fontScaleIndex--;applyFontScale();});$("fontIncrease").addEventListener("click",()=>{if(fontScaleIndex<FONT_SCALES.length-1)fontScaleIndex++;applyFontScale();});$("fontReset").addEventListener("click",()=>{fontScaleIndex=1;applyFontScale();});applyFontScale();

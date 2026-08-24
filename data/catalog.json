@@ -15,7 +15,7 @@
       2020
     ],
     "series_file": "series/cpi/JP.json",
-    "series_sha256": "7156607a3966b93103818ebb111cfabc7a2726e6a9b7a31eb634296b93d1dc5b",
+    "series_sha256": "f454f8d8d2cb641d21c0994aae2d05ba53850f8a2a17c2edf9d0f1ceef0b2468",
     "series_bytes": 257053
   },
   {
@@ -34,7 +34,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-01.json",
-    "series_sha256": "8bcefedebc3711561c4245405944b7bc9bbdbd11c805203d662e0f6e7daf8a5c",
+    "series_sha256": "35d0cbc4f2794a6a0921e8d5a3ff846e5081fbe96f0000d13062cfe3d8f5a013",
     "series_bytes": 2312409
   },
   {
@@ -697,7 +697,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-01-01100.json",
-    "series_sha256": "9159170cca64c2d12b02dbd273fd73a22bafa211100aeec6e510ee42a2f6832d",
+    "series_sha256": "5f8c12d4068734d902ecfb7ced089b2b3ff07dbee0a55171183406015bd4b143",
     "series_bytes": 2332793
   },
   {
@@ -716,7 +716,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-02-02201.json",
-    "series_sha256": "e24c0c4c42d4cb102a6ba19408fb4da55abe81619c9b9a5ca949e71fe880e032",
+    "series_sha256": "94c36d74cda793d59eca1eb72fa60ea5d227fbdc8c93650e5e6f91e278ff02b8",
     "series_bytes": 2329608
   },
   {
@@ -735,7 +735,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-03-03201.json",
-    "series_sha256": "ad3f263f01164befeb2b09f2eba826cde8c15fd601bc12e7f0e36e8530bfdbab",
+    "series_sha256": "ddd867b5372df7be4a4eec369935ab33afa0514a341a8d8d06a58c3e598ffb4e",
     "series_bytes": 2326097
   },
   {
@@ -754,7 +754,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-04-04100.json",
-    "series_sha256": "7dbd2ed019855b3e7814af93d1a8462eafc1787966b604295289e63b32e5f373",
+    "series_sha256": "852599e2451b56d0e7afc41765d7be3e2ff81434fa57382c0c20bf1a1a9cf2c5",
     "series_bytes": 2329550
   },
   {
@@ -773,7 +773,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-05-05201.json",
-    "series_sha256": "64505a915805ec1f8f4199941f9ad867f47b5d28f7db589eee852a271d3eea88",
+    "series_sha256": "62b0c543b48878172759f125bb6101fb1e493fc95bb9bc18e896cb9e5786d782",
     "series_bytes": 2329500
   },
   {
@@ -792,7 +792,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-06-06201.json",
-    "series_sha256": "ee22009fc8e1c51b9da7ecae3c9c30c6742551bb86c04a6561fcfe4df1d12985",
+    "series_sha256": "c0f05d8abddfe1aed0e7232f877cc96a6bb46a1d2c8c6d212d3e7e9fcf1d9f72",
     "series_bytes": 2329502
   },
   {
@@ -811,7 +811,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-07-07201.json",
-    "series_sha256": "8cd71f6f7e32befd1d0458e24750a1461aa753a0d6260488f760b8e2bf603163",
+    "series_sha256": "b356dd53c3898243794a8e9df4bf7ca8834d95a32a3c4cb56852ca9910cd6572",
     "series_bytes": 2329232
   },
   {
@@ -830,7 +830,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-08-08201.json",
-    "series_sha256": "2d6d1c22305cd5ef6bed794ccd094d8987eb1b28b200fb3292839571807622c5",
+    "series_sha256": "5aeefb4237bddc59c3bb96578d4d6be062003fb61429790a55e1c69feadece48",
     "series_bytes": 2326124
   },
   {
@@ -849,7 +849,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-09-09201.json",
-    "series_sha256": "56edbcd7e0fc9a5f0fe71d5adfa8c4fb60f11b0003e00b088aaffb7d126f62a8",
+    "series_sha256": "c9c0697c8a9a13410cb581eb71ab4716d8bcd993836d9bde1779054208445154",
     "series_bytes": 2339837
   },
   {
@@ -868,7 +868,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-10-10201.json",
-    "series_sha256": "57d182cd70ca0cbeaf191e9d0d24263eea9e0229c2dd913a293e6bafa85df065",
+    "series_sha256": "2d442dc9eaf8db164185101da67b9c34931a7cc5dfe37624a33c38137ad0f3a7",
     "series_bytes": 2329411
   },
   {
@@ -887,7 +887,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-11-11100.json",
-    "series_sha256": "1c9937d91da7d014246451b1d1ae698a4a539066556338779d5e29d37b60a008",
+    "series_sha256": "b22498cc1f8402b71a386d408ec76f5c823aa2edb73f4dd9868ba43050544c73",
     "series_bytes": 2349607
   },
   {
@@ -906,7 +906,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-12-12100.json",
-    "series_sha256": "6e54e02692404279a4cd89714e5fad49a7ee5a7a90f4d40d504995acf0d87524",
+    "series_sha256": "97655b02b2c45e802ae8c473fa92aea70ac40399b6e4bf3fef926bc088e2ee7a",
     "series_bytes": 2329441
   },
   {
@@ -925,7 +925,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-13-13100.json",
-    "series_sha256": "233b0bc8fcce551fc9414da597dc30f2e15cd84d92ca36513ef854e383cedc42",
+    "series_sha256": "9c330e8c3184a8bd3c2d3f618f59cb1cf0cf24bf3fac3b36173abf18253c21cb",
     "series_bytes": 2346633
   },
   {
@@ -944,7 +944,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-14-14100.json",
-    "series_sha256": "57078fd328f20563900ecbc70fb5c86380b3400909fc273c8d6eb336e4f82812",
+    "series_sha256": "1226cb6ba31cfe0db7f3e8ac2a420b0ef51e85ba53eaaaeadc17974f26218cb2",
     "series_bytes": 2326308
   },
   {
@@ -963,7 +963,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-15-15100.json",
-    "series_sha256": "88fb5ecd09104cb9e93e0fe4d5430f56f284a63d5b06090d69d8048e21098e81",
+    "series_sha256": "88ac1bd4c3467603b346eab8cb20433f758ad2d4bdfa56f795ac654316aaa7ee",
     "series_bytes": 2329518
   },
   {
@@ -982,7 +982,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-16-16201.json",
-    "series_sha256": "7273f627c7ce9547a31992f00117124c3d4c772fc7942514d4f10a0aa17e09bd",
+    "series_sha256": "66f4a53b4d459911e6fe4c1190275c68aa29fec1d1e9ce976a694944b625f278",
     "series_bytes": 2329642
   },
   {
@@ -1001,7 +1001,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-17-17201.json",
-    "series_sha256": "2bf99a7a3e0c17fa7aa6215154a853ffa5e16a88066a2b62c32b723ca04af615",
+    "series_sha256": "c8779ffedf4d2da933f408809c2137e1ae8edcc46d83e0e8e3cce094b95955b5",
     "series_bytes": 2329454
   },
   {
@@ -1020,7 +1020,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-18-18201.json",
-    "series_sha256": "35e6525b47d4768f594ad91ad7b7962cfd7454384de34d7c4b4d94ef9798373d",
+    "series_sha256": "2fa36b5d5ea85e7f2f611851cb6ae1134028c17cd22651902ce48926d9d18d73",
     "series_bytes": 2329902
   },
   {
@@ -1039,7 +1039,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-19-19201.json",
-    "series_sha256": "48b623f769fcec544e7fdf6e9f65e6e922c430de905642a39705d45aa681d15b",
+    "series_sha256": "3654a3fdae489e08529ac3dcb620dde506189bacd00ed51eeb47aa9ef36d4ba2",
     "series_bytes": 2329593
   },
   {
@@ -1058,7 +1058,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-20-20201.json",
-    "series_sha256": "deee4a005ecda5e34c777bff2582e0644960bcd6111e9c87bfb7df684aa4d3c4",
+    "series_sha256": "f93318dfe6b73fa7eae67300f4279288998cf46eb8ede59cb560c7131c0ce443",
     "series_bytes": 2329339
   },
   {
@@ -1077,7 +1077,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-21-21201.json",
-    "series_sha256": "65dbb3461daf6be380caee953d0a227b0191ef51d80e70fe8e624fb52a975afb",
+    "series_sha256": "70462826037da60cb098d52a1953e26f1eab4bf0190e686b08ab12b8ba3bcd17",
     "series_bytes": 2329357
   },
   {
@@ -1096,7 +1096,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-22-22100.json",
-    "series_sha256": "5db7898c959df1b08423fe9916410acf397ee6834bdb58b65b691b066bc67219",
+    "series_sha256": "edaf81539bdf188037daa9111181562b08742a4ea3bf7f8036ee619576a80f98",
     "series_bytes": 2329733
   },
   {
@@ -1115,7 +1115,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-23-23100.json",
-    "series_sha256": "0c8ecf1f4eb844bfb8913785298d384091335877cc4c66a31e606a6c2ceef220",
+    "series_sha256": "7e3dea78d9438996f7c514a8e1568bd4c2a1d648f2d51212799e22a5f41e728c",
     "series_bytes": 2339673
   },
   {
@@ -1134,7 +1134,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-24-24201.json",
-    "series_sha256": "5484c0b2d41a467b6d75ee0f78c0926c8431151b1cb6012a6bfb92053dd5056c",
+    "series_sha256": "928db2ba77806c1810c1f0827c6fafe52d7724e6fac49f0d4336e793b3125dd2",
     "series_bytes": 2319311
   },
   {
@@ -1153,7 +1153,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-25-25201.json",
-    "series_sha256": "db39277babad1e2dfe3cdf1e9fd56563de1074942e25fa84cf4847adbeaeb395",
+    "series_sha256": "b441376a629b6a5fbd99613f469fa75431e2150eb583fb4bba57ed4751468c0d",
     "series_bytes": 2329234
   },
   {
@@ -1172,7 +1172,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-26-26100.json",
-    "series_sha256": "74bbdffc40a9d5ef37ab8f893919bd3487b0f636674abff5331038822bf6b185",
+    "series_sha256": "642d86defaf68853e961d7065150fabf2333bdc6a177465c59308870f4b58c1e",
     "series_bytes": 2329457
   },
   {
@@ -1191,7 +1191,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-27-27100.json",
-    "series_sha256": "30ddb9cb3fed11667c64754661f432abb8f2860364a1514dcd91578edcda4174",
+    "series_sha256": "d693d077f682397af20434c1e65e2758bdffc9c7e7ce23230a10f202cdd2ddd4",
     "series_bytes": 2329817
   },
   {
@@ -1210,7 +1210,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-28-28100.json",
-    "series_sha256": "3dc1eb046a150810585ac6783600e3f1bf30fd2d35b9fdd12ae3966af4cd8fa8",
+    "series_sha256": "3221e61c3d9ff8906aad654aa6dce0905ac53c655f4bd3a9ccf443d0dcc02c29",
     "series_bytes": 2329634
   },
   {
@@ -1229,7 +1229,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-29-29201.json",
-    "series_sha256": "6bff727cc41e1273118ce92b84db4b0898d3ac100011dc4e7ff0d03ee8e89a98",
+    "series_sha256": "9f995dd2082b10d7fcd36b309cd305cd46766316de694d1ffac29e722aebfc03",
     "series_bytes": 2329304
   },
   {
@@ -1248,7 +1248,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-30-30201.json",
-    "series_sha256": "d0b13a7b1ef94ebb5a87f4fcadcb21ee714143f6f3bd5ba1c8dc9381ca7bdb56",
+    "series_sha256": "387c698075579bd6d1013c237f2a8f811f15bab9c697947121b92f644d2cd35b",
     "series_bytes": 2339945
   },
   {
@@ -1267,7 +1267,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-31-31201.json",
-    "series_sha256": "58841b816d69698b55ad774d4d3fd5034a81234eaeef95730f7186403a145696",
+    "series_sha256": "cbab1d97af8a0151256c489f7c42e95ac70ed2ffaac438ac20ffb77c8860b2fe",
     "series_bytes": 2329463
   },
   {
@@ -1286,7 +1286,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-32-32201.json",
-    "series_sha256": "3edddbeb2988585cb10a5597d8a762a48e7f0fe2191d778d8577e392f2f9b71d",
+    "series_sha256": "60e014dd6542ed2fd0f0f064c2d3255b3688f071a172bf91c81af570ed94740e",
     "series_bytes": 2329647
   },
   {
@@ -1305,7 +1305,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-33-33100.json",
-    "series_sha256": "df28d08b265fb64f6180dba7eea595083cbfa02d6b12673b4f535038814d8f86",
+    "series_sha256": "8f1b94eea5248ecb2770138d5509da6e568b4406b4b5e6c14729946c5fb14e58",
     "series_bytes": 2326179
   },
   {
@@ -1324,7 +1324,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-34-34100.json",
-    "series_sha256": "a3b4d084faf4564b9829e179dfd7db565eb14c8ae4aa6ce679ed50a5f638fbba",
+    "series_sha256": "80dc31fa83283930f9f11c063a5a363d091655abdcb628b76a0252dd9115106c",
     "series_bytes": 2329497
   },
   {
@@ -1343,7 +1343,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-35-35203.json",
-    "series_sha256": "12702fb7600e1dce1702a7f9d2dedcac5fab472e9c6e3948b328906d04528f64",
+    "series_sha256": "aec7000cda03744da95825ee45a1b679e532879663aca3477c090f48310920ee",
     "series_bytes": 2329231
   },
   {
@@ -1362,7 +1362,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-36-36201.json",
-    "series_sha256": "451320a29b65a7abe3809139b47bd75ed62b2dd26c86291edfd0f449ebca4551",
+    "series_sha256": "780ed788f55f708fb7258ce61505850c64487003d7c4c6478c1903ee0cd5f8be",
     "series_bytes": 2326013
   },
   {
@@ -1381,7 +1381,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-37-37201.json",
-    "series_sha256": "2ce541ed7de47bb499db77ffda921ba530f6b9419205b8a8f1ca3863b04bca5d",
+    "series_sha256": "ef3229ed303dea35f0ed36fe54ef0a30393da72ec92de29e33ab49f31e5b4d1c",
     "series_bytes": 2329759
   },
   {
@@ -1400,7 +1400,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-38-38201.json",
-    "series_sha256": "9bbfa84512f452a97977aa07dc4c9f5e7f49afb817570c05e505ff2b0e330a1f",
+    "series_sha256": "12edd8babe6e0d6bd4af0537d80e793123891b7fccca2239e5cd1751429707bb",
     "series_bytes": 2329685
   },
   {
@@ -1419,7 +1419,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-39-39201.json",
-    "series_sha256": "bb55224b8a6dcace3961cf7d3932d23598aebc690e22adfe549d24eb5edaa93a",
+    "series_sha256": "a73a6ebf12f92c75ab61a086d25c96fef5fb9a7259d0a30fa76193a5b517e69b",
     "series_bytes": 2329577
   },
   {
@@ -1438,7 +1438,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-40-40130.json",
-    "series_sha256": "825de1614691fae8636c6e9e03730b048b5a4fbbb1317df78c37333f192bae90",
+    "series_sha256": "f308d441286ce6246c90659e8a9affb4903993da2058ca9eaec2a0dd2ea9ba36",
     "series_bytes": 2329164
   },
   {
@@ -1457,7 +1457,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-41-41201.json",
-    "series_sha256": "27aaca43e1a73f69dff25b7d43d1b6542f8a2580739a31b9b9bdef30ad8150f4",
+    "series_sha256": "1d39f6d729676c23b43fa7b2940bfd30422978e49d2df7720c151d02f5c6071b",
     "series_bytes": 2329530
   },
   {
@@ -1476,7 +1476,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-42-42201.json",
-    "series_sha256": "a898e3d60dbe4e15a59ec869431ebcc4858113dd4c35cf5f85ac04022be754da",
+    "series_sha256": "3ae3654b037ba39f6670fe2f49330d4124a5dbd23f3303ab5fd557912365e456",
     "series_bytes": 2329409
   },
   {
@@ -1495,7 +1495,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-43-43100.json",
-    "series_sha256": "818c49953f461ede2e5f20ba9d693461b0bdf80abed229333d82c098a15ef789",
+    "series_sha256": "b1449f2a853c0b5337cc9f83f38c6e556945cce42f9c780d6f61f059a840af5c",
     "series_bytes": 2329526
   },
   {
@@ -1514,7 +1514,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-44-44201.json",
-    "series_sha256": "c7fbaf4c050baba40642b4a143132f0fd222f1208e7aa5e91912bd64012b3c96",
+    "series_sha256": "82845f744ba1c3c76447831c8a018ccfa7df62f05a0416b872c58780b5b9431d",
     "series_bytes": 2329531
   },
   {
@@ -1533,7 +1533,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-45-45201.json",
-    "series_sha256": "b889146f6f1715972bd840fd11f34e4339cce7b7e48ba69d55727ceb2b15b56a",
+    "series_sha256": "84671cd84f0e9a83cd54fc015f923e7815de8a3b171f41d1e716b7dcb52afc73",
     "series_bytes": 2329381
   },
   {
@@ -1552,7 +1552,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-46-46201.json",
-    "series_sha256": "93e346e68f9ea231e25ac5afa607953c7170db53de9c86e7cda966469737f7af",
+    "series_sha256": "c32cfbd225f790ea499dcb584772c9d8ba207a612639428506fb0ebc8174e4b5",
     "series_bytes": 2339761
   },
   {
@@ -1571,7 +1571,7 @@
       2025
     ],
     "series_file": "series/cpi/JP-47-47201.json",
-    "series_sha256": "6887a7306c63a4ad9c00bc563f7f9f8fe6dd0f94b2c05fc34d8b5138d1480ab0",
+    "series_sha256": "92e524cdd5171abd927d49158c65e6a50d5f5da9fffeeb85953458a56a2caae4",
     "series_bytes": 2123296
   },
   {
@@ -1588,7 +1588,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP.json",
-    "series_sha256": "320046725e37d0887ea09660511001bca6e51fd31ce4087902a3366e87c58ae8",
+    "series_sha256": "18a03a60d206c8896a92c3722a49aaaf77f1c71b52ba31953748de6300b31e9e",
     "series_bytes": 15488
   },
   {
@@ -1605,7 +1605,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-01.json",
-    "series_sha256": "6929d990e8aa1d85e4f878d427a41b985f1a582deb4bf112907fa160d0b817e0",
+    "series_sha256": "9483d63f9cda5639898a3f5b2d9e1bb9bd4d554c16ea11f72aa3d83b6ee4d37f",
     "series_bytes": 15322
   },
   {
@@ -1622,7 +1622,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-02.json",
-    "series_sha256": "a1d994d783483d5a58273dee5b4bc468fe2f8785a6e3500a1fcf231da1eb74b0",
+    "series_sha256": "cc0fa12e2690af4631533aa64e14dde7f5fcb698e6826eca1afacb8b352ab4c5",
     "series_bytes": 15321
   },
   {
@@ -1639,7 +1639,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-03.json",
-    "series_sha256": "5ebe678cb67db2925b161a8af23578e4cdf2c2ecc842c3f1a86e5205560ee387",
+    "series_sha256": "0d4308980323757654912349b998e4c88f59179c04c6c73afcdbf2b26f7cb5e5",
     "series_bytes": 15321
   },
   {
@@ -1656,7 +1656,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-04.json",
-    "series_sha256": "c72d15bcfa8cd44798402786fd56999ad7b334ca43483fc70e1dd190f64fb9ee",
+    "series_sha256": "a488830917da806b948c6134b247080b17c1e7e157da99ef82dba4ef61447e78",
     "series_bytes": 15321
   },
   {
@@ -1673,7 +1673,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-05.json",
-    "series_sha256": "00026867d609ceadefff5d55cb0f4e135917d19c7279de058850c7f37cfd1bc8",
+    "series_sha256": "6ad4de47984403fe8cb939f548c45e5f94ec593184d15d6e668813c53981e045",
     "series_bytes": 15321
   },
   {
@@ -1690,7 +1690,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-06.json",
-    "series_sha256": "6c6924361a72805282528089cfe5027011575decdb5f45a73b4a996a86c6da0d",
+    "series_sha256": "76140ccdc90bcd416a863fe6434f35c7f4eb85a4382e1d7d6900c77a03c34394",
     "series_bytes": 15321
   },
   {
@@ -1707,7 +1707,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-07.json",
-    "series_sha256": "7e5573b222cfc194c25cdebc91abfd18ad453ba4cef1630bcf00da540f944687",
+    "series_sha256": "a3d8d6d95d8ea741b20faa14b43d7ae0148c94226b0611ca37bf36733f63973b",
     "series_bytes": 15321
   },
   {
@@ -1724,7 +1724,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-08.json",
-    "series_sha256": "1a66edffd73157238913e2eadd72232030991aa14090745b3d8c38ddf286f7fb",
+    "series_sha256": "26605689db289f90babab0d1be64c9a3a6ff9f22d182d22868b26a8646128612",
     "series_bytes": 15322
   },
   {
@@ -1741,7 +1741,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-09.json",
-    "series_sha256": "2edafbfa71b96352b8a193eb0f8ade7cbc84ec8c137f28c14ce3030fca19cfe3",
+    "series_sha256": "18fbe3d7f13571a6bafebb5fa423fe8ff7a0b0aa6a3b4d82a33b0fe63e3e4125",
     "series_bytes": 15322
   },
   {
@@ -1758,7 +1758,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-10.json",
-    "series_sha256": "94c8cd585ac9c8a0280af4def7575a49d911a338f6638e68c86243bf58e8c5f5",
+    "series_sha256": "59ff1e16ff33c52b0e97b351544c3e93bad4203071c874bf69d94443ccfb6216",
     "series_bytes": 15321
   },
   {
@@ -1775,7 +1775,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-11.json",
-    "series_sha256": "5902995a0a1efa6fc8b8bae5cb41f0b7ecf57512e6cb0ceced069491e549f777",
+    "series_sha256": "40ca2900a586caeb46fda4a6a0279d181cdc3b40d326cd752d793c0c59c3c9df",
     "series_bytes": 15323
   },
   {
@@ -1792,7 +1792,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-12.json",
-    "series_sha256": "85af7f551ca93108ce7779e9d9014ef6ec21d0f190d8d824c4b7855d4069c9cb",
+    "series_sha256": "56c299448d2626bbadc4faf24259bc2d939609d6e3702f76635ba3b94d4f2b3e",
     "series_bytes": 15323
   },
   {
@@ -1809,7 +1809,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-13.json",
-    "series_sha256": "1270289d7c8fd9b4434747be77f5f3b299d7e66bfbe7e6ade1d98618e64741f0",
+    "series_sha256": "fb139c97b610607ca512514aaf45b157a5c91d9b20e45e005cec8259dff057f2",
     "series_bytes": 15327
   },
   {
@@ -1826,7 +1826,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-14.json",
-    "series_sha256": "8f9faea2462366e078164f7c30dbc873314f73bed96bd033783a9d80efb491b9",
+    "series_sha256": "139a3a577d3ee54970e25152552c96c283d8198f944d236b7ca6d81913b63412",
     "series_bytes": 15327
   },
   {
@@ -1843,7 +1843,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-15.json",
-    "series_sha256": "4d34f24288f4a5fdc189468e262443fcbf05b0262e3e8ac52ac38c0bc7ab4a70",
+    "series_sha256": "70cf5a563bbb6cd16bee56949ff731fe7db44994b58236df3cf4ec07f75b62ac",
     "series_bytes": 15321
   },
   {
@@ -1860,7 +1860,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-16.json",
-    "series_sha256": "945fdb9f8756a03b5dd10c39c0f79f5022786eb429e20feff226c6abae2e4a01",
+    "series_sha256": "1121a814588163573ddb4c4cfce492dc8dd95bd5d4946a3fdc0c1ea375673d04",
     "series_bytes": 15321
   },
   {
@@ -1877,7 +1877,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-17.json",
-    "series_sha256": "e07b8c807e4a1f1660e47c38bed19a91b3dfea8824539fe75c69c2cfdbc4a2e5",
+    "series_sha256": "01cf9756cd4ea24d557138dbbf91ebcd2b8a3870dca6b599decf25c99a73be83",
     "series_bytes": 15321
   },
   {
@@ -1894,7 +1894,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-18.json",
-    "series_sha256": "f9ded214b03c42e98c0d5794ef3f50c54d8f9af05709c2cfb162d19e3daf2e87",
+    "series_sha256": "398f0c3ebb9f30e93fe85a9e7900ed11fc5d1fd75f976e5c95b6433ad4e188d2",
     "series_bytes": 15321
   },
   {
@@ -1911,7 +1911,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-19.json",
-    "series_sha256": "48b894141eb0ba0880c7f2180e63525bfc8107843549e2870327c6b51f9a91d0",
+    "series_sha256": "5dea09e6d4b52f8d3c4e15a09bd2cbdb706893744ae56135dfd1def32aac6490",
     "series_bytes": 15321
   },
   {
@@ -1928,7 +1928,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-20.json",
-    "series_sha256": "2c246cb97bacbefd0a1e6a66f3d5ba58506f4155ef781e9dba992d24539f0715",
+    "series_sha256": "6877cacb1ffdabb225592f72732a4e52df686f5fd2098cf4487011cc3d0883a9",
     "series_bytes": 15321
   },
   {
@@ -1945,7 +1945,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-21.json",
-    "series_sha256": "bfb08a66c991e049bd6a7c068195439672e6b94c5dca7842815ea7d8e5637185",
+    "series_sha256": "e51b547e9713ac89944bcdf5f2027e8d4e0ede2fcaebe6e3d41037def59ea2bb",
     "series_bytes": 15322
   },
   {
@@ -1962,7 +1962,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-22.json",
-    "series_sha256": "4f182269afe343250857cc76ba7d85dfc3de6729ee5c795c34771f9f49b909c2",
+    "series_sha256": "c2a977241e43369a7b7c0cdcec398455a4f399519e373335794e1838e0c370fc",
     "series_bytes": 15322
   },
   {
@@ -1979,7 +1979,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-23.json",
-    "series_sha256": "c8ba2998d91787b6e6b980557d08d5229ec7703d15ae5d4669813f2d7d73c6d9",
+    "series_sha256": "b6cb891bf7b0a3b555615241cc1f83ce07ed92c74b4b3ca9ce8d5c1b69b19ed7",
     "series_bytes": 15323
   },
   {
@@ -1996,7 +1996,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-24.json",
-    "series_sha256": "8de4ece6261dfadd5b67f45bd46492100ef96b501d2af06e0d7245fefc83ee8c",
+    "series_sha256": "816789ceb001978220903e5b58e1d01687dd6861db6f0d4c7843595c5c2be2a3",
     "series_bytes": 15322
   },
   {
@@ -2013,7 +2013,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-25.json",
-    "series_sha256": "e2746ec61921cd5960a3372dd0d59dcd1212e978fa277d61f4635391ad925496",
+    "series_sha256": "a966aa6846b4ecf92a2c17a8fd8c85bb54a56122cf56fb54bd93a5bc48b25946",
     "series_bytes": 15322
   },
   {
@@ -2030,7 +2030,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-27.json",
-    "series_sha256": "809ebdec758b29d7eb42664e5cf8de9814fd3b6cfbbf7fdf108931ad43d65a2e",
+    "series_sha256": "ad43e257ccf412b4af4695f6fe7c9e6101d432757d085d7e7f4b7ef3b9d67622",
     "series_bytes": 15324
   },
   {
@@ -2047,7 +2047,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-28.json",
-    "series_sha256": "6340cf1e99f89f503d7c538bf28998502aca05533c086e4e483d85cc18729f28",
+    "series_sha256": "cbc601079269dd96bf88342aa6d678f2d847be343b2aac4c1b5af5eb65ead07d",
     "series_bytes": 15323
   },
   {
@@ -2064,7 +2064,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-29.json",
-    "series_sha256": "b13a4b743b66f48f6c304af61f9634858aef0194879ab7d8649c619b302498a8",
+    "series_sha256": "d4a975e6140af15018b269485e67ccca61aa23490c70d82733d634308584e5a9",
     "series_bytes": 15321
   },
   {
@@ -2081,7 +2081,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-30.json",
-    "series_sha256": "a0256dbc0e3da715ef315e94ad231423d3a450ca7d4b72b86d56810829777008",
+    "series_sha256": "b2d7708208a9d5fe873d3c7d330d8e810dc8b83fba44cebeb88cbc306f59eac0",
     "series_bytes": 15321
   },
   {
@@ -2098,7 +2098,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-31.json",
-    "series_sha256": "c041769ddad2a802ffbfcaaa22c695111024bdc2f675945c334fe06caa048ba3",
+    "series_sha256": "82958b64607a2435fd3acca8d7134d029ae74734e0fd61945499f1182414435a",
     "series_bytes": 15321
   },
   {
@@ -2115,7 +2115,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-32.json",
-    "series_sha256": "cacc0315d3ac828dbd517c50fceaa5f6bbdfe640d4f4acced94152c6a3383c9a",
+    "series_sha256": "aea922430b39cc9d1d35a6bb9078e07a1e9a70f0cbf477e1d3fd424de2e5f347",
     "series_bytes": 15321
   },
   {
@@ -2132,7 +2132,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-33.json",
-    "series_sha256": "515986b0a36137f4833a6fd30018b2d55405d5197b4802aa92d1284bb625ba9a",
+    "series_sha256": "ad3d846572098a7411cb593768c02fb9cf1cd1b74ffa5c043c5e797087eb00e1",
     "series_bytes": 15321
   },
   {
@@ -2149,7 +2149,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-34.json",
-    "series_sha256": "381abe1cb31aa5acff305ee185b78547b4d9ae04c4c5efb89f6eff791cbea891",
+    "series_sha256": "640d576baf519fa367738dc577771bc4a3002e08d3775ec6e787d6db2acabf27",
     "series_bytes": 15322
   },
   {
@@ -2166,7 +2166,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-35.json",
-    "series_sha256": "5d71df69f7c0a7b02b389f333852754ba180f588ddac932f3bf61508ce8f8b66",
+    "series_sha256": "7ab002f754d4737a6b2a07bea219cd68b31f10a9ff12458f1276dc18db8807de",
     "series_bytes": 15321
   },
   {
@@ -2183,7 +2183,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-36.json",
-    "series_sha256": "72d755a03f28e28e5861c2a131c5c7ad3e601ea9b15f7da8ebe2fc14ca4a0fdb",
+    "series_sha256": "aca82eb99aa79ddce39d1fda2f7f0a7c14ac1fb5fb36ebfa5ae8185f384b5c0a",
     "series_bytes": 15321
   },
   {
@@ -2200,7 +2200,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-37.json",
-    "series_sha256": "c7780a32e4cc9dac9eb46bb373345d20337d5adcc8195839cad7bb2e1737340a",
+    "series_sha256": "01f5b4c520f7ca7949cdb465bc0ccbe9be57ac630386598e335fdc902518eb03",
     "series_bytes": 15321
   },
   {
@@ -2217,7 +2217,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-38.json",
-    "series_sha256": "e9a9290eea93417ea2c7e1027678ea5f111bb7b342e92910771e8c1b4cc598bf",
+    "series_sha256": "84d56e31b1e650f8c18ea220bc3fce1af637b1c9a36585dd518cc80aff266201",
     "series_bytes": 15321
   },
   {
@@ -2234,7 +2234,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-39.json",
-    "series_sha256": "9ece37c78db6c8f1cabc8fa7d6e8f1d073f7f77956a59bed8a3ab89c6959599c",
+    "series_sha256": "35186e25fa7dcd09e321596bce187fd84530105e51dbd9e1dd538959acd01f5d",
     "series_bytes": 15321
   },
   {
@@ -2251,7 +2251,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-40.json",
-    "series_sha256": "d6639bb3fa9628e03f67220e3fcdb9ce0bf24d2fbc5c9506dbea3a54c20d9c8c",
+    "series_sha256": "c5b5a9e1e32043281cab2477305f6ddf8e9c5038e2efee1f422a059052765b6b",
     "series_bytes": 15321
   },
   {
@@ -2268,7 +2268,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-41.json",
-    "series_sha256": "5ea10980d2bbcb96deb242035dfd51d1a3bbf6a933baa910278e3adaecd642f1",
+    "series_sha256": "c3ad132f78af0c22da77637b0b5e79eb1691235acca7279e97dd8ca47ad9c90e",
     "series_bytes": 15321
   },
   {
@@ -2285,7 +2285,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-42.json",
-    "series_sha256": "998e2e6ca9ac0e8389e3827a0fb4764c77899d22707912691668ce43aa7fa7d9",
+    "series_sha256": "280112fe7dd08518b585d473ad4bd1aa1a1aa4724227f918ff4864c3b61089dc",
     "series_bytes": 15321
   },
   {
@@ -2302,7 +2302,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-43.json",
-    "series_sha256": "b7c9b5aba08777b032c6f5fc051a79c2b474f3415b6ba462f7ea49b6eeda9450",
+    "series_sha256": "555d43c7381b17d7715e4a89237c64872721d61cfa02fbd5fe08eaebf8d8d5b7",
     "series_bytes": 15321
   },
   {
@@ -2319,7 +2319,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-44.json",
-    "series_sha256": "f31c7433979ec08b2499a6f9b80a6f641e933110e6d996aaeb074f165af1c75c",
+    "series_sha256": "8c8a5f1e6421f16910dcb69c7f35ceb9859342ff777f18a57c81898440bec0f4",
     "series_bytes": 15321
   },
   {
@@ -2336,7 +2336,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-45.json",
-    "series_sha256": "6346c951c33deb1423b894d85406c573f8b1d5dce6ef516342fbfc741de8f9d6",
+    "series_sha256": "e2e29b72d4ee97c375e908ef7529ec971b692760a8df37a0e5289e9559812f29",
     "series_bytes": 15321
   },
   {
@@ -2353,7 +2353,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-46.json",
-    "series_sha256": "afbcad604e6aeed6baedf7ce64c4b31fc6c468375b9b466766b5f558d131ecdb",
+    "series_sha256": "e82fe9cd7cd024571bfcadb59cc9baa398c3e5ec9baf119991892fb16bc2f6a6",
     "series_bytes": 15321
   },
   {
@@ -2370,7 +2370,7 @@
     "last_period": "2025-04-01",
     "source_base_years": [],
     "series_file": "series/minimum-wage/JP-47.json",
-    "series_sha256": "4791ef0d24fa8f617b9b6c8e9155008bce7cc91a6433e9d82ce603b30ae2a929",
+    "series_sha256": "981da7198805035975fadf8f1f84e63cd5ded3df6128577cc8cb4f9908a4d5df",
     "series_bytes": 15321
   },
   {
@@ -2387,7 +2387,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-01-01100.json",
-    "series_sha256": "69cfae35589608d08dbc0be3df42d33f801e2c0855b63b3c943c65c30da7cd2a",
+    "series_sha256": "19d511fbe000e742048fea9ee6c7ca10846be02fb5d02afb0a876f0e2fa45998",
     "series_bytes": 603704
   },
   {
@@ -2404,7 +2404,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-02-02201.json",
-    "series_sha256": "5f8f256c8a8695f6a139fff5139faecf817470af0b502188f8ee47cbf33a8444",
+    "series_sha256": "b834e5842002d123e47dafa035e7e2ec1874f4c7bc855ce8725b64ac0ee60004",
     "series_bytes": 603698
   },
   {
@@ -2421,7 +2421,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-03-03201.json",
-    "series_sha256": "98b41f22b3bf420fdb891c1b6fa357881f683df962058726c719204a69050fbd",
+    "series_sha256": "30e1081e99d5da1ee276d7a2583f59d60a6d7cb5cf24381c3497fca53e5b1556",
     "series_bytes": 600537
   },
   {
@@ -2438,7 +2438,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-04-04100.json",
-    "series_sha256": "856f90a3d2132b8f1729e34dc419e07af16aa96f819559d4d79f67c22565deae",
+    "series_sha256": "27baf81edeb253ee70c826d5289155a63ca940f98d3fa9753892c5e97d3210e1",
     "series_bytes": 601176
   },
   {
@@ -2455,7 +2455,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-05-05201.json",
-    "series_sha256": "41da9bc9f8bb6060168a244d12f7cda03bd2c0973bf4eb8e12f71dd6ccbe3391",
+    "series_sha256": "8f4302e6e806de618bf12a2f09d57837f7a8d27f4c724154b8c462003515bbca",
     "series_bytes": 603699
   },
   {
@@ -2472,7 +2472,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-06-06201.json",
-    "series_sha256": "f72d4d5ebdc0c53214d992ea7b0439267517a5f6b2ca9cb01e0e967fe5864961",
+    "series_sha256": "044658cd464691d1db9b419e9ff317dc9436c86ed52546b62f419929db784c7d",
     "series_bytes": 603698
   },
   {
@@ -2489,7 +2489,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-07-07201.json",
-    "series_sha256": "eb1020f9fffd1a0e7c8c02dd5a6d4c90e07be31d6cff585a3e70f53097324546",
+    "series_sha256": "47cbb336af006a17eb82679443716774b69151f1f6943616c5b92a4f6d406d3a",
     "series_bytes": 602751
   },
   {
@@ -2506,7 +2506,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-08-08201.json",
-    "series_sha256": "55e87d21f85ba4abbe731326d7360768ea13bca76c28218be2f4b4197db6127e",
+    "series_sha256": "e94d4bd1b05331e20c5c5167c69e7edfcd3e0685acb35873cbb5af395f2e697a",
     "series_bytes": 603707
   },
   {
@@ -2523,7 +2523,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-09-09201.json",
-    "series_sha256": "5f6fc90496efb97b2ffbd7a76bd441df3e35a7e2a39179c32dbb41dde2cec577",
+    "series_sha256": "ac7b91dfc95f8df7a90e7f94769fe0eb3aa81a89bd4045db02a807e4f36c0248",
     "series_bytes": 606572
   },
   {
@@ -2540,7 +2540,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-10-10201.json",
-    "series_sha256": "9989e4541ed9c1752b4ad27ba8e7bc7f3a017802b058b500225bd44caf92f3f3",
+    "series_sha256": "dda1b8745342c6646c726ffdd6c206070df8f5ec9a480325003247e455b267b7",
     "series_bytes": 603705
   },
   {
@@ -2557,7 +2557,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-11-11100.json",
-    "series_sha256": "9213d88220d612cea739f77148f7156973fe3cdf55af03ce96ea10a284f26844",
+    "series_sha256": "b9f451b331594c31f1911a1ebca431e11d46133a96dd54ce2217f78edf8c95c6",
     "series_bytes": 534960
   },
   {
@@ -2574,7 +2574,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-12-12100.json",
-    "series_sha256": "400bbe719b58923d0f5c862e79ad5f78346d5dfcb28f56e404c189407879c049",
+    "series_sha256": "f58541ce5c01d1f7cd0cfd691050daae4f20ec6e0808e4cc5cdf3aeaf4c34dc8",
     "series_bytes": 603693
   },
   {
@@ -2591,7 +2591,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-13-13100.json",
-    "series_sha256": "35c6924d4b4c661748e4334d213b8b38c286eb63c7dba0f78155d090960087f5",
+    "series_sha256": "763edd8a0ffb53d67a74b5a2f774fd88d725974cbdfbdfc59f0471b5311c9997",
     "series_bytes": 606579
   },
   {
@@ -2608,7 +2608,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-14-14100.json",
-    "series_sha256": "e43458bb20ebc3bec8d3d967a26a25596d1ca5856b8c62d7946297cbb1c6aab1",
+    "series_sha256": "cb46a7bad1fa148ac95592de4163299e3e97ff97e98a8c445d69cf441c74d783",
     "series_bytes": 603708
   },
   {
@@ -2625,7 +2625,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-15-15100.json",
-    "series_sha256": "e623d334e1e453d1215b1d0816a6109ffac8be248a8fc57e56f569b852fd1e06",
+    "series_sha256": "6bdf7e67c32e43e4f26088d0f6b10ff63782303f23471843f2ca9a6dee2d9d38",
     "series_bytes": 439104
   },
   {
@@ -2642,7 +2642,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-16-16201.json",
-    "series_sha256": "62589c9ed6b9488c39d922a35b49ed821b3bb0d13eb107dd0647d84a8468480b",
+    "series_sha256": "c274e1184e79d2f326ca38e18b265e0b7133998969dcb45a46202415bfa852df",
     "series_bytes": 603708
   },
   {
@@ -2659,7 +2659,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-17-17201.json",
-    "series_sha256": "9f3b2fba5c313e18d078d6808aeba620aafeb560125a4c2f1aa6611a1b8edf96",
+    "series_sha256": "54be09e5f60f052b517dc882c3c30909e4caf4236189e0b853c54c88c5607525",
     "series_bytes": 603696
   },
   {
@@ -2676,7 +2676,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-18-18201.json",
-    "series_sha256": "5975e400905117e614e5a65d7c804a3412638d2623ca12a661c5d457821c484b",
+    "series_sha256": "b43f4c15397f15769d35933fcd1bed33f86542f54a5abec1b5894937dedcd33a",
     "series_bytes": 603673
   },
   {
@@ -2693,7 +2693,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-19-19201.json",
-    "series_sha256": "9131216af7faa4939181d34055d254530f94ec3c0a06714feb5979bca6165ab8",
+    "series_sha256": "f3469be6975fb81323ed226f79ca19ebaaa6d31daac80698395a6dad8447615f",
     "series_bytes": 602751
   },
   {
@@ -2710,7 +2710,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-20-20201.json",
-    "series_sha256": "e4c96862701d47b5aabf6c12f2d8c741dd4955c82013105f79227f5b6dec035d",
+    "series_sha256": "f60868259493e4a3fe30f2e4102f00fbc567f60dd3958a7f93e919c2b0358014",
     "series_bytes": 603075
   },
   {
@@ -2727,7 +2727,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-21-21201.json",
-    "series_sha256": "f8a50e6741a70e5a570c49510b21fa2aac0a5ef92de8e7f0e05e703248990520",
+    "series_sha256": "8d535b2212a8b3d2362c86126bc41f24f68381f20128f57cc0f5e633188d8b34",
     "series_bytes": 603708
   },
   {
@@ -2744,7 +2744,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-22-22100.json",
-    "series_sha256": "20c015b6b19082c3b56c07fd80f9a5739575ebf1e792397491fd41a76bebbae7",
+    "series_sha256": "129323acd044facfc6a0915ffd6afef855076314b16b98698ff5f7f2371b56fd",
     "series_bytes": 484512
   },
   {
@@ -2761,7 +2761,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-23-23100.json",
-    "series_sha256": "09c3a1c945a89cecb5149791ff0f5db157c472db7d679dec040b01eada2bcb6d",
+    "series_sha256": "a2276ae7687081455146d24e949761b1fc2521f4b6725957060a48c7ebe3930c",
     "series_bytes": 606579
   },
   {
@@ -2778,7 +2778,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-24-24201.json",
-    "series_sha256": "aea6f11a79860ed3509dcf8a06e9c26574ad50cd2e93ef3adbbcfd0877257010",
+    "series_sha256": "c7c982753f3b81450dc63b9e2f96affbcdaaa7146f0fa275dd9ef33fb8d596af",
     "series_bytes": 600827
   },
   {
@@ -2795,7 +2795,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-25-25201.json",
-    "series_sha256": "d0b25117969aa7948cf0b30872807805818a63efd08fd46f70bad4429d4ef8b9",
+    "series_sha256": "e21582bcb036d146080d139ebd1da12312b6bdf088330bb5eabc4f4f71d22392",
     "series_bytes": 603674
   },
   {
@@ -2812,7 +2812,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-26-26100.json",
-    "series_sha256": "ad43a33247ca6c47d21068e69d157bf419968f6f60aa9fa80ce67e11f93caeea",
+    "series_sha256": "0625ddd5ed18a6ae28d756f98f610c455b5c4a5073108470d49295f56697f022",
     "series_bytes": 603708
   },
   {
@@ -2829,7 +2829,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-27-27100.json",
-    "series_sha256": "b83ebfcb95b145fe0d9306201aa3af5ed98a1ac3a7f93653607d83cd037cbe03",
+    "series_sha256": "884607980c11c82ed31af08845eddb2ef8bb1f85ebec2d3ce5d7d0c8f81ee5aa",
     "series_bytes": 603708
   },
   {
@@ -2846,7 +2846,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-28-28100.json",
-    "series_sha256": "70b6a059eef31fdc5491acc1d336ec4cfc29e4374a5389cecd1777b83bc0878d",
+    "series_sha256": "2f5c861535de733b48499b449010132d394be3f69d6bcac0f4d9783575da7ad5",
     "series_bytes": 603708
   },
   {
@@ -2863,7 +2863,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-29-29201.json",
-    "series_sha256": "8a7e5eb115825890c6a124020f7660bd09ba20a1945c6b501436f0ae8cb97da9",
+    "series_sha256": "c64ecc8836112cfbe8eb59a00960d2faf43fdaf77c0bd627e7fb00a2c404556a",
     "series_bytes": 603702
   },
   {
@@ -2880,7 +2880,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-30-30201.json",
-    "series_sha256": "c889b8e828a2617a971ed19b390c89189843541642eb2505c6c5be013ffb1ebc",
+    "series_sha256": "2125887e12e08c2443b41c2802763a04c0e77d366ceed3307ad3ccd47658f0d2",
     "series_bytes": 606578
   },
   {
@@ -2897,7 +2897,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-31-31201.json",
-    "series_sha256": "ffbeda3f4d7c16102b9d720aa672cd6db50488e52af8177dd31c15550ac1b83d",
+    "series_sha256": "41538f842b3fec235fc1730c0b0f6e09ef1aa6cb91e6d93246c4430414cf0fd0",
     "series_bytes": 603708
   },
   {
@@ -2914,7 +2914,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-32-32201.json",
-    "series_sha256": "86cab38d1c278e1f050e9a9c96fb8c9cf8d3196fa20816dbe35fafc2628c3ba1",
+    "series_sha256": "9f2b91eae68f90d604da9ecbd5aed1fe21d82c0232efc6f9dc37547071c1d14e",
     "series_bytes": 603705
   },
   {
@@ -2931,7 +2931,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-33-33100.json",
-    "series_sha256": "055a5d0a94564d7779d3d4429c2d28cc0999d8b4770dd0e93e4725e75fbb8233",
+    "series_sha256": "b8ece1f6b892626fabbafc2c5a614c2620179c14bb4237c3606882cd847fc124",
     "series_bytes": 393063
   },
   {
@@ -2948,7 +2948,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-34-34100.json",
-    "series_sha256": "eca06443b98b9be25365ca1d2ce2b1740de2fba0f67aaa1eb9f9391a3ebc56f7",
+    "series_sha256": "bf990f6e1729745f004a9aad12a53a4b8046791167670521f819ce2e130de5c9",
     "series_bytes": 603708
   },
   {
@@ -2965,7 +2965,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-35-35203.json",
-    "series_sha256": "c5daae4a1c232a5337552b8bd22f9aa39fc0d191e6d4e70f4d09f6d69730fe8e",
+    "series_sha256": "1c5fe4b983b6074086448bdd9fee9834dc21fdf2d3e8f143a26b3ee20349c541",
     "series_bytes": 603708
   },
   {
@@ -2982,7 +2982,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-36-36201.json",
-    "series_sha256": "5ccd2f131c147fbaa1cbbd9ed28cf5fccedc3578858f4f95491c51d185484eed",
+    "series_sha256": "a75e4f27552c93c51b6dd8533318a1e8c41346c0181f8f5b6489700f8e6bc38f",
     "series_bytes": 603708
   },
   {
@@ -2999,7 +2999,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-37-37201.json",
-    "series_sha256": "75154d2d7725ebc6a597b89202000a1573ee76ee086266896a5be478571440e7",
+    "series_sha256": "1e1113bfcba6cc0c496b22ded3137fb5b478f3285dc0f5067126f4f08d442483",
     "series_bytes": 603698
   },
   {
@@ -3016,7 +3016,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-38-38201.json",
-    "series_sha256": "b997dd8edd925ea2a0af48ec9602410370027201320249af9c2572489d62f92b",
+    "series_sha256": "f691f4e7c2c2c3dad44e9dea7e4aa4eb762dab288a55082e7dbee933100a49d9",
     "series_bytes": 602751
   },
   {
@@ -3033,7 +3033,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-39-39201.json",
-    "series_sha256": "d8ce442af1e6f48cd0370dc48bdcad59a89b90c8719605d929f9fb3edffae005",
+    "series_sha256": "26f126cdde54f6c67c4c58fdb0e7c9dc1c1b5bbefca516fb9ea356aa235e4633",
     "series_bytes": 603700
   },
   {
@@ -3050,7 +3050,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-40-40130.json",
-    "series_sha256": "baf3ac738d8c3fd9f6aa510c16242e5fdaedf236c5a37fc402225f3a543214ea",
+    "series_sha256": "18ce4e9d21fa9bf156de74fe420a1314c439008f5e26c96a4fe3dac32316aaf1",
     "series_bytes": 603702
   },
   {
@@ -3067,7 +3067,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-41-41201.json",
-    "series_sha256": "339dbb1b55c8465d1ef121408448fda02c5555719a3c5d067455934729b41b0c",
+    "series_sha256": "4cb4b03383d011cc6bf2258aaf25de0c11de0824389e7dc46b0d8b36964e657b",
     "series_bytes": 602751
   },
   {
@@ -3084,7 +3084,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-42-42201.json",
-    "series_sha256": "3acb00cf3f812f50a64f8e25fd6e2f08d7ac596d69c095bc8d87ec730c4907f5",
+    "series_sha256": "ed09fb4524e611ab4440cc950a0f6cbdf489ef28a1a98ace70c4a860e42eed0f",
     "series_bytes": 603708
   },
   {
@@ -3101,7 +3101,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-43-43100.json",
-    "series_sha256": "8ca80f13f93a8bea98b3bf57be25928e29f5ae04d34f7a34352e9ca7895726ef",
+    "series_sha256": "b1f0c7e680b0d6fcae089c544fddfa7f2c121503f94774256a29ed56407818c0",
     "series_bytes": 325584
   },
   {
@@ -3118,7 +3118,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-44-44201.json",
-    "series_sha256": "fde889580ff423dc4f885881875692b861ff04ab29307d2c3db00f038b0001b6",
+    "series_sha256": "c0156abaf93b6e1232ba48d6dd6102747ce72226570c1409b0bbe793a6260561",
     "series_bytes": 603708
   },
   {
@@ -3135,7 +3135,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-45-45201.json",
-    "series_sha256": "af17da6f6ea92eb5a19a5d9a91cdc2bd18126da520295c70add3b9d26d577879",
+    "series_sha256": "f137ce214fe6d0881c08342e6bdb39d137f747f0e9b8f9d3d1bb1a0805be8917",
     "series_bytes": 603706
   },
   {
@@ -3152,7 +3152,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-46-46201.json",
-    "series_sha256": "fabb8f7eb6e673993ff25814744e1f3b45142ba3be01724cbdce7ca63c57f4bd",
+    "series_sha256": "8dd9454c30b76c3e3182e0e6a5b134ba22bd343572a0468249d30847cbd4b135",
     "series_bytes": 606579
   },
   {
@@ -3169,7 +3169,7 @@
     "last_period": "2026-07-01",
     "source_base_years": [],
     "series_file": "series/retail-prices/JP-47-47201.json",
-    "series_sha256": "e6c6d4c60a3dc87cc538124dc6b2ebe2525412b7892ff90b027ca1d9ea33f1f8",
+    "series_sha256": "adfde3c15ebaecd832e2b88d36071fe7cc1ea7e3a4ab4d7b133ce6c0726b8ecc",
     "series_bytes": 603669
   },
   {
@@ -3186,7 +3186,7 @@
     "last_period": "2026-06-01",
     "source_base_years": [],
     "series_file": "series/welfare-reimbursement/JP.json",
-    "series_sha256": "d74b7b5bc66a020c1f448f269197b2cfd18995aebdcd24b92397989659b3a4e2",
+    "series_sha256": "08a19d0f43d36a36221ba0082bb5decd4f73170c255cbd6a93e2c19054de7815",
     "series_bytes": 7255
   }
 ]

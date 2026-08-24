@@ -7,7 +7,7 @@
   <title>Japan Welfare Research · RAH::AOI</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f8bd8'/%3E%3Cpath d='M32 50S10 38 10 22c0-8 10-12 16-5l6 7 6-7c6-7 16-3 16 5 0 16-22 28-22 28z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="./assets/style.css?v=2.0.0">
+  <link rel="stylesheet" href="./assets/style.css?v=2.2.2">
 </head>
 <body>
   <div class="page-shell">
@@ -58,9 +58,10 @@
 
     <div id="dataAlert" class="data-alert" hidden></div>
 
-    <section class="kpi-grid" id="kpiGrid" aria-live="polite"></section>
+    <section class="analysis-dashboard-shell" id="analysisDashboard">
+      <section class="kpi-grid" id="kpiGrid" aria-live="polite"></section>
 
-    <section class="card analysis-context-card">
+    <section class="card analysis-context-card analysis-control-card" id="analysisControls">
       <div class="analysis-context-head">
         <div class="analysis-title-block">
           <div class="title-line">
@@ -101,7 +102,9 @@
           </label>
         </div>
       </div>
+    </section>
 
+    <section class="card analysis-context-card analysis-evidence-card">
       <div id="rangeSummary" class="range-summary"></div>
 
       <section class="cost-evidence-inline" id="costEvidenceSection">
@@ -216,6 +219,7 @@
 
       </article>
     </section>
+    </section><!-- /analysis-dashboard-shell -->
 
 
     <section class="card policy-analysis-card" id="policyAnalysisSection">
@@ -307,6 +311,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="./assets/app.js?v=2.0.0"></script>
+  <script src="./assets/app.js?v=2.2.2"></script>
 </body>
 </html>
