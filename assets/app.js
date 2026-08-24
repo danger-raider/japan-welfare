@@ -1,5 +1,5 @@
 /*
- * Japan Welfare Research public UI v2.2.3.
+ * Japan Welfare Research public UI v2.2.4.
  *
  * Publication rules:
  * - observations are loaded lazily from Dataset x Region shards;
@@ -12,7 +12,7 @@
  */
 
 const DATASET = "cpi";
-const BUILD_VERSION = "2.2.3";
+const BUILD_VERSION = "2.2.4";
 
 const COLORS = {
   "cpi-total": "#2f8bd8",

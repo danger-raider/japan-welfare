@@ -2150,7 +2150,7 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
 
 
 /* --------------------------------------------------------------------------
-   JWR v2.2.3 final cleanup baseline
+   JWR v2.2.4 final cleanup baseline
    Regression-only pass: readability, stacking, scalable wrapping and KPI icons.
    No research/model/data behavior is changed here.
    -------------------------------------------------------------------------- */
@@ -2372,7 +2372,7 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
 }
 
 
-/* v2.2.3 shared public-site chrome */
+/* v2.2.4 shared public-site chrome */
 .global-site-header {
   min-height: 70px;
   height: auto;
