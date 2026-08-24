@@ -2150,7 +2150,7 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
 
 
 /* --------------------------------------------------------------------------
-   JWR v2.2.2 UI stabilization
+   JWR v2.2.3 final cleanup baseline
    Regression-only pass: readability, stacking, scalable wrapping and KPI icons.
    No research/model/data behavior is changed here.
    -------------------------------------------------------------------------- */
@@ -2369,4 +2369,35 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
   html[data-font-scale="4"] .analysis-dashboard-shell .chart-visual-card .period-summary-grid {
     grid-template-columns: repeat(3, minmax(0,1fr));
   }
+}
+
+
+/* v2.2.3 shared public-site chrome */
+.global-site-header {
+  min-height: 70px;
+  height: auto;
+  padding: 9px 0;
+  gap: 18px;
+  border-bottom: 1px solid rgba(207,225,238,.72);
+}
+.global-site-header .header-actions { min-width: 0; flex-wrap: wrap; justify-content: flex-end; }
+.global-nav { display:flex; align-items:center; justify-content:flex-end; gap:4px; flex-wrap:wrap; }
+.global-nav a {
+  color:#48627d; text-decoration:none; font-size:calc(11px * var(--font-scale)); font-weight:700;
+  padding:7px 9px; border-radius:9px; white-space:nowrap;
+}
+.global-nav a:hover,.global-nav a:focus-visible { background:#eaf5ff; color:#1768ae; outline:none; }
+.global-nav .studio-link { color:#1768ae; }
+.global-site-footer { margin-top:28px; }
+.global-site-footer .footer-links { gap:18px; flex-wrap:wrap; }
+.global-site-footer .footer-links a { white-space:nowrap; }
+@media (max-width:1280px){
+  .global-site-header { align-items:flex-start; }
+  .global-site-header .header-actions { max-width:75%; }
+  .global-nav { order:3; width:100%; }
+}
+@media (max-width:820px){
+  .global-site-header { flex-direction:column; }
+  .global-site-header .header-actions { max-width:none; width:100%; justify-content:flex-start; }
+  .global-nav { justify-content:flex-start; overflow-x:auto; flex-wrap:nowrap; padding-bottom:2px; }
 }

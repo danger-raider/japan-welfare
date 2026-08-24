@@ -5,18 +5,34 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Detailed source and provenance information for Japan Welfare Research.">
   <title>Source details · Japan Welfare Research</title>
-  <link rel="stylesheet" href="./assets/style.css?v=2.2.2">
+  <link rel="stylesheet" href="./assets/style.css?v=2.2.3">
 </head>
 <body>
   <div class="page-shell details-shell">
-    <header class="site-header details-header">
+    <header class="site-header global-site-header">
       <a class="brand" href="./" aria-label="Japan Welfare Research home">
         <strong>RAH::<span>AOI</span></strong>
+        <small>INDEPENDENT OPEN-DATA RESEARCH</small>
       </a>
-      <div class="language-switch" aria-label="Language">
-        <button class="lang-pill" type="button" data-lang="ja">日本語</button>
-        <button class="lang-pill" type="button" data-lang="en">EN</button>
-        <button class="lang-pill" type="button" data-lang="uk">UA</button>
+      <div class="header-actions">
+        <nav class="global-nav" aria-label="Primary navigation">
+          <a href="./" data-i18n="navDashboard">Dashboard</a>
+          <a href="./docs/data.html" data-i18n="navData">Data</a>
+          <a href="./docs/methodology.html" data-i18n="navMethod">Methodology</a>
+          <a href="./docs/glossary.html" data-i18n="navGlossary">Glossary</a>
+          <a href="./docs/changelog.html" data-i18n="navHistory">History</a>
+          <a class="studio-link" href="https://aoi.itworldit.com/" target="_blank" rel="noopener" data-i18n="navStudio">Studio ↗</a>
+        </nav>
+        <div class="font-controls" aria-label="Text size">
+          <button id="fontDecrease" class="font-button" type="button" title="Smaller text">A−</button>
+          <button id="fontReset" class="font-button active" type="button" title="Default text size">A</button>
+          <button id="fontIncrease" class="font-button" type="button" title="Larger text">A＋</button>
+        </div>
+        <nav class="header-nav" aria-label="Language">
+          <button class="lang-pill active" data-lang="ja" type="button">日本語</button>
+          <button class="lang-pill" data-lang="en" type="button">English</button>
+          <button class="lang-pill" data-lang="uk" type="button">Українська</button>
+        </nav>
       </div>
     </header>
 
@@ -28,7 +44,6 @@
           <h1 data-i18n="title">出典とデータ範囲の詳細</h1>
           <p data-i18n="subtitle">公開されている値について、地域、基準年、出典、取得時点を確認できます。</p>
         </div>
-        <span id="detailsVersion" class="product-version">JWR v—</span>
       </div>
 
       <section class="details-grid">
@@ -71,14 +86,30 @@
       </section>
     </main>
 
-    <footer class="site-footer details-footer">
+    <footer class="site-footer global-site-footer">
+      <div class="footer-brand">
+        <div class="mini-aoi">♥</div>
+        <div>
+          <strong>RAH::AOI · Robot Aoi's Heart</strong>
+          <p>心と技術で、より良い未来を。<br>Independent technology &amp; research studio.</p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Research documents">
+        <a href="./docs/data.html">▣ <span data-i18n="footerData">Data</span></a>
+        <a href="./docs/methodology.html">⚗ <span data-i18n="footerMethod">Methodology</span></a>
+        <a href="./docs/glossary.html">▤ <span data-i18n="footerTerms">Glossary</span></a>
+        <a href="./docs/changelog.html">↻ <span data-i18n="footerHistory">History</span></a>
+        <a href="https://aoi.itworldit.com/" target="_blank" rel="noopener">◇ <span data-i18n="navStudio">Studio ↗</span></a>
+      </nav>
       <div class="footer-legal">
         <strong>Independent research project.</strong>
-        <span data-i18n="notOfficial">厚生労働省、e-Stat、日本政府の公式サイトではありません。</span>
-        <span>Developed by Dmytro Haponiuk · The Heart of Robot Aoi.</span>
+        <span data-i18n="notOfficial">Not affiliated with MHLW, e-Stat or the Government of Japan.</span>
+        <span>Developed by Dmytro Haponiuk · RAH::AOI.</span>
+        <span id="productVersion" class="product-version" data-version>JWR v—</span>
+        <span id="visitCounter" class="visit-counter" hidden></span>
       </div>
     </footer>
   </div>
-  <script src="./assets/details.js?v=2.2.2"></script>
+  <script src="./assets/details.js?v=2.2.3"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 /*
- * Japan Welfare Research public UI v2.2.2.
+ * Japan Welfare Research public UI v2.2.3.
  *
  * Publication rules:
  * - observations are loaded lazily from Dataset x Region shards;
@@ -12,7 +12,7 @@
  */
 
 const DATASET = "cpi";
-const BUILD_VERSION = "2.2.2";
+const BUILD_VERSION = "2.2.3";
 
 const COLORS = {
   "cpi-total": "#2f8bd8",
@@ -128,6 +128,10 @@ const I18N = {
     minimumWageExplain:"Законодавчо встановлена регіональна мінімальна погодинна оплата. Це не середня зарплата і не зарплата працівників соціальної сфери.", weightedWageExplain:"Зважене середнє регіональних мінімальних ставок по Японії. Це не єдина загальнонаціональна мінімальна ставка.", fiscalYear:"FY", linkedTo:"Пов’язано з категорією CPI", labourContext:"Контекст вартості праці", noExactPrefWithCity:"Немає точного CPI префектури · є дані столиці префектури", electricityComparable:"Офіційна специфікація 3511 «Електроенергія» змінилася у січні 2025 року, тому для коректного порівняння JWR показує цей ряд лише з 2025 року (поточна специфікація: 402 кВт·год/міс).", indicatorInfo:"Про цей показник", dataCoverageTitle:"Покриття даними", retailPrices:"Роздрібні ціни", welfareReimbursement:"Компенсації welfare-сервісів", welfareRules:"Правила, add-ons і staffing", exactSeries:"Точний ряд", parentPrefCoverage:"Значення батьківської префектури", capitalCityCoverage:"Ціновий контекст столиці префектури", cityCoverage:"Міські ціни", notConnectedYet:"Ще не підключено", noCoverage:"Для цього scope даних немає", contextFor:"Контекст"
   }
 };
+
+Object.assign(I18N.ja,{navDashboard:"ダッシュボード",navData:"データ",navMethod:"方法論",navGlossary:"用語集",navHistory:"更新履歴",navStudio:"スタジオ ↗"});
+Object.assign(I18N.en,{navDashboard:"Dashboard",navData:"Data",navMethod:"Methodology",navGlossary:"Glossary",navHistory:"History",navStudio:"Studio ↗"});
+Object.assign(I18N.uk,{navDashboard:"Dashboard",navData:"Дані",navMethod:"Методологія",navGlossary:"Глосарій",navHistory:"Історія",navStudio:"Студія ↗"});
 
 Object.assign(I18N.ja,{
   policyKicker:"MHLW POLICY × COST PRESSURE",policyComparisonTitle:"価格圧力と厚労省の全体改定",policyComparisonSubtitle:"Gap Proxy は選択地域の総合CPIだけを、同じ利用可能期間の厚労省全国ベンチマークと比較します。個別CPI分類を報酬と直接対応させません。",nationalPolicy:"全国ベンチマーク · 地域によらず共通",cpiPressureMetric:"総合CPIの変化",reimbursementMetric:"厚労省 全体改定ベンチマーク",gapProxyMetric:"価格圧力ギャップ（参考）",aboutGapProxy:"この指標について",gapProxyHelp:"選択地域の総合CPIの変化率から、同期間の厚労省全国ベンチマークの変化率を差し引きます。個別の食料・住居などのCPI分類は Gap Proxy に使いません。プラスは総合的な価格圧力の伸びが速かったことを示します。事業所の赤字・損失ではありません。",percentagePointHelp:"pt = パーセントポイント。例: 3.9% − 1.8% = 2.1 pt。",nationalBenchmarkHelp:"日本全国で共通です。制度全体の公表改定率であり、都市別・サービス別の支払単価ではありません。",

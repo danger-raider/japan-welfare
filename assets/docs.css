@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:linear-gradient(145deg,#f8fcff,var(--bg));color:var(--ink);font-family:Inter,"Noto Sans JP","Yu Gothic UI","Segoe UI",system-ui,sans-serif;line-height:1.7}
 a{color:#287bb7}
-.docs-shell{width:min(980px,calc(100% - 40px));margin:0 auto;padding-bottom:56px}
+.docs-shell{width:min(1200px,calc(100% - 40px));margin:0 auto;padding-bottom:56px}
 .docs-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .docs-brand{text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.08em}.docs-brand span{color:var(--blue)}
 .docs-nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -20,3 +20,12 @@ a{color:#287bb7}
 .docs-footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 ul{padding-left:22px}
 @media(max-width:700px){.docs-header{align-items:flex-start;flex-direction:column}.docs-nav{width:100%}.docs-card{padding:20px}}
+
+
+/* v2.2.3: header/footer are shared with the dashboard through style.css. */
+.docs-shell .global-site-header,.docs-shell .global-site-footer{width:100%}
+.docs-shell .docs-hero,.docs-shell .docs-card{font-size:calc(16px * var(--font-scale,1))}
+.docs-shell .docs-hero h1{font-size:clamp(calc(24px * var(--font-scale,1)),3vw,calc(34px * var(--font-scale,1)))}
+.docs-shell .docs-card h2{font-size:calc(22px * var(--font-scale,1))}
+.docs-shell .docs-card h3{font-size:calc(17px * var(--font-scale,1))}
+.docs-header,.docs-footer{display:none!important}

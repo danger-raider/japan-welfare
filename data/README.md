@@ -1,5 +1,9 @@
-# Public validated data
+# Japan Welfare Research public data
 
-`observations.json` is produced by the local validated export pipeline.
-v1.6 intentionally does not fabricate CPI values. The UI displays an explicit error/empty state if the export is missing.
-`prefectures.json` contains geographic navigation metadata only; `status` is independent from statistical availability.
+This directory is generated from validated PostgreSQL observations.
+
+Current publication architecture: Dataset × Region shards. The browser loads only the selected shard under `series/<dataset>/<region>.json`. `catalog.json`, `coverage.json`, `policy.json` and `snapshot.json` describe one coherent public cut with integrity metadata.
+
+The legacy monolithic `observations.json` is intentionally forbidden and must not be published. Missing regional coverage is represented explicitly; national or city data are never silently substituted for another geographic level.
+
+RAH::AOI · Japan Welfare Research

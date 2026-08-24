@@ -1,8 +1,8 @@
 {
     "schema_version":  1,
-    "snapshot_id":  "20260824T122016Z",
-    "generated_at":  "2026-08-24T12:20:16.319777+00:00",
-    "product_version":  "2.2.2",
+    "snapshot_id":  "20260824T134122Z",
+    "generated_at":  "2026-08-24T13:41:22.039268+00:00",
+    "product_version":  "2.2.3",
     "total_observations":  207592,
     "available_scopes":  144,
     "series_files":  144,
@@ -12,7 +12,7 @@
                      "retail-prices",
                      "welfare-reimbursement"
                  ],
-    "catalog_sha256":  "fb0f8121ce7c60b8f31ece00e4dc39dc9fccd839834dfd8b493aa107fe24c331",
+    "catalog_sha256":  "4e6229e78b6541ced63ece022219ff42629f1b8ecb21f748ac84f11efce2a393",
     "coverage_sha256":  "3d219c06dcc0a9ff647ac6e1ad922a76f3ce5bb3a46a59b27ec019d7d96fb137",
     "policy_sha256":  "bbe29ba1e339233a6ec5a2a2ee3ce8b62cc452103bb9ba3273b35f9fc68a3048",
     "policy_status":  "available",
