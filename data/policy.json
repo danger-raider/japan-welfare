@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "status": "available",
   "scope": "JP",
   "publisher": "Ministry of Health, Labour and Welfare",
@@ -50,6 +50,36 @@
       "url": "https://www.mhlw.go.jp/content/12200000/001658031.pdf",
       "title_ja": "令和８年度 障害福祉サービス費等の報酬算定構造",
       "title_en": "FY2026 disability welfare service reimbursement calculation structure"
+    },
+    "food_2015_revision": {
+      "url": "https://www.mhlw.go.jp/stf/shingi2/0000076833.html",
+      "title_ja": "第15回 障害福祉サービス等報酬改定検討チーム 議事録（2015年2月12日）",
+      "title_en": "MHLW reimbursement revision team meeting 15 (12 Feb 2015): meal provision add-on revision",
+      "title_uk": "MHLW: перегляд надбавки за організацію харчування (2015)"
+    },
+    "transport_2018_revision": {
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-12201000-Shakaiengokyokushougaihokenfukushibu-Kikakuka/0000202403.pdf",
+      "title_ja": "平成30年度障害福祉サービス等報酬改定の概要",
+      "title_en": "Overview of the FY2018 disability welfare service reimbursement revision",
+      "title_uk": "MHLW: огляд перегляду reimbursement FY2018"
+    },
+    "transport_requirements_reference": {
+      "url": "https://www.mhlw.go.jp/content/12401000/001162299.pdf",
+      "title_ja": "送迎加算について（論点 参考資料②）",
+      "title_en": "MHLW reference material: transportation add-on requirements",
+      "title_uk": "MHLW: довідкові вимоги до транспортної надбавки"
+    },
+    "structure_2021": {
+      "url": "https://www.mhlw.go.jp/content/12200000/000769545.pdf",
+      "title_ja": "令和3年度 就労継続支援B型 サービスコード表",
+      "title_en": "FY2021 Employment Continuation Support Type B service code table",
+      "title_uk": "FY2021 таблиця кодів послуг Employment Continuation Support Type B"
+    },
+    "transport_2015_revision": {
+      "url": "https://www.mhlw.go.jp/content/12204500/27gaiyou02.pdf",
+      "title_ja": "平成27年度障害福祉サービス等報酬改定 骨子版",
+      "title_en": "FY2015 disability welfare service reimbursement revision outline",
+      "title_uk": "MHLW: огляд перегляду reimbursement FY2015"
     }
   },
   "revision_reference": [
@@ -10022,6 +10052,51 @@
       "summary_uk": "+120 одиниць/місяць за виконання офіційних умов щодо персоналу.",
       "summary_ja": "所定の要件を満たす場合、1月につき120単位を加算。",
       "source_key": "current_structure_2026"
+    },
+    {
+      "code": "b-meal-provision-system-add-on",
+      "service_code": "employment-support-b",
+      "effective_date": "2026-06-01",
+      "kind": "add-on",
+      "units": 30,
+      "unit": "units/day",
+      "title_ja": "食事提供体制加算",
+      "title_en": "Meal provision system add-on",
+      "title_uk": "Надбавка за організацію харчування",
+      "summary_ja": "低所得者等への食事提供について、届出を行い、献立の栄養確認、摂食量記録、概ね6か月ごとの体重又はBMI記録等の要件を満たす場合、1日30単位。令和9年3月31日までの時限措置。",
+      "summary_en": "30 units/day for eligible meal provision to low-income etc. users where the provider files the required notice and meets the current nutrition/menu review, intake-record and roughly six-monthly weight/BMI record conditions. Temporary measure through 31 March 2027.",
+      "summary_uk": "30 од./день для належної організації харчування користувачів із низьким доходом тощо, якщо подано необхідне повідомлення та виконано чинні вимоги щодо перевірки меню фахівцем з харчування, обліку спожитої їжі й приблизно піврічної фіксації ваги/BMI. Тимчасова норма до 31.03.2027.",
+      "source_key": "b_type_regulation"
+    },
+    {
+      "code": "b-transport-add-on-i",
+      "service_code": "employment-support-b",
+      "effective_date": "2026-06-01",
+      "kind": "add-on",
+      "units": 21,
+      "unit": "units/one-way-trip",
+      "title_ja": "送迎加算（Ⅰ）",
+      "title_en": "Transportation add-on (I)",
+      "title_uk": "Транспортна надбавка (I)",
+      "summary_ja": "片道21単位。原則として1回の送迎につき平均10人以上（定員20人未満は平均定員50%以上）が利用し、かつ週3回以上の送迎を実施する要件。",
+      "summary_en": "21 units per one-way trip. The reference requirements include an average of at least 10 users per trip (for capacity under 20: at least 50% of capacity) and at least three transport operations per week.",
+      "summary_uk": "21 од. за поїздку в один бік. Довідкові вимоги включають у середньому щонайменше 10 користувачів за поїздку (для місткості <20: щонайменше 50% місткості) та транспорт щонайменше 3 рази на тиждень.",
+      "source_key": "b_type_regulation"
+    },
+    {
+      "code": "b-transport-add-on-ii",
+      "service_code": "employment-support-b",
+      "effective_date": "2026-06-01",
+      "kind": "add-on",
+      "units": 10,
+      "unit": "units/one-way-trip",
+      "title_ja": "送迎加算（Ⅱ）",
+      "title_en": "Transportation add-on (II)",
+      "title_uk": "Транспортна надбавка (II)",
+      "summary_ja": "片道10単位。送迎人数要件又は週3回以上の実施要件のいずれかを満たす区分。",
+      "summary_en": "10 units per one-way trip. This tier applies where one of the two reference conditions is met: the user-volume threshold or at least three transport operations per week.",
+      "summary_uk": "10 од. за поїздку в один бік. Цей рівень застосовується, коли виконується одна з двох довідкових умов: поріг кількості користувачів або транспорт щонайменше 3 рази на тиждень.",
+      "source_key": "b_type_regulation"
     }
   ],
   "services": [
@@ -10069,5 +10144,202 @@
       "description_uk": "Місячна базова кількість одиниць залежить від показника утримання працевлаштування.",
       "description_ja": "月額の基本報酬は就労定着率によって異なります。"
     }
-  ]
+  ],
+  "add_on_economics": {
+    "schema_version": 1,
+    "service_code": "employment-support-b",
+    "effective_context": "FY2026",
+    "methodology": {
+      "ja": "加算の単位数・算定要件と、関連する公的な価格指標を同じ画面で比較する。価格指標は関連コスト圧力の文脈であり、事業所の実コストや損益を表すものではない。MHLWの単位を未検証の円換算へ変換しない。",
+      "en": "Compare add-on units and eligibility requirements with related official price-pressure indicators. Price indicators are contextual evidence, not provider accounting costs or profit/loss. MHLW units are not converted to yen without a verified official mapping.",
+      "uk": "Порівнюємо одиниці надбавки та умови її отримання з пов’язаними офіційними показниками цінового тиску. Цінові показники є контекстом витрат, а не бухгалтерськими витратами чи прибутком/збитком закладу. Одиниці MHLW не переводимо в єни без перевіреної офіційної відповідності."
+    },
+    "cases": [
+      {
+        "code": "meal-provision",
+        "service_code": "employment-support-b",
+        "rule_codes": [
+          "b-meal-provision-system-add-on"
+        ],
+        "title_ja": "食事提供体制加算",
+        "title_en": "Meal provision system add-on",
+        "title_uk": "Надбавка за організацію харчування",
+        "current_label_ja": "30単位／日",
+        "current_label_en": "30 units/day",
+        "current_label_uk": "30 од./день",
+        "valid_through": "2027-03-31",
+        "source_key": "b_type_regulation",
+        "history_source_keys": [
+          "food_2015_revision",
+          "structure_2021",
+          "b_type_regulation"
+        ],
+        "history": [
+          {
+            "as_of": "2015-02-12",
+            "label_ja": "FY2015改定前（2015-02時点）",
+            "label_en": "Before FY2015 revision (as of 2015-02)",
+            "label_uk": "До перегляду FY2015 (станом на 2015-02)",
+            "units": 42,
+            "unit": "units/day",
+            "evidence": "official-pre-revision-reference"
+          },
+          {
+            "effective_date": "2015-04-01",
+            "units": 30,
+            "unit": "units/day",
+            "evidence": "official-revision"
+          },
+          {
+            "effective_date": "2021-04-01",
+            "label_ja": "FY2021",
+            "label_en": "FY2021",
+            "label_uk": "FY2021",
+            "units": 30,
+            "unit": "units/day",
+            "evidence": "official-structure"
+          },
+          {
+            "as_of": "2026-08-25",
+            "label_ja": "現行 FY2026",
+            "label_en": "Current FY2026",
+            "label_uk": "Чинний FY2026",
+            "units": 30,
+            "unit": "units/day",
+            "evidence": "current-regulation"
+          }
+        ],
+        "requirements": [
+          {
+            "ja": "低所得者等で、支援計画等に食事提供が位置付けられている対象利用者。",
+            "en": "Eligible low-income etc. user for whom meal provision is included in the support plan or otherwise covered by the rule.",
+            "uk": "Користувач із низьким доходом тощо, для якого надання харчування передбачене планом підтримки або іншою умовою правила."
+          },
+          {
+            "ja": "事業所の責任で、調理員による提供又は第三者への調理委託等の食事提供体制を整え、所定の届出を行う。",
+            "en": "The provider establishes meal provision under its responsibility, using its cook or contracted cooking, and files the required notice.",
+            "uk": "Заклад під власну відповідальність організовує харчування через свого кухаря або зовнішнього підрядника та подає необхідне повідомлення."
+          },
+          {
+            "ja": "管理栄養士又は栄養士が献立を確認する。",
+            "en": "A registered dietitian or dietitian reviews the menu, as staff or through external cooperation.",
+            "uk": "Меню перевіряє зареєстрований дієтолог або дієтолог, штатно чи через зовнішню співпрацю."
+          },
+          {
+            "ja": "食事提供時に利用者ごとの摂食量を記録する。",
+            "en": "Record each user’s food intake when a meal is provided.",
+            "uk": "Під час надання їжі фіксувати обсяг споживання для кожного користувача."
+          },
+          {
+            "ja": "利用者ごとの体重又はBMIを概ね6か月に1回記録する。",
+            "en": "Record each user’s weight or BMI roughly once every six months.",
+            "uk": "Приблизно раз на шість місяців фіксувати вагу або BMI кожного користувача."
+          }
+        ],
+        "linked_evidence": {
+          "cpi_indicator": "cpi-food",
+          "retail_dataset": "retail-prices",
+          "retail_indicator": "retail-rice-koshihikari"
+        },
+        "caveat_ja": "食事提供体制加算は食材費そのものを1対1で補填する制度ではありません。食料CPIと米価格は関連するコスト圧力の参考です。",
+        "caveat_en": "This add-on is not a one-for-one reimbursement of food ingredients. Food CPI and rice prices are related cost-pressure context only.",
+        "caveat_uk": "Ця надбавка не є прямою компенсацією вартості продуктів 1:1. CPI продуктів і ціна рису показуються лише як пов’язаний контекст цінового тиску."
+      },
+      {
+        "code": "transportation",
+        "service_code": "employment-support-b",
+        "rule_codes": [
+          "b-transport-add-on-i",
+          "b-transport-add-on-ii"
+        ],
+        "title_ja": "送迎加算",
+        "title_en": "Transportation add-on",
+        "title_uk": "Транспортна надбавка",
+        "current_label_ja": "Ⅰ 21 / Ⅱ 10単位・片道",
+        "current_label_en": "I 21 / II 10 units · one way",
+        "current_label_uk": "I 21 / II 10 од. · в один бік",
+        "source_key": "b_type_regulation",
+        "requirements_source_key": "transport_requirements_reference",
+        "history_source_keys": [
+          "transport_2015_revision",
+          "transport_2018_revision",
+          "structure_2021",
+          "b_type_regulation"
+        ],
+        "history": [
+          {
+            "effective_date": "2015-04-01",
+            "label_ja": "FY2015",
+            "label_en": "FY2015",
+            "label_uk": "FY2015",
+            "units_i": 27,
+            "units_ii": 13,
+            "unit": "units/one-way-trip",
+            "evidence": "official-structure"
+          },
+          {
+            "effective_date": "2018-04-01",
+            "label_ja": "FY2018",
+            "label_en": "FY2018",
+            "label_uk": "FY2018",
+            "units_i": 21,
+            "units_ii": 10,
+            "unit": "units/one-way-trip",
+            "evidence": "official-revision"
+          },
+          {
+            "effective_date": "2021-04-01",
+            "label_ja": "FY2021",
+            "label_en": "FY2021",
+            "label_uk": "FY2021",
+            "units_i": 21,
+            "units_ii": 10,
+            "unit": "units/one-way-trip",
+            "evidence": "official-structure"
+          },
+          {
+            "as_of": "2026-08-25",
+            "label_ja": "現行 FY2026",
+            "label_en": "Current FY2026",
+            "label_uk": "Чинний FY2026",
+            "units_i": 21,
+            "units_ii": 10,
+            "unit": "units/one-way-trip",
+            "evidence": "current-regulation"
+          }
+        ],
+        "requirements": [
+          {
+            "ja": "所定の送迎を実施する事業所として届出を行い、利用者の居宅等と事業所等の間を送迎する。",
+            "en": "File the required notice as a provider conducting eligible transport and carry users between their home etc. and the service site under the rule.",
+            "uk": "Подати необхідне повідомлення як заклад, що здійснює передбачене правилами перевезення, і перевозити користувачів між домом тощо та місцем надання послуги."
+          },
+          {
+            "ja": "送迎加算（Ⅰ）：1回平均10人以上（定員20人未満は平均定員50%以上）かつ週3回以上。",
+            "en": "Add-on I: average at least 10 users per trip (capacity under 20: at least 50% of capacity) and at least three transport operations per week.",
+            "uk": "Надбавка I: у середньому щонайменше 10 користувачів за поїздку (для місткості <20: щонайменше 50% місткості) і транспорт щонайменше 3 рази на тиждень."
+          },
+          {
+            "ja": "送迎加算（Ⅱ）：人数要件又は週3回以上の実施要件のいずれかを満たす。",
+            "en": "Add-on II: meet either the user-volume condition or the at-least-three-times-per-week condition.",
+            "uk": "Надбавка II: виконати або умову щодо кількості користувачів, або умову перевезення щонайменше 3 рази на тиждень."
+          },
+          {
+            "ja": "同一敷地内等の送迎では、該当する場合に所定単位数の70%を算定する。",
+            "en": "For same-site transport situations covered by the rule, 70% of the prescribed units applies.",
+            "uk": "Для передбачених правилом перевезень у межах того самого майданчика застосовується 70% установлених одиниць."
+          }
+        ],
+        "linked_evidence": {
+          "cpi_indicator": "cpi-transport-communication",
+          "retail_dataset": "retail-prices",
+          "retail_indicator": "retail-gasoline"
+        },
+        "caveat_ja": "ガソリン価格は送迎コストの一部にすぎません。人件費、車両、保険、整備等はこの比較に含まれません。",
+        "caveat_en": "Gasoline is only one component of transport cost. Labour, vehicles, insurance, maintenance and other costs are not included in this comparison.",
+        "caveat_uk": "Бензин є лише однією складовою транспортних витрат. Праця, автомобілі, страхування, обслуговування та інші витрати в це порівняння не входять."
+      }
+    ],
+    "actual_as_of": "2026-08-25"
+  }
 }

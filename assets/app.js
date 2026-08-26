@@ -1,5 +1,5 @@
 /*
- * Japan Welfare Research public UI v2.2.4.
+ * Japan Welfare Research public UI v2.3.0.
  *
  * Publication rules:
  * - observations are loaded lazily from Dataset x Region shards;
@@ -12,7 +12,7 @@
  */
 
 const DATASET = "cpi";
-const BUILD_VERSION = "2.2.4";
+const BUILD_VERSION = "2.3.3";
 
 const COLORS = {
   "cpi-total": "#2f8bd8",
@@ -146,6 +146,23 @@ Object.assign(I18N.uk,{
   policyDetailsKicker:"MHLW REIMBURSEMENT STRUCTURE",policyDetailsTitle:"Як влаштовані welfare-тарифи MHLW",policyDetailsSubtitle:"Окремо від національного benchmark показуємо чинні базові таблиці для чотирьох employment-support services, а також ключові надбавки та зниження.",currentPolicy2026:"Чинна структура · FY2026",revisionHistoryTitle:"Історія системних переглядів",revisionHistoryExplain:"Headline-відсотки описують зміну системи в цілому. Вони не гарантують однакову зміну доходу кожного provider.",serviceReferenceTitle:"Чинна структура тарифів за послугою",serviceLabel:"Послуга",feeCategoryLabel:"Категорія тарифу",capacityLabel:"Місткість",keyRulesTitle:"Ключові надбавки / зниження",keyRulesCaveat:"Це не повний billing-code catalog. Показані правила, важливі для розуміння структури.",unitsCaveat:"MHLW «units» не є єнами. Фактична сума залежить від офіційної регіональної/сервісної вартості одиниці, add-ons, reductions та реального обсягу послуг. JWR не підставляє неперевірену регіональну конверсію.",conditionLabel:"Умова",unitsLabel:"Одиниці",sourceLabelShort:"Офіційне джерело",allFeeCategories:"Усі",policyNoData:"Дані про reimbursement policy ще не імпортовано.",policyCommonPeriod:"Спільний період порівняння",policyPriceFaster:"Вибраний ціновий показник зростав швидше за національний орієнтир MHLW.",policyReimbursementFaster:"Національний орієнтир MHLW зростав швидше за вибраний ціновий показник.",policyNear:"На вибраному проміжку темпи зміни двох довідкових показників близькі.",referenceIndexNote:"Національний benchmark є аналітичним індексом, складеним з опублікованих MHLW загальносистемних ставок перегляду. Це не тариф конкретної послуги.",noServiceRates:"Для цієї послуги чинну довідкову таблицю не імпортовано.",visitCount:"Переглядів",visitCount30d:"Відвідування · 30 днів",analyticsSynced:"Остання синхронізація"
 });
 
+
+Object.assign(I18N.ja,{
+  addonEconomicsKicker:"MHLW ADD-ONS × RELATED COST PRESSURE",addonEconomicsTitle:"加算 × 関連コスト圧力",addonEconomicsSubtitle:"加算の現行単位数・算定要件と、選択地域・期間における関連する公的価格指標を並べて確認します。",addonEconomicsService:"最初のケース · 就労継続支援B型",addonEconomicsCaveat:"研究上の比較であり、事業所の損益計算ではありません。MHLWの単位は円ではなく、関連CPI・価格は個別事業所の実コストそのものではありません。",
+  addonCurrent:"現行加算",addonHistory:"単位数の推移",addonRequirements:"主な算定要件",addonRelatedPressure:"関連コスト圧力",addonCpiEvidence:"関連CPI",addonRetailEvidence:"関連小売価格",addonNoExactCpi:"選択地域の正確な該当CPI系列はありません",addonNoRetail:"対応する都市小売価格は選択期間で利用できません",addonSource:"厚労省公式資料",addonValidThrough:"適用期限",addonSelectedPeriod:"選択期間",addonUnchanged:"選択期間で確認できる加算単位は据え置き",addonUnitsNotYen:"単位数と価格変化率は直接差し引きしません。",
+  addonCpiFood:"食料CPI",addonCpiTransport:"交通・通信CPI",addonRice:"コシヒカリ米 5kg",addonGasoline:"ガソリン 1L",addonPartial:"利用可能期間のみ",addonHistoryKnown:"公式資料で確認できた主な節目",addonHistorySource:"改定履歴資料"
+});
+Object.assign(I18N.en,{
+  addonEconomicsKicker:"MHLW ADD-ONS × RELATED COST PRESSURE",addonEconomicsTitle:"Add-on reimbursement × related cost pressure",addonEconomicsSubtitle:"Compare current add-on units and eligibility requirements with related official price indicators for the selected scope and period.",addonEconomicsService:"First cases · Employment Support Type B",addonEconomicsCaveat:"This is a research comparison, not provider profit/loss accounting. MHLW units are not yen, and related CPI/prices are not the actual costs of a specific provider.",
+  addonCurrent:"Current add-on",addonHistory:"Unit history",addonRequirements:"Key eligibility requirements",addonRelatedPressure:"Related cost pressure",addonCpiEvidence:"Related CPI",addonRetailEvidence:"Related retail price",addonNoExactCpi:"No exact matching CPI series is available for the selected geography",addonNoRetail:"No matching city retail-price evidence is available in the selected period",addonSource:"Official MHLW source",addonValidThrough:"Valid through",addonSelectedPeriod:"Selected period",addonUnchanged:"The verified add-on unit reference is unchanged over the selected period",addonUnitsNotYen:"Units and price percentages are not subtracted from each other.",
+  addonCpiFood:"Food CPI",addonCpiTransport:"Transport & communication CPI",addonRice:"Koshihikari rice 5 kg",addonGasoline:"Gasoline 1 L",addonPartial:"Available period only",addonHistoryKnown:"Key milestones verified in official materials",addonHistorySource:"Revision history source"
+});
+Object.assign(I18N.uk,{
+  addonEconomicsKicker:"MHLW ADD-ONS × RELATED COST PRESSURE",addonEconomicsTitle:"Надбавки MHLW × пов’язані витрати",addonEconomicsSubtitle:"Порівнюємо чинні одиниці та вимоги до надбавок із пов’язаними офіційними показниками цінового тиску за вибраним регіоном і періодом.",addonEconomicsService:"Перші кейси · Employment Support Type B",addonEconomicsCaveat:"Це дослідницьке зіставлення, а не розрахунок прибутку/збитку закладу. MHLW units не є єнами, а пов’язані CPI/ціни не дорівнюють фактичним витратам конкретного provider.",
+  addonCurrent:"Чинна надбавка",addonHistory:"Історія одиниць",addonRequirements:"Ключові вимоги",addonRelatedPressure:"Пов’язаний ціновий тиск",addonCpiEvidence:"Пов’язаний CPI",addonRetailEvidence:"Пов’язана роздрібна ціна",addonNoExactCpi:"Для вибраної географії немає точного відповідного CPI-ряду",addonNoRetail:"Для вибраного періоду немає відповідної міської роздрібної ціни",addonSource:"Офіційне джерело MHLW",addonValidThrough:"Чинне до",addonSelectedPeriod:"Вибраний період",addonUnchanged:"Перевірена кількість одиниць надбавки в межах вибраного періоду не змінювалася",addonUnitsNotYen:"Одиниці та відсотки зміни цін не віднімаються один від одного.",
+  addonCpiFood:"CPI продуктів",addonCpiTransport:"CPI транспорту і зв’язку",addonRice:"Рис Koshihikari 5 кг",addonGasoline:"Бензин 1 л",addonPartial:"Лише доступний період",addonHistoryKnown:"Ключові етапи, підтверджені офіційними матеріалами",addonHistorySource:"Джерело історії переглядів"
+});
+
 let language = localStorage.getItem("jwr-language") || "ja";
 let coverage = [];
 let catalog = [];
@@ -155,6 +172,7 @@ let productVersion = BUILD_VERSION;
 let snapshotId = "—";
 let policyData = {};
 let analyticsConfig = {enabled:false};
+let addonRenderSerial = 0;
 const scopeCache = new Map();
 const datasetScopeCache = new Map();
 const rangeByScope = new Map();
@@ -852,6 +870,64 @@ function renderPolicyServiceBrowser(options={}){
   const rules=(policyData.rules||[]).filter(rule=>rule.service_code===serviceCode);
   rulesHost.innerHTML=rules.length?rules.map(rule=>`<article class="policy-rule-item"><div><strong>${_esc(_ruleTitle(rule))}</strong><span>${_esc(rule.kind||'rule')}</span></div><p>${_esc(_ruleSummary(rule))}</p></article>`).join(''):`<div class="policy-rate-empty">—</div>`;
 }
+function _localizedField(row,base){
+  if(!row)return '';
+  return language==='ja'?(row[`${base}_ja`]||row[`${base}_en`]||''):language==='uk'?(row[`${base}_uk`]||row[`${base}_en`]||''):(row[`${base}_en`]||row[`${base}_ja`]||'');
+}
+function _addonPctRows(rows,indicator){
+  const slice=costEvidenceSlice(rows,indicator);
+  if(!slice.series.length)return {slice,pct:null,first:null,last:null};
+  const first=slice.series[0],last=slice.series.at(-1);
+  return {slice,pct:_pct(first.value,last.value),first,last};
+}
+function _addonHistoryLabel(row,caseCode){
+  const label=_localizedField(row,'label')||String(row.effective_date||row.as_of||'').slice(0,7);
+  if(caseCode==='transportation')return `${label} · I ${Number(row.units_i).toLocaleString()} / II ${Number(row.units_ii).toLocaleString()}`;
+  return `${label} · ${Number(row.units).toLocaleString()}`;
+}
+function _addonEvidenceMetric(title,data,formatter){
+  if(!data.first||!data.last)return `<div class="addon-evidence-metric addon-evidence-empty"><span>${_esc(title)}</span><strong>—</strong></div>`;
+  const partial=data.slice.partial?`<small>${_esc(tr('addonPartial'))}</small>`:'';
+  return `<div class="addon-evidence-metric"><span>${_esc(title)}</span><strong>${_esc(formatter(data.first))} → ${_esc(formatter(data.last))}</strong><b class="${data.pct!=null&&data.pct>=0?'up':'down'}">${_esc(_formatSigned(data.pct))}</b><small>${_esc(String(data.first.date).slice(0,7))} → ${_esc(String(data.last.date).slice(0,7))}</small>${partial}</div>`;
+}
+async function renderAddonEconomics(){
+  const host=$('addonEconomicsGrid');if(!host)return;
+  const serial=++addonRenderSerial;
+  const cases=policyData?.add_on_economics?.cases||[];
+  if(!cases.length){host.innerHTML=`<div class="policy-rate-empty">${_esc(tr('policyNoData'))}</div>`;return;}
+  const targets=costEvidenceTargets();
+  let retailRows=[];
+  if(targets.retail)retailRows=await loadDatasetObservations('retail-prices',targets.retail);
+  if(serial!==addonRenderSerial)return;
+  const cards=[];
+  for(const item of cases){
+    const linked=item.linked_evidence||{};
+    const cpiData=_addonPctRows(currentObservations,linked.cpi_indicator);
+    const retailData=_addonPctRows(retailRows,linked.retail_indicator);
+    const title=_localizedField(item,'title')||item.code;
+    const current=_localizedField(item,'current_label')||'—';
+    const caveat=_localizedField(item,'caveat');
+    const requirements=(item.requirements||[]).map(row=>language==='ja'?(row.ja||row.en||''):language==='uk'?(row.uk||row.en||''):(row.en||row.ja||''));
+    const history=(item.history||[]).map(row=>`<span>${_esc(_addonHistoryLabel(row,item.code))}</span>`).join('');
+    const cpiTitle=item.code==='meal-provision'?tr('addonCpiFood'):tr('addonCpiTransport');
+    const retailTitle=item.code==='meal-provision'?tr('addonRice'):tr('addonGasoline');
+    const cpiMetric=cpiData.first?_addonEvidenceMetric(cpiTitle,cpiData,row=>Number(row.value).toFixed(1)):`<div class="addon-evidence-metric addon-evidence-empty"><span>${_esc(cpiTitle)}</span><strong>${_esc(tr('addonNoExactCpi'))}</strong></div>`;
+    const retailMetric=retailData.first?_addonEvidenceMetric(retailTitle,retailData,row=>formatYen(row.value,row.unit)):`<div class="addon-evidence-metric addon-evidence-empty"><span>${_esc(retailTitle)}</span><strong>${_esc(tr('addonNoRetail'))}</strong></div>`;
+    const source=policyData?.sources?.[item.source_key]?.url||'';
+    const reqSource=policyData?.sources?.[item.requirements_source_key]?.url||source;
+    const historySources=[...new Set((item.history_source_keys||[]).map(key=>policyData?.sources?.[key]?.url).filter(Boolean))].filter(url=>url!==source&&url!==reqSource);
+    const historyLinks=historySources.map((url,index)=>`<a href="${_esc(url)}" target="_blank" rel="noopener">${_esc(tr('addonHistorySource'))}${historySources.length>1?` ${index+1}`:''} ↗</a>`).join('');
+    const validity=item.valid_through?`<span>${_esc(tr('addonValidThrough'))}: <strong>${_esc(item.valid_through)}</strong></span>`:'';
+    cards.push(`<article class="addon-case-card">
+      <div class="addon-case-head"><div><p class="addon-case-jp">${_esc(item.title_ja||title)}</p><h3>${_esc(title)}</h3></div><div class="addon-current"><span>${_esc(tr('addonCurrent'))}</span><strong>${_esc(current)}</strong>${validity}</div></div>
+      <div class="addon-history"><strong>${_esc(tr('addonHistoryKnown'))}</strong><div>${history}</div></div>
+      <div class="addon-case-body"><div class="addon-requirements"><h4>${_esc(tr('addonRequirements'))}</h4><ul>${requirements.map(v=>`<li>${_esc(v)}</li>`).join('')}</ul></div><div class="addon-evidence"><h4>${_esc(tr('addonRelatedPressure'))}</h4>${cpiMetric}${retailMetric}<p>${_esc(tr('addonUnitsNotYen'))}</p></div></div>
+      <div class="addon-case-foot"><p>${_esc(caveat)}</p><div>${source?`<a href="${_esc(source)}" target="_blank" rel="noopener">${_esc(tr('addonSource'))} ↗</a>`:''}${reqSource&&reqSource!==source?`<a href="${_esc(reqSource)}" target="_blank" rel="noopener">${_esc(tr('addonRequirements'))} ↗</a>`:''}${historyLinks}</div></div>
+    </article>`);
+  }
+  if(serial===addonRenderSerial)host.innerHTML=cards.join('');
+}
+
 async function renderPolicyAnalysis(){
   const section=$("policyAnalysisSection"); if(!section)return;
   const reimbursementRows=(await loadDatasetObservations('welfare-reimbursement','JP')).filter(row=>row.indicator==='reimbursement-reference-index').sort((a,b)=>_dateValue(a).localeCompare(_dateValue(b)));
@@ -925,14 +1001,14 @@ async function setSelectedScope(code,focusMap=false){
   selectedScope=code;panelScope=code;localStorage.setItem("jwr-selected-scope",code);updateScopePickerButton();$("selectJapan").classList.toggle("active",code==="JP");
   const serial=++scopeLoadSerial;$("rangeSummary").textContent=tr("loading");
   const rows=await loadScopeObservations(code);if(serial!==scopeLoadSerial)return;currentObservations=rows;
-  buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(code);await renderCostEvidence();await renderPolicyAnalysis();updateMarkerSelection();buildScopePickerList($("scopeSearch")?.value||"");
+  buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(code);await renderCostEvidence();await renderPolicyAnalysis();await renderAddonEconomics();updateMarkerSelection();buildScopePickerList($("scopeSearch")?.value||"");
   if(focusMap)focusMapForScope(code);
 }
 
 function setLanguage(lang){
   language=lang;localStorage.setItem("jwr-language",language);document.documentElement.lang=lang;document.querySelectorAll(".lang-pill").forEach(btn=>btn.classList.toggle("active",btn.dataset.lang===lang));
   document.querySelectorAll("[data-i18n]").forEach(node=>{const value=tr(node.dataset.i18n);if(value.includes("<br>"))node.innerHTML=value;else node.textContent=value;});
-  $("scopeSearch").placeholder=tr("scopeSearch");buildIndicatorSelect();buildScopePickerList($("scopeSearch").value);updateScopePickerButton();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();updateFooterVersion();
+  $("scopeSearch").placeholder=tr("scopeSearch");buildIndicatorSelect();buildScopePickerList($("scopeSearch").value);updateScopePickerButton();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();void renderAddonEconomics();updateFooterVersion();
   if(mapInstance)renderJapanMap().catch(console.error);
 }
 
@@ -947,15 +1023,15 @@ function applyFontScale(){const scale=FONT_SCALES[fontScaleIndex];document.docum
 async function boot(){
   $("fontDecrease").addEventListener("click",()=>{if(fontScaleIndex>0)fontScaleIndex--;applyFontScale();});$("fontIncrease").addEventListener("click",()=>{if(fontScaleIndex<FONT_SCALES.length-1)fontScaleIndex++;applyFontScale();});$("fontReset").addEventListener("click",()=>{fontScaleIndex=1;applyFontScale();});applyFontScale();
   document.querySelectorAll(".lang-pill").forEach(btn=>btn.addEventListener("click",()=>setLanguage(btn.dataset.lang)));
-  $("indicatorSelect").addEventListener("change",()=>{renderChart();void renderCostEvidence();void renderPolicyAnalysis();});
+  $("indicatorSelect").addEventListener("change",()=>{renderChart();void renderCostEvidence();void renderPolicyAnalysis();void renderAddonEconomics();});
   $("policyServiceSelect").addEventListener("change",()=>renderPolicyServiceBrowser({resetCategory:true,resetCapacity:true}));
   $("policyFeeCategorySelect").addEventListener("change",()=>renderPolicyServiceBrowser({resetCapacity:true}));
   $("policyCapacitySelect").addEventListener("change",()=>renderPolicyServiceBrowser());
   $("scopePickerButton").addEventListener("click",toggleScopePicker);$("scopeSearch").addEventListener("input",()=>buildScopePickerList($("scopeSearch").value));
   document.addEventListener("click",event=>{if(!$("scopePicker").contains(event.target))closeScopePicker();});document.addEventListener("keydown",event=>{if(event.key==="Escape")closeScopePicker();});
   $("selectJapan").addEventListener("click",()=>void setSelectedScope("JP",true));$("panelDetails").addEventListener("click",()=>{window.location.href=`./details.html?region=${encodeURIComponent(panelScope||selectedScope)}`;});$("openDetail").addEventListener("click",()=>{window.location.href=`./details.html?region=${encodeURIComponent(selectedScope)}`;});
-  $("fromYearSelect").addEventListener("change",()=>{if(Number($("fromYearSelect").value)>Number($("toYearSelect").value))$("toYearSelect").value=$("fromYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();});
-  $("toYearSelect").addEventListener("change",()=>{if(Number($("toYearSelect").value)<Number($("fromYearSelect").value))$("fromYearSelect").value=$("toYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();});
+  $("fromYearSelect").addEventListener("change",()=>{if(Number($("fromYearSelect").value)>Number($("toYearSelect").value))$("toYearSelect").value=$("fromYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();void renderAddonEconomics();});
+  $("toYearSelect").addEventListener("change",()=>{if(Number($("toYearSelect").value)<Number($("fromYearSelect").value))$("fromYearSelect").value=$("toYearSelect").value;saveCurrentRange();renderKPIs();renderChart();updatePrefecturePanel(panelScope);void renderCostEvidence();void renderPolicyAnalysis();void renderAddonEconomics();});
 
   const [rawCoverage,rawCatalog,version,snapshot,rawPrefectures,rawPolicy,rawAnalytics]=await Promise.all([
     loadJson("./data/coverage.json",[]),loadJson("./data/catalog.json",[]),loadJson("./version.json",{version:BUILD_VERSION}),loadJson("./data/snapshot.json",{}),loadJson("./data/prefectures.json",[]),loadJson("./data/policy.json",{}),loadJson("./data/analytics.json",{enabled:false})
@@ -963,7 +1039,7 @@ async function boot(){
   coverage=Array.isArray(rawCoverage)?rawCoverage:[];catalog=Array.isArray(rawCatalog)?rawCatalog:[];prefectures=Array.isArray(rawPrefectures)?rawPrefectures:[];policyData=rawPolicy||{};analyticsConfig=rawAnalytics||{enabled:false};productVersion=version.version&&version.version!=="unknown"?version.version:BUILD_VERSION;snapshotId=snapshot.snapshot_id||version.data_snapshot||"—";
   if(!publicScopes().some(row=>row.region===selectedScope))selectedScope=publicScopes().find(row=>row.region==="JP")?.region||publicScopes()[0]?.region||"JP";panelScope=selectedScope;
   buildIndicatorSelect();buildScopePickerList();updateScopePickerButton();setLanguage(language);updateFooterVersion();
-  currentObservations=await loadScopeObservations(selectedScope);buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(selectedScope);await renderCostEvidence();await renderPolicyAnalysis();await initAnalytics();
+  currentObservations=await loadScopeObservations(selectedScope);buildRangeSelectors();updateDataAlert();renderKPIs();renderChart();renderProvenance();updatePrefecturePanel(selectedScope);await renderCostEvidence();await renderPolicyAnalysis();await renderAddonEconomics();await initAnalytics();
   try{await renderJapanMap();focusMapForScope(selectedScope);}catch(error){console.error("[RAH::AOI] Map load error:",error);$("japanMap").innerHTML='<div class="map-error">Japan map could not be loaded. See browser console.</div>';}
 }
 

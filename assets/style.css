@@ -2401,3 +2401,153 @@ html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
   .global-site-header .header-actions { max-width:none; width:100%; justify-content:flex-start; }
   .global-nav { justify-content:flex-start; overflow-x:auto; flex-wrap:nowrap; padding-bottom:2px; }
 }
+
+/* New v2.3 add-on economics research layer. */
+.addon-economics-card { margin-top:18px; padding:22px; }
+.addon-economics-head { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; margin-bottom:16px; }
+.addon-economics-head h2 { margin:2px 0 6px; font-size:calc(23px * var(--font-scale)); }
+.addon-economics-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.addon-case-card { border:1px solid #d9e8f2; border-radius:15px; background:linear-gradient(180deg,#fff,#f9fcfe); padding:16px; min-width:0; }
+.addon-case-head { display:flex; justify-content:space-between; gap:14px; align-items:flex-start; padding-bottom:12px; border-bottom:1px solid #e6eff5; }
+.addon-case-jp { margin:0 0 3px; color:#7991a8; font-size:calc(10px * var(--font-scale)); font-weight:700; letter-spacing:.04em; }
+.addon-case-head h3 { margin:0; color:#163b5c; font-size:calc(18px * var(--font-scale)); line-height:1.25; }
+.addon-current { min-width:155px; text-align:right; display:grid; gap:2px; }
+.addon-current > span { color:#73899d; font-size:calc(10px * var(--font-scale)); }
+.addon-current > strong { color:#1473b5; font-size:calc(17px * var(--font-scale)); line-height:1.25; }
+.addon-current > span strong { font-size:inherit; color:inherit; }
+.addon-history { margin:12px 0; padding:10px 11px; border-radius:10px; background:#f2f8fc; }
+.addon-history > strong { display:block; color:#577089; font-size:calc(10px * var(--font-scale)); margin-bottom:6px; }
+.addon-history > div { display:flex; gap:6px; flex-wrap:wrap; }
+.addon-history span { padding:4px 7px; border:1px solid #d7e6f0; border-radius:999px; background:white; color:#426079; font-size:calc(10px * var(--font-scale)); }
+.addon-case-body { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:14px; }
+.addon-case-body h4 { margin:0 0 8px; color:#3e607d; font-size:calc(12px * var(--font-scale)); }
+.addon-requirements ul { margin:0; padding-left:19px; display:grid; gap:6px; }
+.addon-requirements li { color:#536f86; font-size:calc(11px * var(--font-scale)); line-height:1.45; overflow-wrap:anywhere; }
+.addon-evidence { display:grid; align-content:start; gap:7px; }
+.addon-evidence-metric { display:grid; grid-template-columns:1fr auto; gap:3px 8px; align-items:baseline; padding:9px 10px; border:1px solid #e1ebf2; border-radius:10px; background:white; min-width:0; }
+.addon-evidence-metric span { grid-column:1/-1; color:#748a9f; font-size:calc(9.5px * var(--font-scale)); }
+.addon-evidence-metric strong { min-width:0; color:#254d6d; font-size:calc(11px * var(--font-scale)); overflow-wrap:anywhere; }
+.addon-evidence-metric b { justify-self:end; font-size:calc(11px * var(--font-scale)); }
+.addon-evidence-metric b.up { color:#169b67; } .addon-evidence-metric b.down { color:#845bd5; }
+.addon-evidence-metric small { grid-column:1/-1; color:#91a1af; font-size:calc(9px * var(--font-scale)); }
+.addon-evidence-empty { grid-template-columns:1fr; }
+.addon-evidence-empty strong { font-weight:500; color:#7f91a1; }
+.addon-evidence > p { margin:1px 0 0; color:#7a8f9f; font-size:calc(9.5px * var(--font-scale)); line-height:1.35; }
+.addon-case-foot { margin-top:12px; padding-top:11px; border-top:1px solid #e8eff4; display:grid; gap:8px; }
+.addon-case-foot p { margin:0; color:#6b8295; font-size:calc(10px * var(--font-scale)); line-height:1.45; }
+.addon-case-foot > div { display:flex; gap:10px; flex-wrap:wrap; }
+.addon-case-foot a { color:#2379b8; font-size:calc(10px * var(--font-scale)); font-weight:700; }
+.addon-economics-caveat { margin-top:13px; display:flex; gap:8px; align-items:flex-start; color:#647d91; font-size:calc(10.5px * var(--font-scale)); line-height:1.45; }
+@media(max-width:1050px){ .addon-economics-grid{grid-template-columns:1fr}.addon-economics-head{flex-direction:column}.addon-case-body{grid-template-columns:1fr} }
+@media(max-width:620px){ .addon-economics-card{padding:15px}.addon-case-head{flex-direction:column}.addon-current{text-align:left;min-width:0} }
+
+/* JWR v2.3.1 information-architecture refinement.
+   Keep the shared analysis controls sticky through Add-on Economics, then let
+   the independent MHLW reference section begin after the dynamic analysis. */
+
+/* Add-on Economics now belongs to the dynamic analysis shell. */
+.analysis-dashboard-shell > .addon-economics-card {
+  margin: 10px 0 0;
+}
+
+/* The reimbursement reference is informative and independent from Region / From / To / Indicator.
+   Use the full width instead of leaving a tall empty left column. */
+.policy-analysis-card .policy-browser-grid {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.policy-analysis-card .policy-browser-grid > div:first-child {
+  min-width: 0;
+}
+.policy-analysis-card .policy-service-browser {
+  padding-top: 18px;
+  border-top: 1px solid #e5edf3;
+}
+.policy-analysis-card .policy-revision-timeline {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.policy-analysis-card .policy-rate-table-wrap {
+  max-height: 520px;
+}
+
+/* Make the end of the dynamic analysis visually explicit without adding another control bar. */
+.analysis-dashboard-shell > .addon-economics-card:last-child {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 1180px) {
+  .policy-analysis-card .policy-revision-timeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .policy-analysis-card .policy-revision-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .policy-analysis-card .policy-revision-timeline {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* JWR v2.3.2 sticky-control reliability fix.
+   Use a column flex container for the dynamic analysis shell so the shared
+   selector card can remain sticky through Add-on Economics and stop naturally
+   before the independent MHLW reimbursement reference section. */
+@media (min-width: 1180px) {
+  .analysis-dashboard-shell {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    overflow: visible !important;
+  }
+
+  .analysis-dashboard-shell > .analysis-control-card {
+    position: sticky !important;
+    top: 4px !important;
+    z-index: 7000 !important;
+    flex: 0 0 auto;
+    align-self: stretch;
+    overflow: visible !important;
+  }
+
+  .analysis-dashboard-shell > .analysis-control-card .analysis-context-head,
+  .analysis-dashboard-shell > .analysis-control-card .chart-controls,
+  .analysis-dashboard-shell > .analysis-control-card .scope-select-label,
+  .analysis-dashboard-shell > .analysis-control-card .scope-picker {
+    overflow: visible !important;
+  }
+}
+
+/* JWR v2.3.3 viewport-pinned analysis controls.
+   This intentionally targets the exact visible #analysisControls panel rather
+   than relying on ancestor-dependent CSS sticky behavior. */
+.analysis-controls-sticky-placeholder {
+  display: block;
+  height: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (min-width: 1180px) {
+  #analysisControls.jwr-scroll-pinned {
+    position: fixed !important;
+    top: 6px !important;
+    right: auto !important;
+    bottom: auto !important;
+    z-index: 10000 !important;
+    box-sizing: border-box !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    background: rgba(255,255,255,.985) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(42,78,112,.16) !important;
+  }
+}
