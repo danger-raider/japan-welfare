@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "status": "available",
   "scope": "JP",
   "publisher": "Ministry of Health, Labour and Welfare",
@@ -80,6 +80,48 @@
       "title_ja": "平成27年度障害福祉サービス等報酬改定 骨子版",
       "title_en": "FY2015 disability welfare service reimbursement revision outline",
       "title_uk": "MHLW: огляд перегляду reimbursement FY2015"
+    },
+    "current_fee_structure_2026": {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000202214_00013.html",
+      "title_ja": "令和8年度障害福祉サービス等報酬改定について",
+      "title_en": "MHLW FY2026 disability welfare service reimbursement revision",
+      "title_uk": "MHLW: перегляд reimbursement для disability welfare services FY2026"
+    },
+    "current_b_type_regulation": {
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8477&dataType=0&pageNo=6",
+      "title_ja": "障害福祉サービス等に要する費用の額の算定に関する基準・就労継続支援B型",
+      "title_en": "MHLW current reimbursement standard: Employment Support Type B",
+      "title_uk": "MHLW: чинний стандарт reimbursement для Employment Support Type B"
+    },
+    "meal_current_regulation": {
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8477&dataType=0&pageNo=6",
+      "title_ja": "食事提供体制加算・現行算定基準",
+      "title_en": "Current MHLW meal provision system add-on standard",
+      "title_uk": "MHLW: чинні правила надбавки за організацію харчування"
+    },
+    "transport_current_notice": {
+      "url": "https://www.mhlw.go.jp/content/001705650.pdf",
+      "title_ja": "送迎加算の算定要件に関する現行通知",
+      "title_en": "Current MHLW implementation notice for transportation add-on requirements",
+      "title_uk": "MHLW: чинне роз'яснення щодо умов транспортної надбавки"
+    },
+    "regional_grade_2024_2026": {
+      "url": "https://www.mhlw.go.jp/content/12401000/001638100.pdf",
+      "title_ja": "令和6〜8年度における地域区分の適用地域（障害者サービス）",
+      "title_en": "MHLW regional-grade applicability for disability services, FY2024-FY2026",
+      "title_uk": "MHLW: застосування регіональних класів для disability services, FY2024-FY2026"
+    },
+    "unit_payment_mechanism": {
+      "url": "https://www.mhlw.go.jp/content/12200000/000521599.pdf",
+      "title_ja": "障害福祉サービス等報酬の仕組み",
+      "title_en": "MHLW disability welfare reimbursement payment mechanism",
+      "title_uk": "MHLW: механізм розрахунку reimbursement у disability welfare"
+    },
+    "b_type_unit_price_reference": {
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8493&dataType=0&pageNo=1",
+      "title_ja": "こども家庭庁長官及び厚生労働大臣が定める一単位の単価（就労継続支援）",
+      "title_en": "Current official MHLW one-unit prices for Employment Support",
+      "title_uk": "MHLW: чинні офіційні ціни 1 unit для Employment Support"
     }
   },
   "revision_reference": [
@@ -10340,6 +10382,106 @@
         "caveat_uk": "Бензин є лише однією складовою транспортних витрат. Праця, автомобілі, страхування, обслуговування та інші витрати в це порівняння не входять."
       }
     ],
-    "actual_as_of": "2026-08-25"
+    "actual_as_of": "2026-08-27"
+  },
+  "unit_economics": {
+    "schema_version": 1,
+    "actual_as_of": "2026-08-26",
+    "service_code": "employment-support-b",
+    "service_title_ja": "就労継続支援B型",
+    "service_title_en": "Employment Support Type B",
+    "service_title_uk": "Employment Support Type B",
+    "payment_formula": "service units × service-and-region one-unit price",
+    "regional_grade_source_key": "regional_grade_2024_2026",
+    "unit_payment_source_key": "unit_payment_mechanism",
+    "unit_price_reference_source_key": "b_type_unit_price_reference",
+    "current_fee_source_key": "current_b_type_regulation",
+    "regional_unit_prices": [
+      {
+        "code": "1",
+        "label_ja": "1級地",
+        "label_en": "Grade 1",
+        "label_uk": "Клас 1",
+        "uplift_percent": 20,
+        "yen_per_unit": 11.14
+      },
+      {
+        "code": "2",
+        "label_ja": "2級地",
+        "label_en": "Grade 2",
+        "label_uk": "Клас 2",
+        "uplift_percent": 16,
+        "yen_per_unit": 10.91
+      },
+      {
+        "code": "3",
+        "label_ja": "3級地",
+        "label_en": "Grade 3",
+        "label_uk": "Клас 3",
+        "uplift_percent": 15,
+        "yen_per_unit": 10.86
+      },
+      {
+        "code": "4",
+        "label_ja": "4級地",
+        "label_en": "Grade 4",
+        "label_uk": "Клас 4",
+        "uplift_percent": 12,
+        "yen_per_unit": 10.68
+      },
+      {
+        "code": "5",
+        "label_ja": "5級地",
+        "label_en": "Grade 5",
+        "label_uk": "Клас 5",
+        "uplift_percent": 10,
+        "yen_per_unit": 10.57
+      },
+      {
+        "code": "6",
+        "label_ja": "6級地",
+        "label_en": "Grade 6",
+        "label_uk": "Клас 6",
+        "uplift_percent": 6,
+        "yen_per_unit": 10.34
+      },
+      {
+        "code": "7",
+        "label_ja": "7級地",
+        "label_en": "Grade 7",
+        "label_uk": "Клас 7",
+        "uplift_percent": 3,
+        "yen_per_unit": 10.17
+      },
+      {
+        "code": "other",
+        "label_ja": "その他",
+        "label_en": "Other",
+        "label_uk": "Інші",
+        "uplift_percent": 0,
+        "yen_per_unit": 10.0
+      }
+    ],
+    "meal": {
+      "case_code": "meal-provision",
+      "units_per_eligible_user_day": 30,
+      "requirements_source_key": "meal_current_regulation"
+    },
+    "transport": {
+      "case_code": "transportation",
+      "units_i_per_user_one_way": 21,
+      "units_ii_per_user_one_way": 10,
+      "same_site_factor": 0.7,
+      "requirements_source_key": "transport_current_notice",
+      "volume_rule": {
+        "capacity_below": 20,
+        "minimum_users_normal": 10,
+        "minimum_capacity_ratio_below_threshold": 0.5
+      },
+      "minimum_operations_per_week": 3
+    },
+    "caveat_ja": "地域区分はJWRの都道府県・都市セレクターとは別の制度上の区分です。事業所所在地の自治体に適用される公式級地を選択してください。表示額は加算単位×選択した1単位単価によるシナリオ値であり、請求時の端数処理、他の加減算、利用者負担、実際の事業所損益を再現するものではありません。",
+    "caveat_en": "The MHLW regional grade is a reimbursement classification distinct from JWR's prefecture/city selector. Select the official grade that applies to the provider's municipality. Displayed yen values are scenarios based on add-on units × selected one-unit price; they do not reproduce claim rounding, other adjustments, user copayments or provider profit/loss.",
+    "caveat_uk": "Регіональний клас MHLW є окремою reimbursement-класифікацією і не дорівнює вибору префектури/міста в JWR. Оберіть офіційний клас, що застосовується до муніципалітету закладу. Суми в єнах є сценарієм за формулою units × вибрана ціна 1 unit і не відтворюють округлення claim, інші надбавки/зменшення, доплату користувача чи реальний прибуток/збиток закладу."
   }
 }

@@ -1,4 +1,4 @@
-const BUILD_VERSION = "2.3.3";
+const BUILD_VERSION = "2.4.1";
 /* JWR v2.2.4 source-details view. Reads one Dataset x Region shard only. RAH::AOI */
 const I18N = {
   ja:{back:"← ダッシュボードに戻る",title:"出典とデータ範囲の詳細",subtitle:"公開されている値について、地域、基準年、出典、取得時点を確認できます。",dataset:"データセット",scope:"データ範囲",period:"期間",base:"基準年",count:"検証済み観測値",sourceTitle:"公式ソース",officialArea:"公式地域表記",publisher:"発行機関",retrieved:"取得時点",interpretation:"解釈上の注意",caveat:"CPIは福祉事業所の実際の運営費そのものではなく、外部の価格圧力を示す公式統計です。全国値を地域値の代わりに使用しません。",series:"公開系列",notOfficial:"厚生労働省、e-Stat、日本政府の公式サイトではありません。",available:"データ公開中",preparing:"出典確認済み・未インポート",checked:"正確なCPIソースなし",planned:"近日公開予定",none:"この範囲には公開済みの検証済み観測値がありません。",sourceVerified:"公式ソースは確認済みですが、公開データのインポートはまだ完了していません。",indicator:"指標",first:"開始",last:"最新",observations:"観測数"},
