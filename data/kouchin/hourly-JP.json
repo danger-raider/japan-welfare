@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "dataset": "b-type-average-kouchin-hourly",
+  "geography": {
+    "code": "JP",
+    "level": "country"
+  },
+  "observations": [
+    {
+      "fiscal_year": 2012,
+      "value_jpy_per_hour": 176,
+      "source_id": "mhlw-kouchin-fy2012",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2013,
+      "value_jpy_per_hour": 178,
+      "source_id": "mhlw-kouchin-fy2013",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2014,
+      "value_jpy_per_hour": 187,
+      "source_id": "mhlw-kouchin-fy2014",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2015,
+      "value_jpy_per_hour": 193,
+      "source_id": "mhlw-kouchin-fy2015",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2016,
+      "value_jpy_per_hour": 199,
+      "source_id": "mhlw-kouchin-fy2016",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2017,
+      "value_jpy_per_hour": 205,
+      "source_id": "mhlw-kouchin-fy2017",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2018,
+      "value_jpy_per_hour": 214,
+      "source_id": "mhlw-kouchin-fy2018",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2019,
+      "value_jpy_per_hour": 223,
+      "source_id": "mhlw-kouchin-fy2019",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2020,
+      "value_jpy_per_hour": 222,
+      "source_id": "mhlw-kouchin-fy2020",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2021,
+      "value_jpy_per_hour": 233,
+      "source_id": "mhlw-kouchin-fy2021",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    },
+    {
+      "fiscal_year": 2022,
+      "value_jpy_per_hour": 243,
+      "source_id": "mhlw-kouchin-fy2022",
+      "source_sha256": null,
+      "availability_status": "published_in_primary_source"
+    }
+  ],
+  "availability": {
+    "from_fy": 2012,
+    "to_fy": 2022,
+    "FY2023_plus": "not_published_in_primary_annual_report"
+  },
+  "prefectural_hourly_status": "not_included_without_separately_verified_official_source"
+}

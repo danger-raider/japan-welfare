@@ -1,98 +1,45 @@
-<!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Japan Welfare Research が公開する CPI、最低賃金、小売価格、福祉報酬データの範囲と地理的な扱いを説明します。">
-  <title>About the data | Japan Welfare Research</title>
-  <!-- JWR social metadata -->
-  <link rel="canonical" href="https://japan-welfare.itworldit.com/docs/data.html">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#eef8ff">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Japan Welfare Research · RAH::AOI">
-  <meta property="og:locale" content="ja_JP">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:locale:alternate" content="uk_UA">
-  <meta property="og:title" content="About the data | Japan Welfare Research">
-  <meta property="og:description" content="Japan Welfare Research が公開する CPI、最低賃金、小売価格、福祉報酬データの範囲と地理的な扱いを説明します。">
-  <meta property="og:url" content="https://japan-welfare.itworldit.com/docs/data.html">
-  <meta property="og:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <meta property="og:image:secure_url" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Japan Welfare Research · 日本の障害福祉とコスト圧力">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About the data | Japan Welfare Research">
-  <meta name="twitter:description" content="Japan Welfare Research が公開する CPI、最低賃金、小売価格、福祉報酬データの範囲と地理的な扱いを説明します。">
-  <meta name="twitter:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <!-- /JWR social metadata -->
-<link rel="stylesheet" href="../assets/style.css?v=2.4.1">
-<link rel="stylesheet" href="../assets/docs.css?v=2.4.1">
-</head>
-<body>
-  <main class="docs-shell">
-    <header class="site-header global-site-header">
-      <a class="brand" href="../" aria-label="Japan Welfare Research home">
-        <strong>RAH::<span>AOI</span></strong>
-        <small>INDEPENDENT OPEN-DATA RESEARCH</small>
-      </a>
-      <div class="header-actions">
-        <nav class="global-nav" aria-label="Primary navigation">
-          <a href="../" data-i18n="navDashboard">Dashboard</a>
-          <a href="../docs/data.html" data-i18n="navData">Data</a>
-          <a href="../docs/methodology.html" data-i18n="navMethod">Methodology</a>
-          <a href="../docs/glossary.html" data-i18n="navGlossary">Glossary</a>
-          <a href="../docs/changelog.html" data-i18n="navHistory">History</a>
-          <a class="studio-link" href="https://aoi.itworldit.com/" target="_blank" rel="noopener" data-i18n="navStudio">Studio ↗</a>
-        </nav>
-        <div class="font-controls" aria-label="Text size">
-          <button id="fontDecrease" class="font-button" type="button" title="Smaller text">A−</button>
-          <button id="fontReset" class="font-button active" type="button" title="Default text size">A</button>
-          <button id="fontIncrease" class="font-button" type="button" title="Larger text">A＋</button>
-        </div>
-        <nav class="header-nav" aria-label="Language">
-          <button class="lang-pill active" data-lang="ja" type="button">日本語</button>
-          <button class="lang-pill" data-lang="en" type="button">English</button>
-          <button class="lang-pill" data-lang="uk" type="button">Українська</button>
-        </nav>
-      </div>
-    </header>
-    <section class="docs-hero">
-      <div class="doc-lang" data-lang="ja"><h1>データについて</h1><p>Japan Welfare Research 公開ドキュメント</p></div>
-      <div class="doc-lang" data-lang="en" hidden><h1>About the data</h1><p>Japan Welfare Research public documentation</p></div>
-      <div class="doc-lang" data-lang="uk" hidden><h1>Про дані</h1><p>Публічна документація Japan Welfare Research</p></div>
-    </section>
-    <section class="docs-card">
-      <div class="doc-lang" data-lang="ja"><h2>現在の公開データ層</h2><p>本プロジェクトは、日本の公的統計と制度資料を、出典・地域・期間を追跡できる形で整理し可視化します。2.2.4 時点で実装済みのデータ層は、消費者物価指数（CPI）、地域別最低賃金、小売物価統計調査の選択品目、厚労省の全国改定ベンチマークと令和8年度の就労系サービス報酬構造です。</p><h3>CPI</h3><p>全国および、e-Stat で完全一致する地域系列が確認できた範囲を公開します。多くの都道府県では「都道府県そのもの」の CPI 系列がなく、県庁所在市の都市系列が利用可能です。都市系列を都道府県値として代用しません。</p><h3>地域別最低賃金</h3><p>厚生労働省の都道府県別法定最低時間額です。平均賃金や福祉職員の賃金ではありません。都市を選択した場合は、親都道府県の最低賃金を明示して表示します。</p><h3>小売価格</h3><p>e-Stat 小売物価統計調査の都市別月次価格です。現在の選択項目は、コシヒカリ米 5kg、民営家賃 3.3㎡、電気代 402kWh/月（公式仕様変更のため比較用には2025年以降のみ）、ガソリン 1L です。価格は CPI の関連分類と結び付けて表示します。</p><h3>公開スナップショット</h3><p>観測値は Dataset × Region ごとの shard として公開し、<code>catalog.json</code> と <code>snapshot.json</code> で一つの整合した公開時点を記録します。ブラウザは選択した shard だけを読み込みます。</p><h3>福祉報酬・制度データ</h3><p>厚生労働省が公表する障害福祉サービス等報酬の全体改定率を、全国の「全体改定ベンチマーク」として公開します。これは個別事業所の実収入や個別サービス単価ではありません。別レイヤーとして、令和8年度の就労移行支援、就労継続支援A型・B型、就労定着支援について、現行の基本報酬表を条件別に公開し、主要な加算・減算も公式出典付きで表示します。</p><p class="note">全国値や都市値を別の地理レベルへ黙って置き換えません。欠測や非対応は、そのまま研究結果として表示します。</p></div>
-      <div class="doc-lang" data-lang="en" hidden><h2>Current public data layers</h2><p>The project organizes Japanese official statistics and policy materials with traceable source, geography and period. As of 2.2.4, implemented layers are Consumer Price Index (CPI), regional minimum wage, selected city-level Retail Price Survey items, the national MHLW revision benchmark and current FY2026 employment-support fee structure.</p><h3>CPI</h3><p>We publish Japan and only those regional series for which an exact e-Stat geography is verified. Most prefectures do not have a CPI series for the prefecture itself; instead, a prefectural-capital city series is often available. City data are never relabeled as prefecture data.</p><h3>Regional minimum wage</h3><p>This is the statutory prefecture-level hourly minimum published by MHLW. It is not an average wage and not the wage of welfare workers. A city view explicitly uses its parent prefecture's rate.</p><h3>Retail prices</h3><p>These are monthly city observations from the e-Stat Retail Price Survey. The current selected items are Koshihikari rice 5 kg, private rent per 3.3 m², household electricity for 402 kWh/month (comparison evidence from 2025 onward because the official specification changed), and gasoline 1 L. Each price is linked to the relevant CPI category in the dashboard.</p><h3>Publication snapshots</h3><p>Observations are published as Dataset × Region shards. <code>catalog.json</code> and <code>snapshot.json</code> describe one coherent public cut, and the browser loads only the selected shard.</p><h3>Welfare reimbursement and policy</h3><p>JWR publishes a national MHLW system-wide revision benchmark compounded from headline disability-welfare revision rates. It is not a provider tariff or actual revenue. As a separate structural layer, JWR publishes current FY2026 base-fee tables for Employment Transition Support, Employment Continuation Support Type A and Type B, and Employment Retention Support, with condition filters and selected important add-ons/reductions linked to official MHLW sources.</p><p class="note">National or city values are never silently substituted for another geographic level. Missing coverage is displayed as a research result, not filled with invented data.</p></div>
-      <div class="doc-lang" data-lang="uk" hidden><h2>Поточні публічні шари даних</h2><p>Проєкт структурує офіційну японську статистику й нормативні матеріали зі збереженням джерела, географії та періоду. Станом на 2.2.4 реалізовано CPI, регіональну мінімальну зарплату, вибрані міські показники Retail Price Survey, національний benchmark переглядів MHLW та чинну FY2026 структуру тарифів employment-support services.</p><h3>CPI</h3><p>Публікуємо Японію та лише ті регіональні ряди, для яких у e-Stat підтверджено точний географічний збіг. Для більшості префектур окремого CPI саме рівня префектури немає, зате часто існує ряд столиці префектури. Дані міста ніколи не перейменовуються на дані префектури.</p><h3>Регіональна мінімальна зарплата</h3><p>Це законодавчо встановлена MHLW мінімальна погодинна ставка рівня префектури. Це не середня зарплата і не зарплата працівників соціальної сфери. Для міста явно використовується ставка його батьківської префектури.</p><h3>Роздрібні ціни</h3><p>Це щомісячні міські спостереження e-Stat Retail Price Survey. Поточні вибрані товари й послуги: рис Koshihikari 5 кг, приватна оренда за 3,3 м², електроенергія для 402 кВт·год на місяць (для порівняння публікується з 2025 року через зміну офіційної специфікації) і бензин 1 л. На dashboard кожна ціна прив'язується до відповідної категорії CPI.</p><h3>Публічні зрізи</h3><p>Спостереження публікуються окремими Dataset × Region shard-файлами. <code>catalog.json</code> і <code>snapshot.json</code> описують один узгоджений зріз, а браузер завантажує лише потрібний shard.</p><h3>Welfare reimbursement і правила</h3><p>JWR публікує національний загальносистемний орієнтир MHLW, побудований кумулятивно з офіційних headline-ставок перегляду disability-welfare reimbursement. Це не тариф конкретного закладу і не його фактичний дохід. Окремим структурним шаром публікуються чинні FY2026 базові таблиці для Employment Transition Support, Employment Continuation Support Type A і Type B та Employment Retention Support, з фільтрами за умовами й вибраними важливими add-ons/reductions, прив’язаними до офіційних джерел MHLW.</p><p class="note">Національні чи міські значення ніколи не підставляються мовчки замість іншого географічного рівня. Відсутність покриття показується прямо, без вигаданих значень.</p></div>
-    </section>
-    <footer class="site-footer global-site-footer">
-      <div class="footer-brand">
-        <div class="mini-aoi">♥</div>
-        <div>
-          <strong>RAH::AOI · Robot Aoi's Heart</strong>
-          <p>心と技術で、より良い未来を。<br>Independent technology &amp; research studio.</p>
-        </div>
-      </div>
-      <nav class="footer-links" aria-label="Research documents">
-        <a href="../docs/data.html">▣ <span data-i18n="footerData">Data</span></a>
-        <a href="../docs/methodology.html">⚗ <span data-i18n="footerMethod">Methodology</span></a>
-        <a href="../docs/glossary.html">▤ <span data-i18n="footerTerms">Glossary</span></a>
-        <a href="../docs/changelog.html">↻ <span data-i18n="footerHistory">History</span></a>
-        <a href="https://aoi.itworldit.com/" target="_blank" rel="noopener">◇ <span data-i18n="navStudio">Studio ↗</span></a>
-      </nav>
-      <div class="footer-legal">
-        <strong>Independent research project.</strong>
-        <span data-i18n="notOfficial">Not affiliated with MHLW, e-Stat or the Government of Japan.</span>
-        <span>Developed by Dmytro Haponiuk · RAH::AOI.</span>
-        <span id="productVersion" class="product-version" data-version>JWR v—</span>
-        <span id="visitCounter" class="visit-counter" hidden></span>
-      </div>
-    </footer>
-  </main>
-  <script src="../assets/docs.js?v=2.4.1"></script>
-</body>
-</html>
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JWR data coverage including Type B average kouchin and FY2026 reimbursement reference."><title>About the data | Japan Welfare Research</title>
+<link rel="canonical" href="https://japan-welfare.itworldit.com/docs/data.html">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#eef8ff">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Japan Welfare Research · RAH::AOI">
+<meta property="og:title" content="About the data | Japan Welfare Research"><meta property="og:description" content="JWR data coverage including Type B average kouchin and FY2026 reimbursement reference.">
+<meta property="og:url" content="https://japan-welfare.itworldit.com/docs/data.html"><meta property="og:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
+<link rel="stylesheet" href="../assets/style.css?v=3.1.7"><link rel="stylesheet" href="../assets/docs.css?v=3.1.7">
+</head><body><main class="docs-shell"><header class="site-header global-site-header">
+<a class="brand" href="../"><strong>RAH::<span>AOI</span></strong><small>INDEPENDENT OPEN-DATA RESEARCH</small></a>
+<div class="header-actions"><nav class="global-nav"><a href="../" data-i18n="navDashboard">Dashboard</a><a href="./data.html" class="active" data-i18n="navData">Data</a><a href="./methodology.html" data-i18n="navMethod">Methodology</a><a href="./glossary.html" data-i18n="navGlossary">Glossary</a><a href="./changelog.html" data-i18n="navHistory">History</a><a class="studio-link" href="https://aoi.itworldit.com/" target="_blank" rel="noopener" data-i18n="navStudio">Studio ↗</a></nav>
+<div class="font-controls"><button id="fontDecrease" class="font-button" type="button">A−</button><button id="fontReset" class="font-button active" type="button">A</button><button id="fontIncrease" class="font-button" type="button">A＋</button></div>
+<nav class="header-nav"><button class="lang-pill active" data-lang="ja" type="button">日本語</button><button class="lang-pill" data-lang="en" type="button">English</button><button class="lang-pill" data-lang="uk" type="button">Українська</button></nav></div></header>
+<section class="docs-hero">
+<div class="doc-lang" data-lang="ja"><h1>データについて</h1><p>Japan Welfare Research 公開ドキュメント</p></div>
+<div class="doc-lang" data-lang="en" hidden><h1>About the data</h1><p>Japan Welfare Research public documentation</p></div>
+<div class="doc-lang" data-lang="uk" hidden><h1>Про дані</h1><p>Публічна документація Japan Welfare Research</p></div>
+</section><section class="docs-card">
+<div class="doc-lang" data-lang="ja"><h2>現在の公開データ層 · v3.1.3</h2><p>JWR は公式統計・厚労省制度資料を、出典、地域、期間、改訂状態を追跡できる形で公開します。</p>
+<h3>CPI・最低賃金・小売価格</h3><p>CPI は外部価格圧力、地域別最低賃金は法定最低時間額、小売価格は e-Stat の都市別実測値です。都市値を都道府県値として置き換えません。</p>
+<h3>MHLW reimbursement / add-ons</h3><p>全国改定 benchmark、FY2026 就労系サービスの基本報酬構造、B型の食事提供体制加算・送迎加算と関連コスト圧力を公開します。MHLW units は円ではありません。</p>
+<h3>就労継続支援B型 · 平均工賃</h3><p>FY2012–FY2024 の平均工賃月額を全国 + 47都道府県で公開します。13年度 × 48地域 = <strong>624 observations</strong>。全国時間額は FY2012–FY2022 の11件のみです。</p>
+<p>FY2023 から算定方法が変わるため FY2022→FY2023 は単純な連続系列として扱いません。MHLW の現行資料で修正された全国 FY2019 と FY2023 は revised value として保持します。</p>
+<h3>Provider reference · v3.1.7</h3><p>provider resolver は existing canonical <code>data/policy.json → reference_rates</code> を直接利用します。FY2026 B型の工賃連動区分 I–III、staffing、capacity、average 工賃の210 structured rowsを対象とし、円換算は practical add-on tool と同じ <code>unit_economics.regional_unit_prices</code> を使用します。都道府県・全国平均は benchmark であり、個別事業所の報酬を因果的に決めません。</p>
+<h3>Publication architecture</h3><p>Dataset × Region shard 方式を維持し、旧 monolithic <code>observations.json</code> は使用しません。RAW official sources と SHA-256 provenance を保持します。</p></div>
+<div class="doc-lang" data-lang="en" hidden><h2>Current public data layers · v3.1.3</h2><p>JWR publishes official statistics and MHLW policy material with traceable source, geography, period and revision state.</p>
+<h3>CPI, minimum wage and retail prices</h3><p>CPI is price-pressure context, regional minimum wage is the statutory hourly floor, and retail prices are exact city observations from e-Stat. City observations are never relabeled as prefecture observations.</p>
+<h3>MHLW reimbursement / add-ons</h3><p>JWR includes the national revision benchmark, current FY2026 employment-support fee structure, and Type B meal/transport add-on economics linked to related price pressure. MHLW units are not yen.</p>
+<h3>Employment Continuation Support Type B · Average 工賃</h3><p>Monthly average 工賃 covers FY2012–FY2024 for Japan + all 47 prefectures: <strong>624 observations</strong>. National hourly 工賃 is included only for FY2012–FY2022, where confirmed in primary annual MHLW material.</p>
+<p>FY2023 is a methodology break, so FY2022→FY2023 is not treated as one methodologically continuous trend. Current MHLW corrections for national FY2019 and FY2023 are retained as revised values.</p>
+<h3>Provider reference · v3.1.7</h3><p>The provider resolver now reads the existing canonical <code>data/policy.json → reference_rates</code> directly. It supports FY2026 Type B wage-based fee categories I–III (210 structured rows), staffing, capacity and average 工賃. Yen conversion uses the same canonical <code>unit_economics.regional_unit_prices</code> table as the practical add-on tool. Prefecture and Japan averages remain benchmarks, not causal tariff inputs.</p>
+<h3>Publication architecture</h3><p>Public observations remain Dataset × Region shards. The legacy monolithic <code>observations.json</code> is not restored. RAW official sources and SHA-256 provenance are retained.</p></div>
+<div class="doc-lang" data-lang="uk" hidden><h2>Поточні публічні шари даних · v3.1.3</h2><p>JWR публікує офіційну статистику та матеріали MHLW зі збереженням джерела, географії, періоду й стану revision.</p>
+<h3>CPI, мінімальна зарплата і роздрібні ціни</h3><p>CPI є контекстом зовнішнього цінового тиску, регіональна мінімальна зарплата є законодавчою погодинною межею, а retail prices є точними міськими спостереженнями e-Stat. Дані міста не підміняють дані префектури.</p>
+<h3>MHLW reimbursement / add-ons</h3><p>Публікуються national revision benchmark, чинна FY2026 структура employment-support tariffs та B型 кейси meal/transport add-ons із пов’язаним ціновим тиском. MHLW units не є єнами.</p>
+<h3>就労継続支援B型 · Average 工賃</h3><p>Monthly average 工賃 охоплює FY2012–FY2024 для Japan + усіх 47 prefectures: <strong>624 observations</strong>. National hourly 工賃 включена лише за FY2012–FY2022.</p>
+<p>FY2023 є methodology break, тому FY2022→FY2023 не трактується як одна методологічно безперервна серія. Виправлення MHLW для national FY2019 та FY2023 зберігаються як revised values.</p>
+<h3>Provider reference · v3.1.7</h3><p>Resolver provider тепер напряму читає existing canonical <code>data/policy.json → reference_rates</code>: FY2026 B型 wage-based fee categories I–III, staffing, capacity та average 工賃, загалом 210 structured rows. ¥-конверсія використовує той самий canonical <code>unit_economics.regional_unit_prices</code>, що й practical add-on tool. Prefecture та Japan averages залишаються benchmarks, а не причинними tariff inputs.</p>
+<h3>Publication architecture</h3><p>Зберігається Dataset × Region shard architecture. Старий monolithic <code>observations.json</code> не повертається. RAW official sources і SHA-256 provenance зберігаються.</p></div>
+</section><footer class="site-footer global-site-footer">
+<div class="footer-brand"><div class="mini-aoi">♥</div><div><strong>RAH::AOI · Robot Aoi's Heart</strong><p>心と技術で、より良い未来を。<br>Independent technology &amp; research studio.</p></div></div>
+<nav class="footer-links"><a href="./data.html">▣ <span data-i18n="footerData">Data</span></a><a href="./methodology.html">⚗ <span data-i18n="footerMethod">Methodology</span></a><a href="./glossary.html">▤ <span data-i18n="footerTerms">Glossary</span></a><a href="./changelog.html">↻ <span data-i18n="footerHistory">History</span></a><a href="https://aoi.itworldit.com/" target="_blank" rel="noopener">◇ <span data-i18n="navStudio">Studio ↗</span></a></nav>
+<div class="footer-legal"><strong>Independent research project.</strong><span data-i18n="notOfficial">Not affiliated with MHLW, e-Stat or the Government of Japan.</span><span>Developed by Dmytro Haponiuk · RAH::AOI.</span><span id="productVersion" class="product-version" data-version>JWR v3.1.7</span></div></footer></main><script src="../assets/docs.js?v=3.1.7"></script></body></html>

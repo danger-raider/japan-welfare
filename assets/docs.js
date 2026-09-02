@@ -1,5 +1,5 @@
 (() => {
-  const BUILD_VERSION = "2.4.1";
+  const BUILD_VERSION = "3.1.7";
   const FONT_SCALES=[0.90,1.00,1.125,1.25,1.40];
   const CHROME={
     ja:{navDashboard:"ダッシュボード",navData:"データ",navMethod:"方法論",navGlossary:"用語集",navHistory:"更新履歴",navStudio:"スタジオ ↗",footerData:"データについて",footerMethod:"方法論",footerTerms:"用語集",footerHistory:"更新履歴",notOfficial:"厚生労働省、e-Stat、日本政府の公式サイトではありません。"},

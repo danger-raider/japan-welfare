@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "dataset": "b-type-average-kouchin",
+  "service_type": "就労継続支援B型",
+  "metric": "平均工賃月額",
+  "unit": "JPY/month",
+  "methodologies": [
+    {
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "effective_fy_from": 2012,
+      "effective_fy_to": 2022,
+      "denominator_basis_ja": "前年度の工賃支払対象者数",
+      "comparability_group": "legacy-pre-FY2023"
+    },
+    {
+      "methodology_id": "b_monthly_avg_daily_users_v2",
+      "effective_fy_from": 2023,
+      "effective_fy_to": null,
+      "denominator_basis_ja": "前年度の一日当たりの平均利用者数",
+      "comparability_group": "new-FY2023-plus",
+      "break_before_fy": 2023
+    }
+  ],
+  "methodology_break": {
+    "before_fy": 2023,
+    "continuous_trend_allowed": false,
+    "warning_ja": "令和5年度から新しい算定方式による平均工賃月額が反映されているため、令和4年度以前と単純な連続系列として扱わない。",
+    "warning_en": "FY2023 onward reflects a new calculation method. Do not treat FY2022→FY2023 as a methodologically continuous time series.",
+    "warning_uk": "Починаючи з FY2023 відображено новий спосіб розрахунку. Перехід FY2022→FY2023 не слід трактувати як методологічно безперервний часовий ряд."
+  },
+  "publication_notes": [
+    {
+      "fiscal_year": 2017,
+      "geography_code": "JP",
+      "current_value_jpy": 15594,
+      "earlier_publication_value_jpy": 15603,
+      "status": "historical_publication_discrepancy",
+      "note_en": "The original FY2017 publication reported 15,603 yen. Subsequent/current MHLW trend publications show 15,594 yen. JWR uses the current MHLW trend value and does not label this as a formal March 2026 correction.",
+      "note_uk": "Первинна публікація FY2017 містила 15 603 ¥. У наступних та актуальній серіях MHLW вказано 15 594 ¥. JWR використовує актуальне значення, але не називає цю розбіжність формальним виправленням березня 2026.",
+      "note_ja": "平成29年度の当初公表値は15,603円である一方、その後および現行の厚労省推移資料では15,594円。JWRは現行系列の15,594円を使用し、令和8年3月の明示的修正とは区別する。"
+    }
+  ],
+  "provider_policy_reference": {
+    "resolver": "canonical public data/policy.json reference_rates",
+    "service_code": "employment-support-b",
+    "fee_categories": [
+      "I",
+      "II",
+      "III"
+    ],
+    "unit_price": "data/policy.json unit_economics.regional_unit_prices",
+    "causality": "prefecture/Japan average 工賃 are comparison benchmarks, not tariff determinants"
+  },
+  "release_note": "JWR v3.1.7 makes all release PowerShell files ASCII-only for Windows PowerShell 5.1 parser/code-page safety. Unicode frontend regression values are represented as Base64 UTF-8 inside the gate and decoded at runtime. Research data/provider logic are unchanged."
+}

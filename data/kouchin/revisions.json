@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "formal_mhlw_corrections": [
+    {
+      "fiscal_year": 2019,
+      "geography_code": "JP",
+      "previous_value_jpy": 16369,
+      "current_value_jpy": 16371,
+      "delta_jpy": 2,
+      "announced": "2026-03",
+      "source_id": "mhlw-kouchin-archive"
+    },
+    {
+      "fiscal_year": 2023,
+      "geography_code": "JP",
+      "previous_value_jpy": 23053,
+      "current_value_jpy": 22649,
+      "delta_jpy": -404,
+      "announced": "2026-03",
+      "source_id": "mhlw-kouchin-archive"
+    }
+  ]
+}

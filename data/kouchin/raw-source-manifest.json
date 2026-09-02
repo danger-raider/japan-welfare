@@ -1,0 +1,96 @@
+{
+    "schema_version":  1,
+    "retrieved_at":  "2026-09-02T12:30:18.4192213+03:00",
+    "sources":  [
+                    {
+                        "source_id":  "mhlw-kouchin-fy2012",
+                        "url":  "https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/0000073655.pdf",
+                        "sha256":  "07f0ea4352658e3b5e2fdee5f9e0011fb83108e080c4fa757084f8abd21eee13",
+                        "retrieved_at":  "2026-09-02T12:30:09.6526673+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2013",
+                        "url":  "https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/0000073653.pdf",
+                        "sha256":  "92fb3bc7cf61944585d291981ebec54efa11881a698b5d6783b5718227a8b371",
+                        "retrieved_at":  "2026-09-02T12:30:10.2382140+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2014",
+                        "url":  "https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/0000114575.pdf",
+                        "sha256":  "8e635c5502b48de4972f9315f7aa97636588ea388e367a53881ba4990bbcd73a",
+                        "retrieved_at":  "2026-09-02T12:30:10.8163898+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2015",
+                        "url":  "https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/0000151206.pdf",
+                        "sha256":  "1ca1a4b5e787fa8770cd86ae3a3e969da1a46c9a39837bbc63b00dd6810fdff7",
+                        "retrieved_at":  "2026-09-02T12:30:11.4502229+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2016",
+                        "url":  "https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/0000199264.pdf",
+                        "sha256":  "7c075ca614f49cf00025ba4a908f42b2c500174a63d3ad8c103599ec752484bb",
+                        "retrieved_at":  "2026-09-02T12:30:12.0509265+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2017",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/000473261.pdf",
+                        "sha256":  "7385eabf1ac5096d01e50221456cba2e901b713779b0c91bfdc71dd3a11d46e9",
+                        "retrieved_at":  "2026-09-02T12:30:12.9743385+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2018",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/000571834.pdf",
+                        "sha256":  "2754efdcd76d7701cd194abd882ed9a613e989f19675484b43bc9ade3093d26b",
+                        "retrieved_at":  "2026-09-02T12:30:13.7996031+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2019",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/000760673.pdf",
+                        "sha256":  "6d6846a218579e2f8df1d770d39e75b73dde662e8bbf2de643f28767fadceb93",
+                        "retrieved_at":  "2026-09-02T12:30:14.6761742+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2020",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/000859590.pdf",
+                        "sha256":  "c8893751868494620289b6400b6d7e3f71a1ce9d7724351475fe1a6574ea7bf8",
+                        "retrieved_at":  "2026-09-02T12:30:15.3422460+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2021",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/001042285.pdf",
+                        "sha256":  "0cdb7aef9234b72c6b0a628a8a7732fbfc67fef5c7763b4017bdb7b9e99b1dbd",
+                        "retrieved_at":  "2026-09-02T12:30:16.0210386+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2022",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/001220331.pdf",
+                        "sha256":  "a2a341fa5254eb113187b2c72692288a1040a780b58393deeac0f206da319c42",
+                        "retrieved_at":  "2026-09-02T12:30:16.5861663+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2023",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/001391049.pdf",
+                        "sha256":  "1d61e7c9faa23f64ef7bcc2ccca2fcb98e630a3d502ad3b618299402550fb8b5",
+                        "retrieved_at":  "2026-09-02T12:30:17.0801372+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-fy2024",
+                        "url":  "https://www.mhlw.go.jp/content/12200000/001637154.pdf",
+                        "sha256":  "ff9d0ed91ac7ef027e95b949b04bcad743fb78b4958cb2adda4032a4bab9c3a8",
+                        "retrieved_at":  "2026-09-02T12:30:17.5832974+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-kouchin-archive",
+                        "url":  "https://www.mhlw.go.jp/stf/newpage_41739.html",
+                        "sha256":  "544200d13fd8bbc41287b08f98f503da41c2c36e12386e3287238cd05093f4f6",
+                        "retrieved_at":  "2026-09-02T12:30:17.9359494+03:00"
+                    },
+                    {
+                        "source_id":  "mhlw-btype-fee-current",
+                        "url":  "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8477\u0026dataType=0\u0026pageNo=5",
+                        "sha256":  "612abfba3714a04da617f0a1030f7b5ce1d64e8888521d540990e290bae0c939",
+                        "retrieved_at":  "2026-09-02T12:30:18.4076043+03:00"
+                    }
+                ]
+}

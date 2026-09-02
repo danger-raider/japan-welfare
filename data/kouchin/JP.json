@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "dataset": "b-type-average-kouchin-monthly",
+  "service_type": "就労継続支援B型",
+  "geography": {
+    "code": "JP",
+    "level": "country",
+    "name_ja": "全国",
+    "name_en": "Japan",
+    "name_uk": "Японія"
+  },
+  "observations": [
+    {
+      "fiscal_year": 2012,
+      "value_jpy": 14190,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2013,
+      "value_jpy": 14437,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2014,
+      "value_jpy": 14838,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2015,
+      "value_jpy": 15033,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2016,
+      "value_jpy": 15295,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2017,
+      "value_jpy": 15594,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_series_differs_from_original_publication"
+    },
+    {
+      "fiscal_year": 2018,
+      "value_jpy": 16118,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2019,
+      "value_jpy": 16371,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "formal_correction_current"
+    },
+    {
+      "fiscal_year": 2020,
+      "value_jpy": 15776,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2021,
+      "value_jpy": 16507,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2022,
+      "value_jpy": 17031,
+      "methodology_id": "b_monthly_payment_recipients_v1",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    },
+    {
+      "fiscal_year": 2023,
+      "value_jpy": 22649,
+      "methodology_id": "b_monthly_avg_daily_users_v2",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "formal_correction_current"
+    },
+    {
+      "fiscal_year": 2024,
+      "value_jpy": 24141,
+      "methodology_id": "b_monthly_avg_daily_users_v2",
+      "source_id": "mhlw-kouchin-fy2024",
+      "source_sha256": null,
+      "revision_status": "current_official"
+    }
+  ]
+}

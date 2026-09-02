@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "build_version": "3.1.7",
+  "dataset": "b-type-average-kouchin",
+  "title_ja": "就労継続支援B型 平均工賃",
+  "title_en": "Employment Continuation Support Type B — Average 工賃",
+  "title_uk": "就労継続支援B型 — середня 工賃",
+  "fiscal_years": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "methodology_break_before_fy": 2023,
+  "monthly_observation_count": 624,
+  "hourly_national_observation_count": 11,
+  "country_file": "JP.json",
+  "prefecture_path": "prefectures/{code}.json",
+  "prefectures": [
+    {
+      "code": "JP-01",
+      "name_ja": "北海道",
+      "name_en": "Hokkaido",
+      "name_uk": "Хоккайдо"
+    },
+    {
+      "code": "JP-02",
+      "name_ja": "青森県",
+      "name_en": "Aomori",
+      "name_uk": "Аоморі"
+    },
+    {
+      "code": "JP-03",
+      "name_ja": "岩手県",
+      "name_en": "Iwate",
+      "name_uk": "Івате"
+    },
+    {
+      "code": "JP-04",
+      "name_ja": "宮城県",
+      "name_en": "Miyagi",
+      "name_uk": "Міяґі"
+    },
+    {
+      "code": "JP-05",
+      "name_ja": "秋田県",
+      "name_en": "Akita",
+      "name_uk": "Акіта"
+    },
+    {
+      "code": "JP-06",
+      "name_ja": "山形県",
+      "name_en": "Yamagata",
+      "name_uk": "Ямаґата"
+    },
+    {
+      "code": "JP-07",
+      "name_ja": "福島県",
+      "name_en": "Fukushima",
+      "name_uk": "Фукусіма"
+    },
+    {
+      "code": "JP-08",
+      "name_ja": "茨城県",
+      "name_en": "Ibaraki",
+      "name_uk": "Ібаракі"
+    },
+    {
+      "code": "JP-09",
+      "name_ja": "栃木県",
+      "name_en": "Tochigi",
+      "name_uk": "Тотіґі"
+    },
+    {
+      "code": "JP-10",
+      "name_ja": "群馬県",
+      "name_en": "Gunma",
+      "name_uk": "Ґумма"
+    },
+    {
+      "code": "JP-11",
+      "name_ja": "埼玉県",
+      "name_en": "Saitama",
+      "name_uk": "Сайтама"
+    },
+    {
+      "code": "JP-12",
+      "name_ja": "千葉県",
+      "name_en": "Chiba",
+      "name_uk": "Тіба"
+    },
+    {
+      "code": "JP-13",
+      "name_ja": "東京都",
+      "name_en": "Tokyo",
+      "name_uk": "Токіо"
+    },
+    {
+      "code": "JP-14",
+      "name_ja": "神奈川県",
+      "name_en": "Kanagawa",
+      "name_uk": "Канаґава"
+    },
+    {
+      "code": "JP-15",
+      "name_ja": "新潟県",
+      "name_en": "Niigata",
+      "name_uk": "Ніїґата"
+    },
+    {
+      "code": "JP-16",
+      "name_ja": "富山県",
+      "name_en": "Toyama",
+      "name_uk": "Тояма"
+    },
+    {
+      "code": "JP-17",
+      "name_ja": "石川県",
+      "name_en": "Ishikawa",
+      "name_uk": "Ісікава"
+    },
+    {
+      "code": "JP-18",
+      "name_ja": "福井県",
+      "name_en": "Fukui",
+      "name_uk": "Фукуї"
+    },
+    {
+      "code": "JP-19",
+      "name_ja": "山梨県",
+      "name_en": "Yamanashi",
+      "name_uk": "Яманасі"
+    },
+    {
+      "code": "JP-20",
+      "name_ja": "長野県",
+      "name_en": "Nagano",
+      "name_uk": "Наґано"
+    },
+    {
+      "code": "JP-21",
+      "name_ja": "岐阜県",
+      "name_en": "Gifu",
+      "name_uk": "Ґіфу"
+    },
+    {
+      "code": "JP-22",
+      "name_ja": "静岡県",
+      "name_en": "Shizuoka",
+      "name_uk": "Сідзуока"
+    },
+    {
+      "code": "JP-23",
+      "name_ja": "愛知県",
+      "name_en": "Aichi",
+      "name_uk": "Айті"
+    },
+    {
+      "code": "JP-24",
+      "name_ja": "三重県",
+      "name_en": "Mie",
+      "name_uk": "Міє"
+    },
+    {
+      "code": "JP-25",
+      "name_ja": "滋賀県",
+      "name_en": "Shiga",
+      "name_uk": "Сіґа"
+    },
+    {
+      "code": "JP-26",
+      "name_ja": "京都府",
+      "name_en": "Kyoto",
+      "name_uk": "Кіото"
+    },
+    {
+      "code": "JP-27",
+      "name_ja": "大阪府",
+      "name_en": "Osaka",
+      "name_uk": "Осака"
+    },
+    {
+      "code": "JP-28",
+      "name_ja": "兵庫県",
+      "name_en": "Hyogo",
+      "name_uk": "Хьоґо"
+    },
+    {
+      "code": "JP-29",
+      "name_ja": "奈良県",
+      "name_en": "Nara",
+      "name_uk": "Нара"
+    },
+    {
+      "code": "JP-30",
+      "name_ja": "和歌山県",
+      "name_en": "Wakayama",
+      "name_uk": "Вакаяма"
+    },
+    {
+      "code": "JP-31",
+      "name_ja": "鳥取県",
+      "name_en": "Tottori",
+      "name_uk": "Тотторі"
+    },
+    {
+      "code": "JP-32",
+      "name_ja": "島根県",
+      "name_en": "Shimane",
+      "name_uk": "Сімане"
+    },
+    {
+      "code": "JP-33",
+      "name_ja": "岡山県",
+      "name_en": "Okayama",
+      "name_uk": "Окаяма"
+    },
+    {
+      "code": "JP-34",
+      "name_ja": "広島県",
+      "name_en": "Hiroshima",
+      "name_uk": "Хіросіма"
+    },
+    {
+      "code": "JP-35",
+      "name_ja": "山口県",
+      "name_en": "Yamaguchi",
+      "name_uk": "Ямаґуті"
+    },
+    {
+      "code": "JP-36",
+      "name_ja": "徳島県",
+      "name_en": "Tokushima",
+      "name_uk": "Токусіма"
+    },
+    {
+      "code": "JP-37",
+      "name_ja": "香川県",
+      "name_en": "Kagawa",
+      "name_uk": "Каґава"
+    },
+    {
+      "code": "JP-38",
+      "name_ja": "愛媛県",
+      "name_en": "Ehime",
+      "name_uk": "Ехіме"
+    },
+    {
+      "code": "JP-39",
+      "name_ja": "高知県",
+      "name_en": "Kochi",
+      "name_uk": "Коті"
+    },
+    {
+      "code": "JP-40",
+      "name_ja": "福岡県",
+      "name_en": "Fukuoka",
+      "name_uk": "Фукуока"
+    },
+    {
+      "code": "JP-41",
+      "name_ja": "佐賀県",
+      "name_en": "Saga",
+      "name_uk": "Саґа"
+    },
+    {
+      "code": "JP-42",
+      "name_ja": "長崎県",
+      "name_en": "Nagasaki",
+      "name_uk": "Наґасакі"
+    },
+    {
+      "code": "JP-43",
+      "name_ja": "熊本県",
+      "name_en": "Kumamoto",
+      "name_uk": "Кумамото"
+    },
+    {
+      "code": "JP-44",
+      "name_ja": "大分県",
+      "name_en": "Oita",
+      "name_uk": "Оїта"
+    },
+    {
+      "code": "JP-45",
+      "name_ja": "宮崎県",
+      "name_en": "Miyazaki",
+      "name_uk": "Міядзакі"
+    },
+    {
+      "code": "JP-46",
+      "name_ja": "鹿児島県",
+      "name_en": "Kagoshima",
+      "name_uk": "Каґосіма"
+    },
+    {
+      "code": "JP-47",
+      "name_ja": "沖縄県",
+      "name_en": "Okinawa",
+      "name_uk": "Окінава"
+    }
+  ],
+  "official_archive_url": "https://www.mhlw.go.jp/stf/newpage_41739.html",
+  "policy_reference_url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa8477&dataType=0&pageNo=5",
+  "validation_cases": {
+    "Hokkaido": {
+      "code": "JP-01",
+      "FY2022": 19932,
+      "FY2023": 26675,
+      "FY2024": 27361,
+      "rank_FY2024": 8
+    }
+  },
+  "provider_integration": {
+    "policy_source": "../policy.json",
+    "canonical_rows": "reference_rates",
+    "service_code": "employment-support-b",
+    "fee_categories": [
+      "I",
+      "II",
+      "III"
+    ],
+    "expected_wage_rows": 210,
+    "unit_price_source": "unit_economics.regional_unit_prices",
+    "global_scope_storage_key": "jwr-selected-scope",
+    "global_scope_sync": "prefecture and city→parent prefecture; Japan scope leaves manual prefecture comparison available"
+  }
+}

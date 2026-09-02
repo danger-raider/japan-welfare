@@ -1,98 +1,27 @@
-<!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Japan Welfare Research で使用する CPI、MHLW benchmark、Gap Proxy、報酬単位などの主要用語を説明します。">
-  <title>Glossary | Japan Welfare Research</title>
-  <!-- JWR social metadata -->
-  <link rel="canonical" href="https://japan-welfare.itworldit.com/docs/glossary.html">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#eef8ff">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Japan Welfare Research · RAH::AOI">
-  <meta property="og:locale" content="ja_JP">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:locale:alternate" content="uk_UA">
-  <meta property="og:title" content="Glossary | Japan Welfare Research">
-  <meta property="og:description" content="Japan Welfare Research で使用する CPI、MHLW benchmark、Gap Proxy、報酬単位などの主要用語を説明します。">
-  <meta property="og:url" content="https://japan-welfare.itworldit.com/docs/glossary.html">
-  <meta property="og:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <meta property="og:image:secure_url" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Japan Welfare Research · 日本の障害福祉とコスト圧力">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Glossary | Japan Welfare Research">
-  <meta name="twitter:description" content="Japan Welfare Research で使用する CPI、MHLW benchmark、Gap Proxy、報酬単位などの主要用語を説明します。">
-  <meta name="twitter:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
-  <!-- /JWR social metadata -->
-<link rel="stylesheet" href="../assets/style.css?v=2.4.1">
-<link rel="stylesheet" href="../assets/docs.css?v=2.4.1">
-</head>
-<body>
-  <main class="docs-shell">
-    <header class="site-header global-site-header">
-      <a class="brand" href="../" aria-label="Japan Welfare Research home">
-        <strong>RAH::<span>AOI</span></strong>
-        <small>INDEPENDENT OPEN-DATA RESEARCH</small>
-      </a>
-      <div class="header-actions">
-        <nav class="global-nav" aria-label="Primary navigation">
-          <a href="../" data-i18n="navDashboard">Dashboard</a>
-          <a href="../docs/data.html" data-i18n="navData">Data</a>
-          <a href="../docs/methodology.html" data-i18n="navMethod">Methodology</a>
-          <a href="../docs/glossary.html" data-i18n="navGlossary">Glossary</a>
-          <a href="../docs/changelog.html" data-i18n="navHistory">History</a>
-          <a class="studio-link" href="https://aoi.itworldit.com/" target="_blank" rel="noopener" data-i18n="navStudio">Studio ↗</a>
-        </nav>
-        <div class="font-controls" aria-label="Text size">
-          <button id="fontDecrease" class="font-button" type="button" title="Smaller text">A−</button>
-          <button id="fontReset" class="font-button active" type="button" title="Default text size">A</button>
-          <button id="fontIncrease" class="font-button" type="button" title="Larger text">A＋</button>
-        </div>
-        <nav class="header-nav" aria-label="Language">
-          <button class="lang-pill active" data-lang="ja" type="button">日本語</button>
-          <button class="lang-pill" data-lang="en" type="button">English</button>
-          <button class="lang-pill" data-lang="uk" type="button">Українська</button>
-        </nav>
-      </div>
-    </header>
-    <section class="docs-hero">
-      <div class="doc-lang" data-lang="ja"><h1>用語集</h1><p>Japan Welfare Research 公開ドキュメント</p></div>
-      <div class="doc-lang" data-lang="en" hidden><h1>Glossary</h1><p>Japan Welfare Research public documentation</p></div>
-      <div class="doc-lang" data-lang="uk" hidden><h1>Глосарій</h1><p>Публічна документація Japan Welfare Research</p></div>
-    </section>
-    <section class="docs-card">
-      <div class="doc-lang" data-lang="ja"><h2>主要用語</h2><h3>CPI</h3><p>家計が購入する財・サービスの価格変化を示す指数。本プロジェクトでは外部価格圧力の proxy として利用します。</p><h3>基準年</h3><p>指数を 100 とする基準時点。基準年が異なる系列は直接同じ尺度として扱わず、出典系列ごとに明示します。</p><h3>地域別最低賃金</h3><p>都道府県ごとの法定最低時間額。平均賃金ではありません。</p><h3>Retail Price Survey</h3><p>小売物価統計調査。店舗・世帯等から財、サービス、家賃の価格を調査する政府統計。本プロジェクトでは都市別の選択品目を利用します。</p><h3>Dataset × Region</h3><p>データカテゴリと地理範囲の組み合わせ。例: CPI × 札幌市。</p><h3>Exact geography</h3><p>公式ソースの地域コードが選択地域に完全一致している状態。都市系列を都道府県系列として扱うことはしません。</p><h3>Publication snapshot</h3><p>一つの時点で整合性が確認された公開 shard 群、catalog、coverage の組み合わせ。</p><h3>Validated observation</h3><p>出典、地域、期間、値が検証され、公開可能とされた観測値。</p><h3>RAW snapshot</h3><p>取得時点の公式レスポンスを変更せず保持するコピー。</p><h3>厚労省 全体改定ベンチマーク</h3><p>厚生労働省公表の障害福祉サービス等報酬の全体改定率を累積した全国の分析用ベンチマーク。地域別・サービス別の支払単価ではありません。</p><h3>Cost–Reimbursement Gap Proxy</h3><p>同じ比較期間における選択地域の総合CPIの変化率から全国ベンチマークの変化率を引いた差。分類別の報酬系列がないため、食料・住居等の個別CPI分類は使いません。pt（パーセントポイント）で表示し、個別事業所の赤字とは扱いません。</p><h3>MHLW unit / 単位</h3><p>報酬算定に使う単位数。円そのものではなく、実際の金額には地域区分・サービス別の単価や加算・減算が関係します。</p><h3>Research Bundle</h3><p>複数の独立 dataset を一つの研究目的のためにまとめて更新・比較する orchestration 単位。</p></div>
-      <div class="doc-lang" data-lang="en" hidden><h2>Key terms</h2><h3>CPI</h3><p>An index of price change for goods and services purchased by households. JWR uses it as a proxy for external price pressure.</p><h3>Base year</h3><p>The reference period whose index is set to 100. Series with different base years are identified explicitly and are not silently treated as one scale.</p><h3>Regional minimum wage</h3><p>The statutory prefecture-level hourly minimum. It is not an average wage.</p><h3>Retail Price Survey</h3><p>An official survey of prices for goods, services and rents. JWR uses selected city-level monthly items.</p><h3>Dataset × Region</h3><p>A data family paired with a geographic scope, for example CPI × Sapporo City.</p><h3>Exact geography</h3><p>The official source geography exactly matches the selected scope. A city series is not relabeled as a prefecture series.</p><h3>Publication snapshot</h3><p>A coherent set of public shards, catalog and coverage validated for one publication point.</p><h3>Validated observation</h3><p>An observation whose source, geography, period and value passed project validation.</p><h3>RAW snapshot</h3><p>An immutable copy of an official source response as retrieved.</p><h3>MHLW system-wide revision benchmark</h3><p>A national analytical benchmark compounded from MHLW headline disability-welfare reimbursement revision rates. It is not a regional or service-specific payable tariff or actual revenue.</p><h3>Cost–Reimbursement Gap Proxy</h3><p>The selected region’s General CPI percentage change minus the national benchmark percentage change over the same common period, expressed in percentage points (pp). Category-specific CPI is not used because the national benchmark has no category-specific reimbursement counterpart. It is not a provider deficit.</p><h3>MHLW unit</h3><p>A unit used in reimbursement calculation. Units are not yen; actual payment also depends on the official regional/service unit value and applicable add-ons/reductions.</p><h3>Research Bundle</h3><p>An orchestration unit that updates and compares independent datasets for one research question.</p></div>
-      <div class="doc-lang" data-lang="uk" hidden><h2>Основні терміни</h2><h3>CPI</h3><p>Індекс зміни цін на товари й послуги, які купують домогосподарства. JWR використовує його як proxy зовнішнього цінового тиску.</p><h3>Базовий рік</h3><p>Опорний період, у якому індекс дорівнює 100. Серії з різними базовими роками показуються явно й не трактуються мовчки як одна шкала.</p><h3>Регіональна мінімальна зарплата</h3><p>Законодавчо встановлена мінімальна погодинна ставка рівня префектури. Це не середня зарплата.</p><h3>Retail Price Survey</h3><p>Офіційне дослідження роздрібних цін на товари, послуги й оренду. JWR використовує вибрані щомісячні міські показники.</p><h3>Dataset × Region</h3><p>Комбінація набору даних і географічного рівня, наприклад CPI × Саппоро.</p><h3>Точна географія</h3><p>Географічний код офіційного джерела точно відповідає вибраному scope. Міський ряд не перейменовується на ряд префектури.</p><h3>Publication Snapshot</h3><p>Узгоджений набір public shards, catalog і coverage, валідований як один публічний зріз.</p><h3>Validated observation</h3><p>Спостереження, для якого перевірено джерело, географію, період і значення.</p><h3>RAW snapshot</h3><p>Незмінна копія офіційної відповіді в момент отримання.</p><h3>Загальносистемний орієнтир MHLW</h3><p>Національний аналітичний benchmark, кумулятивно побудований з опублікованих MHLW загальносистемних ставок перегляду disability-welfare reimbursement. Це не регіональний або service-specific payable tariff і не фактичний дохід закладу.</p><h3>Cost–Reimbursement Gap Proxy</h3><p>Різниця між процентною зміною загального CPI вибраного регіону та процентною зміною національного benchmark на тому самому спільному періоді. Окремі CPI-категорії не використовуються, бо національний benchmark не має окремих reimbursement-еквівалентів для Food, Housing тощо. Вимірюється у відсоткових пунктах (в.п.). Це не дефіцит конкретного закладу.</p><h3>MHLW unit / одиниця</h3><p>Одиниця, що використовується для розрахунку reimbursement. Це не єна: фактична сума також залежить від офіційної регіональної/сервісної вартості одиниці та застосовних add-ons/reductions.</p><h3>Research Bundle</h3><p>Оркестраційна одиниця, яка оновлює й порівнює незалежні datasets для одного дослідницького питання.</p></div>
-    </section>
-    <footer class="site-footer global-site-footer">
-      <div class="footer-brand">
-        <div class="mini-aoi">♥</div>
-        <div>
-          <strong>RAH::AOI · Robot Aoi's Heart</strong>
-          <p>心と技術で、より良い未来を。<br>Independent technology &amp; research studio.</p>
-        </div>
-      </div>
-      <nav class="footer-links" aria-label="Research documents">
-        <a href="../docs/data.html">▣ <span data-i18n="footerData">Data</span></a>
-        <a href="../docs/methodology.html">⚗ <span data-i18n="footerMethod">Methodology</span></a>
-        <a href="../docs/glossary.html">▤ <span data-i18n="footerTerms">Glossary</span></a>
-        <a href="../docs/changelog.html">↻ <span data-i18n="footerHistory">History</span></a>
-        <a href="https://aoi.itworldit.com/" target="_blank" rel="noopener">◇ <span data-i18n="navStudio">Studio ↗</span></a>
-      </nav>
-      <div class="footer-legal">
-        <strong>Independent research project.</strong>
-        <span data-i18n="notOfficial">Not affiliated with MHLW, e-Stat or the Government of Japan.</span>
-        <span>Developed by Dmytro Haponiuk · RAH::AOI.</span>
-        <span id="productVersion" class="product-version" data-version>JWR v—</span>
-        <span id="visitCounter" class="visit-counter" hidden></span>
-      </div>
-    </footer>
-  </main>
-  <script src="../assets/docs.js?v=2.4.1"></script>
-</body>
-</html>
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JWR glossary including average kouchin, methodology break and reimbursement brackets."><title>Glossary | Japan Welfare Research</title>
+<link rel="canonical" href="https://japan-welfare.itworldit.com/docs/glossary.html">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#eef8ff">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Japan Welfare Research · RAH::AOI">
+<meta property="og:title" content="Glossary | Japan Welfare Research"><meta property="og:description" content="JWR glossary including average kouchin, methodology break and reimbursement brackets.">
+<meta property="og:url" content="https://japan-welfare.itworldit.com/docs/glossary.html"><meta property="og:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://japan-welfare.itworldit.com/assets/jwr-social-preview.png">
+<link rel="stylesheet" href="../assets/style.css?v=3.1.7"><link rel="stylesheet" href="../assets/docs.css?v=3.1.7">
+</head><body><main class="docs-shell"><header class="site-header global-site-header">
+<a class="brand" href="../"><strong>RAH::<span>AOI</span></strong><small>INDEPENDENT OPEN-DATA RESEARCH</small></a>
+<div class="header-actions"><nav class="global-nav"><a href="../" data-i18n="navDashboard">Dashboard</a><a href="./data.html" data-i18n="navData">Data</a><a href="./methodology.html" data-i18n="navMethod">Methodology</a><a href="./glossary.html" class="active" data-i18n="navGlossary">Glossary</a><a href="./changelog.html" data-i18n="navHistory">History</a><a class="studio-link" href="https://aoi.itworldit.com/" target="_blank" rel="noopener" data-i18n="navStudio">Studio ↗</a></nav>
+<div class="font-controls"><button id="fontDecrease" class="font-button" type="button">A−</button><button id="fontReset" class="font-button active" type="button">A</button><button id="fontIncrease" class="font-button" type="button">A＋</button></div>
+<nav class="header-nav"><button class="lang-pill active" data-lang="ja" type="button">日本語</button><button class="lang-pill" data-lang="en" type="button">English</button><button class="lang-pill" data-lang="uk" type="button">Українська</button></nav></div></header>
+<section class="docs-hero">
+<div class="doc-lang" data-lang="ja"><h1>用語集</h1><p>Japan Welfare Research 公開ドキュメント</p></div>
+<div class="doc-lang" data-lang="en" hidden><h1>Glossary</h1><p>Japan Welfare Research public documentation</p></div>
+<div class="doc-lang" data-lang="uk" hidden><h1>Глосарій</h1><p>Публічна документація Japan Welfare Research</p></div>
+</section><section class="docs-card">
+<div class="doc-lang" data-lang="ja"><h2>主要用語 · v3.1.3</h2><h3>平均工賃月額</h3><p>公表される月額平均工賃。個別事業所の報酬単価や売上ではありません。</p><h3>時間額工賃</h3><p>時間額の工賃指標。JWR v3.1 は公式確認できる全国 FY2012–FY2022 のみ。</p><h3>Methodology break</h3><p>統計の算定方法が変わり、前後を同一方法の連続系列として扱えない境界。B型では FY2023。</p><h3>Revised value</h3><p>公式機関が公表後に訂正した値。旧値・現行値・revision provenance を分けて保持。</p><h3>Reimbursement bracket</h3><p>平均工賃や定員などの条件に応じて基本報酬 units が決まる制度区分。</p><h3>One-unit price</h3><p>MHLW units を円へ換算する公式1単位単価。未確認値を JWR は作りません。</p><h3>Provider 工賃</h3><p>個別事業所が入力する自施設の平均工賃。都道府県・全国平均とは別。</p><h3>Benchmark</h3><p>比較用の参照値。prefecture/Japan averages は causal tariff input ではありません。</p><h3>MHLW unit / 単位</h3><p>報酬算定の単位数。円そのものではありません。</p><h3>MHLW 地域区分</h3><p>自治体に適用される reimbursement classification で、公式1単位単価を決める要素です。JWRの都道府県・都市 selector とは別です。</p><h3>Canonical policy catalog</h3><p>JWR <code>data/policy.json reference_rates</code>。v3.1 provider bracket resolver が利用する単一の public source of truth です。</p><h3>RAW snapshot / SHA-256</h3><p>取得時の公式ソースの不変コピーと内容同一性を確認する hash。</p></div>
+<div class="doc-lang" data-lang="en" hidden><h2>Key terms · v3.1.3</h2><h3>Average monthly 工賃</h3><p>Published monthly average 工賃. It is not a provider tariff or revenue.</p><h3>Hourly 工賃</h3><p>Hourly 工賃. JWR v3.1 includes only the officially confirmed national FY2012–FY2022 series.</p><h3>Methodology break</h3><p>A boundary where the calculation method changes; Type B average 工賃 has this break at FY2023.</p><h3>Revised value</h3><p>A value officially corrected after publication, with old/current values and provenance kept distinct.</p><h3>Reimbursement bracket</h3><p>A policy category mapping conditions such as average 工賃 and capacity to base-fee units.</p><h3>One-unit price</h3><p>The official monetary value used to convert MHLW units into yen. JWR does not invent unverified values.</p><h3>Provider 工賃</h3><p>A facility's own average 工賃, distinct from prefecture and Japan averages.</p><h3>Benchmark</h3><p>A reference for comparison, not a causal tariff input.</p><h3>MHLW unit</h3><p>A reimbursement calculation unit, not yen.</p><h3>MHLW regional grade</h3><p>A municipality-level reimbursement classification used to determine the official one-unit price. It is distinct from the JWR prefecture/city selector.</p><h3>Canonical policy catalog</h3><p>JWR <code>data/policy.json reference_rates</code>, the single public source of truth used by the v3.1 provider bracket resolver.</p><h3>RAW snapshot / SHA-256</h3><p>An immutable source copy and cryptographic hash used to verify content identity.</p></div>
+<div class="doc-lang" data-lang="uk" hidden><h2>Основні терміни · v3.1.3</h2><h3>Average monthly 工賃</h3><p>Опублікована середня місячна 工賃. Це не provider tariff і не revenue.</p><h3>Hourly 工賃</h3><p>Погодинна 工賃. JWR v3.1 включає лише офіційно підтверджений national ряд FY2012–FY2022.</p><h3>Methodology break</h3><p>Межа зміни методики розрахунку. Для B型 average 工賃 це FY2023.</p><h3>Revised value</h3><p>Офіційно виправлене після публікації значення; old/current values і provenance зберігаються окремо.</p><h3>Reimbursement bracket</h3><p>Policy-категорія, що зіставляє average 工賃, capacity та інші умови з base-fee units.</p><h3>One-unit price</h3><p>Офіційна грошова вартість 1 MHLW unit. JWR не вигадує неперевірені значення.</p><h3>Provider 工賃</h3><p>Власна average 工賃 конкретного facility, окрема від prefecture/Japan averages.</p><h3>Benchmark</h3><p>Референс для порівняння, а не причинний tariff input.</p><h3>MHLW unit / одиниця</h3><p>Одиниця розрахунку reimbursement, не єна.</p><h3>MHLW regional grade</h3><p>Municipal reimbursement-класифікація, від якої залежить official one-unit price. Вона не тотожна prefecture/city selector JWR.</p><h3>Canonical policy catalog</h3><p>JWR <code>data/policy.json reference_rates</code> — єдине public source of truth, яке використовує provider bracket resolver v3.1.</p><h3>RAW snapshot / SHA-256</h3><p>Незмінна копія official source та криптографічний hash для контролю тотожності.</p></div>
+</section><footer class="site-footer global-site-footer">
+<div class="footer-brand"><div class="mini-aoi">♥</div><div><strong>RAH::AOI · Robot Aoi's Heart</strong><p>心と技術で、より良い未来を。<br>Independent technology &amp; research studio.</p></div></div>
+<nav class="footer-links"><a href="./data.html">▣ <span data-i18n="footerData">Data</span></a><a href="./methodology.html">⚗ <span data-i18n="footerMethod">Methodology</span></a><a href="./glossary.html">▤ <span data-i18n="footerTerms">Glossary</span></a><a href="./changelog.html">↻ <span data-i18n="footerHistory">History</span></a><a href="https://aoi.itworldit.com/" target="_blank" rel="noopener">◇ <span data-i18n="navStudio">Studio ↗</span></a></nav>
+<div class="footer-legal"><strong>Independent research project.</strong><span data-i18n="notOfficial">Not affiliated with MHLW, e-Stat or the Government of Japan.</span><span>Developed by Dmytro Haponiuk · RAH::AOI.</span><span id="productVersion" class="product-version" data-version>JWR v3.1.7</span></div></footer></main><script src="../assets/docs.js?v=3.1.7"></script></body></html>
